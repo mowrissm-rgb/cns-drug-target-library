@@ -35,8 +35,11 @@ Then open <http://localhost:8000>.
 
 ## Publishing
 
-Push to GitHub and enable Pages on the default branch, root folder. Nothing else
-is needed: there is no server component and no database.
+See [DEPLOY.md](DEPLOY.md) for the full procedure. In short: the repository stays
+private while the paper is under review, then on release day it goes public,
+GitHub Pages serves the site, and a GitHub release mints a Zenodo DOI. Note that
+on a free GitHub account Pages requires a public repository, so there is no
+live-but-private option.
 
 ## Adding the second study
 
