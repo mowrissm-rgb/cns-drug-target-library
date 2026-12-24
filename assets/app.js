@@ -408,19 +408,49 @@
   }
 
   var files = ["meta", "compounds", "targets", "associations", "pairs", "interactions", "enrichment"];
-  Promise.all(files.map(function (f) {
-    return fetch("data/" + f + ".json").then(function (r) {
-      if (!r.ok) throw new Error(f + ".json → HTTP " + r.status);
+
+  function get(f, tries) {
+    tries = tries === undefined ? 2 : tries;
+    return fetch("data/" + f + ".json", { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(f + ".json returned HTTP " + r.status);
       return r.json();
+    }).catch(function (err) {
+      if (tries > 0) {                       // transient aborts and flaky connections
+        return new Promise(function (res) { setTimeout(res, 350); }).then(function () {
+          return get(f, tries - 1);
+        });
+      }
+      throw err;
     });
-  })).then(function (res) {
-    files.forEach(function (f, i) { DB[f] = res[i]; });
-    init();
-  }).catch(function (err) {
-    document.querySelector("main").innerHTML =
-      "<div class='empty'><b>Could not load the data.</b><br>" + esc(err.message) +
-      "<br><br>If you opened this file directly from disk, browsers block local data loading. " +
-      "Serve the folder over HTTP instead — for example: <code>python -m http.server</code></div>";
-    var s = document.getElementById("subtitle"); if (s) s.textContent = "Data failed to load";
-  });
+  }
+
+  function fail(err) {
+    var m = document.querySelector("main");
+    if (m) {
+      m.innerHTML = "<div class='empty'><b>Could not load the data.</b><br>" + esc(err.message) +
+        "<br><br>If you opened this file directly from disk, browsers block local data loading. " +
+        "Serve the folder over HTTP instead — for example: <code>python -m http.server</code>" +
+        "<br><br><button id='retry' class='tab' style='border:1px solid #cfd6dd;border-radius:6px'>" +
+        "Try again</button></div>";
+      var b = document.getElementById("retry");
+      if (b) b.addEventListener("click", function () { location.reload(); });
+    }
+    var sub = document.getElementById("subtitle");
+    if (sub) sub.textContent = "Data failed to load";
+  }
+
+  // Sequential rather than parallel: a burst of seven requests is what gets
+  // aborted on slow or single-threaded servers. Total payload is only ~400 KB.
+  (function load(i) {
+    if (i >= files.length) {
+      try { init(); } catch (e) { fail(e); }
+      return;
+    }
+    var sub = document.getElementById("subtitle");
+    if (sub) sub.textContent = "Loading… " + (i + 1) + " of " + files.length;
+    get(files[i]).then(function (data) {
+      DB[files[i]] = data;
+      load(i + 1);
+    }).catch(fail);
+  })(0);
 })();
