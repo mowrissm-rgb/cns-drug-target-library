@@ -1,7 +1,30 @@
 # Draft: permission request to SIB (SwissTargetPrediction)
 
-Send to the contact address on https://www.swisstargetprediction.ch/.
-Replace the bracketed parts. Keep the reply with the repository.
+## How to send it
+
+SIB publish no email address for SwissTargetPrediction. Their Terms of Use
+require "express prior written consent" for distribution but say nothing about
+how to request it, and no address appears on the site, the Terms, the Molecular
+Modelling Group pages or SIB's own contact page. The only official route is a
+web form.
+
+**Send it here:** https://www.swisstargetprediction.ch/contact.php — the tool's
+own contact form, described on the page as being for "any question or feedback".
+
+Paste the text below into the form's message field. Take a screenshot or keep a
+copy of what you submit, since a form gives you no sent-items record.
+
+Fallbacks if the form yields nothing after two or three weeks:
+
+- SIB's contact form at https://www.sib.swiss/contact — a biodata services form,
+  so a weaker fit, but it reaches the institute that the Terms name as the
+  licensing authority
+- The Molecular Modelling Group of the University of Lausanne, named on the site
+  as the operator, led by Olivier Michielin and Vincent Zoete. No address for
+  them is published; the University of Lausanne directory would be the route
+
+Replace the bracketed parts. **Keep the reply with this repository** — it is the
+evidence that the release is permitted.
 
 ---
 
