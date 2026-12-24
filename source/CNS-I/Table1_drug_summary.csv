@@ -1,0 +1,45 @@
+Code,Drug,Pharmacological class,Targets returned,Targets p>=0.5,Max probability,Reliable,Known MoA (ChEMBL)
+1.1.1,Halothane,General anaesthetics,44,0,0.053,No,Opener of KCNK10; Opener of KCNK18; Opener of KCNK2; Opener of KCNK3; Opener of KCNK9; Positive allosteric modulator of GABA-A anion channel; Positive modulator of Glycine receptor (alpha-1/beta)
+1.1.2,Isoflurane,General anaesthetics,15,0,0.000,No,Opener of KCNK10; Opener of KCNK18; Opener of KCNK2; Opener of KCNK3; Opener of KCNK9; Positive allosteric modulator of GABA-A anion channel; Positive modulator of Glycine receptor (alpha-1/beta)
+1.1.3,Sevoflurane,General anaesthetics,100,0,0.027,No,Opener of KCNK10; Opener of KCNK18; Opener of KCNK2; Opener of KCNK3; Opener of KCNK9; Positive allosteric modulator of GABA-A anion channel; Positive modulator of Glycine receptor (alpha-1/beta)
+1.1.4,Desflurane,General anaesthetics,98,0,0.074,No,Opener of KCNK10; Opener of KCNK18; Opener of KCNK2; Opener of KCNK3; Opener of KCNK9; Positive allosteric modulator of GABA-A anion channel; Positive modulator of Glycine receptor (alpha-1/beta)
+1.1.5,Methoxyflurane,General anaesthetics,100,0,0.091,No,Agonist of Glycine receptor (alpha-1/beta); Positive modulator of GABA-A anion channel
+1.2.1,Propofol,General anaesthetics,100,13,1.000,Yes,Positive allosteric modulator of GABA-A anion channel
+1.2.3,Etomidate,General anaesthetics,100,3,1.000,Yes,Positive modulator of GABA-A anion channel
+1.2.4,Ketamine,General anaesthetics,100,2,1.000,Yes,
+2.1.1,Procaine,Local anaesthetics,100,12,0.958,Yes,
+2.1.2,Chloroprocaine,Local anaesthetics,100,1,0.654,Yes,
+2.2.1,Lidocaine,Local anaesthetics,100,4,1.000,Yes,Blocker of Sodium channel alpha subunit
+2.2.2,Bupivacaine,Local anaesthetics,100,11,1.000,Yes,Blocker of SCN4A
+2.2.3,Ropivacaine,Local anaesthetics,100,10,0.994,Yes,
+3.1.1,Diazepam,Sedative-hypnotics,100,17,1.000,Yes,Positive allosteric modulator of GABA-A anion channel
+3.1.2,Lorazepam,Sedative-hypnotics,100,0,0.486,No,Positive allosteric modulator of GABA-A anion channel
+3.1.3,Alprazolam,Sedative-hypnotics,100,14,1.000,Yes,Positive allosteric modulator of GABA-A anion channel
+3.2.1,Zolpidem,Sedative-hypnotics,100,14,1.000,Yes,
+3.2.2,Zopiclone,Sedative-hypnotics,100,4,0.998,Yes,Positive allosteric modulator of GABA-A agonist GABA site
+3.3.1,Phenobarbital,Sedative-hypnotics,100,3,0.908,Yes,
+4.1,Benzodiazepine,Anxiolytics,100,0,0.127,No,
+4.2,Buspirone,Anxiolytics,100,13,1.000,Yes,
+5.1.1,Phenytoin,Antiepileptics,100,3,0.638,Yes,Blocker of Sodium channel alpha subunit
+5.1.2,Carbamazepine,Antiepileptics,100,3,0.830,Yes,Blocker of Sodium channel alpha subunit
+5.2,Valproate,Antiepileptics,100,21,0.754,Yes,Inhibitor of ALDH5A1
+5.3,Ethosuximide,Antiepileptics,100,0,0.482,No,Blocker of Voltage-gated T-type calcium channel
+5.4.1,Levetiracetam,Antiepileptics,100,3,0.597,Yes,Blocker of CACNA1B; Modulator of SV2A
+5.4.2,Lamotrigine,Antiepileptics,100,2,0.630,Yes,Blocker of Sodium channel alpha subunit
+5.4.3,Topiramate,Antiepileptics,100,11,1.000,Yes,Antagonist of Glutamate receptor ionotropic AMPA; Antagonist of Glutamate receptor ionotropic kainate; Blocker of Sodium channel alpha subunit; Inhibitor of CA2; Inhibitor of CA4; Positive modulator of GABA-A anion channel
+6.1.1,Haloperidol,Antipsychotics,100,43,1.000,Yes,Antagonist of HTR2A; Inverse agonist of D2-like dopamine receptor
+6.1.2,Chlorpromazine,Antipsychotics,100,48,1.000,Yes,Antagonist of D2-like dopamine receptor; Antagonist of HTR2A
+6.2.1,Risperidone,Antipsychotics,100,30,1.000,Yes,Antagonist of DRD2; Antagonist of HTR2A; Antagonist of HTR2C
+6.2.2,Olanzapine,Antipsychotics,100,27,1.000,Yes,Antagonist of D2-like dopamine receptor; Antagonist of HTR2A; Antagonist of HTR2C
+6.2.3,Quetiapine,Antipsychotics,100,24,1.000,Yes,
+6.2.4,Clozapine,Antipsychotics,100,36,1.000,Yes,Antagonist of DRD2; Antagonist of HTR2A
+7.1.1,Fluoxetine,Antidepressants,100,21,1.000,Yes,
+7.1.2,Sertraline,Antidepressants,100,17,1.000,Yes,
+7.1.3,Escitalopram,Antidepressants,100,10,1.000,Yes,
+7.2.1,Venlafaxine,Antidepressants,100,11,1.000,Yes,
+7.2.2,Duloxetine,Antidepressants,100,6,1.000,Yes,
+7.3.1,Amitriptyline,Antidepressants,100,33,1.000,Yes,
+7.3.2,Imipramine,Antidepressants,100,27,1.000,Yes,
+7.4.1,Phenelzine,Antidepressants,100,8,1.000,Yes,
+7.5,Mirtazapine,Antidepressants,100,26,1.000,Yes,Antagonist of Adrenergic receptor alpha-2; Antagonist of HTR2A; Antagonist of HTR2C
+7.5.1,Bupropion,Antidepressants,100,9,1.000,Yes,

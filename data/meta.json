@@ -1,0 +1,57 @@
+{
+  "name": "CNS Drug-Target Library",
+  "version": "1.0.0",
+  "built": "2026-12-24",
+  "studies": [
+    {
+      "id": "CNS-I",
+      "label": "CNS set I",
+      "description": "Centrally acting drugs across eight therapeutic areas: general and local anaesthetics, sedative-hypnotics, anxiolytics, antiepileptics, antipsychotics and antidepressants.",
+      "n_compounds": 44
+    }
+  ],
+  "counts": {
+    "compounds": 44,
+    "targets": 75,
+    "associations": 540,
+    "pairs": 946,
+    "interactions": 378,
+    "enrichment": 495
+  },
+  "threshold": 0.5,
+  "uniprot_text_included": true,
+  "sources": [
+    {
+      "name": "SwissTargetPrediction",
+      "role": "target prediction",
+      "licence": "CC BY 4.0 on Licensed Materials; site terms also apply",
+      "licence_status": "REVIEW REQUIRED - see RELEASE_CHECKLIST.md",
+      "url": "http://www.swisstargetprediction.ch/",
+      "citation": "Daina A, Michielin O, Zoete V. Nucleic Acids Res. 2019;47(W1):W357-W364. doi:10.1093/nar/gkz382"
+    },
+    {
+      "name": "ChEMBL",
+      "role": "curated mechanism of action",
+      "licence": "CC BY-SA 3.0",
+      "licence_status": "confirmed",
+      "url": "https://www.ebi.ac.uk/chembl/",
+      "citation": "Zdrazil B, et al. Nucleic Acids Res. 2024;52(D1):D1180-D1192. doi:10.1093/nar/gkad1004"
+    },
+    {
+      "name": "UniProt",
+      "role": "protein identity and function",
+      "licence": "not yet verified",
+      "licence_status": "UNVERIFIED - see RELEASE_CHECKLIST.md",
+      "url": "https://www.uniprot.org/",
+      "citation": "UniProt Consortium. Nucleic Acids Res. 2023;51(D1):D523-D531. doi:10.1093/nar/gkac1052"
+    },
+    {
+      "name": "STRING",
+      "role": "protein-protein association network",
+      "licence": "CC BY 4.0",
+      "licence_status": "confirmed",
+      "url": "https://string-db.org/",
+      "citation": "Szklarczyk D, et al. Nucleic Acids Res. 2023;51(D1):D638-D646. doi:10.1093/nar/gkac1000"
+    }
+  ]
+}

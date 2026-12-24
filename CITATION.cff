@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: CNS Drug-Target Library
+message: If you use this library, please cite it and each source database.
+type: dataset
+authors:
+  - given-names: "[GIVEN NAME]"
+    family-names: "[FAMILY NAME]"
+    affiliation: "[INSTITUTION]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+abstract: >-
+  A searchable library of computationally predicted protein targets for 44
+  centrally acting drugs, comprising 540 drug-target associations at a
+  prediction probability of 0.5 or above across 75 shared targets, annotated
+  with curated mechanism of action from ChEMBL and protein identity and
+  function from UniProt, with protein-protein association and functional
+  enrichment context from STRING. All associations are computational
+  predictions of binding and require experimental validation.
+keywords:
+  - polypharmacology
+  - drug repurposing
+  - target prediction
+  - central nervous system
+  - cheminformatics
+version: 1.0.0
+date-released: "2026-12-24"
+license: CC-BY-SA-4.0
+# doi: 10.5281/zenodo.XXXXXXX     # add after the Zenodo deposit

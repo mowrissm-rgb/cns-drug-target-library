@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNS Drug–Target Library</title>
+<meta name="description" content="A searchable library of predicted protein targets for centrally acting drugs, with curated mechanism annotation and protein interaction context.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>CNS Drug–Target Library</h1>
+    <p class="sub" id="subtitle">Loading…</p>
+    <div class="search">
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search a drug or a target — try chlorpromazine, HTR2A, SIGMAR1…"
+             aria-label="Search drugs and targets">
+      <button id="clear" type="button" title="Clear" aria-label="Clear search">×</button>
+    </div>
+    <div id="hits" class="hits" hidden></div>
+  </div>
+</header>
+
+<nav class="tabs wrap" role="tablist">
+  <button class="tab on" data-tab="compounds" role="tab">Compounds</button>
+  <button class="tab" data-tab="targets" role="tab">Targets</button>
+  <button class="tab" data-tab="associations" role="tab">Associations</button>
+  <button class="tab" data-tab="pairs" role="tab">Drug pairs</button>
+  <button class="tab" data-tab="enrichment" role="tab">Enrichment</button>
+  <button class="tab" data-tab="about" role="tab">About &amp; downloads</button>
+</nav>
+
+<main class="wrap">
+  <section id="panel-compounds" class="panel">
+    <div class="controls">
+      <input class="filt" data-for="compounds" type="search" placeholder="Filter compounds…">
+      <select class="classfilter" data-for="compounds"><option value="">All classes</option></select>
+      <label class="chk"><input type="checkbox" id="onlyReliable"> Only compounds with predictions</label>
+      <span class="count" id="count-compounds"></span>
+    </div>
+    <div class="tablewrap"><table id="t-compounds"></table></div>
+  </section>
+
+  <section id="panel-targets" class="panel" hidden>
+    <div class="controls">
+      <input class="filt" data-for="targets" type="search" placeholder="Filter by gene, name or drug…">
+      <select class="classfilter" data-for="targets"><option value="">All classes</option></select>
+      <span class="count" id="count-targets"></span>
+    </div>
+    <div class="tablewrap"><table id="t-targets"></table></div>
+  </section>
+
+  <section id="panel-associations" class="panel" hidden>
+    <div class="controls">
+      <input class="filt" data-for="associations" type="search" placeholder="Filter by drug or gene…">
+      <label class="rng">Minimum probability <output id="pout">0.50</output>
+        <input id="pmin" type="range" min="0.5" max="1" step="0.05" value="0.5"></label>
+      <label class="chk"><input type="checkbox" id="onlyAction"> Only with curated action</label>
+      <span class="count" id="count-associations"></span>
+    </div>
+    <div class="tablewrap"><table id="t-associations"></table></div>
+  </section>
+
+  <section id="panel-pairs" class="panel" hidden>
+    <div class="controls">
+      <input class="filt" data-for="pairs" type="search" placeholder="Filter by compound…">
+      <select id="pairclass"><option value="">All pairs</option>
+        <option value="cross">Different class only</option>
+        <option value="same">Same class only</option></select>
+      <label class="rng">Minimum overlap <output id="oout">0.00</output>
+        <input id="omin" type="range" min="0" max="0.9" step="0.05" value="0"></label>
+      <span class="count" id="count-pairs"></span>
+    </div>
+    <div class="tablewrap"><table id="t-pairs"></table></div>
+  </section>
+
+  <section id="panel-enrichment" class="panel" hidden>
+    <div class="controls">
+      <input class="filt" data-for="enrichment" type="search" placeholder="Filter by term…">
+      <select id="enrcat"><option value="">All categories</option></select>
+      <span class="count" id="count-enrichment"></span>
+    </div>
+    <div class="tablewrap"><table id="t-enrichment"></table></div>
+  </section>
+
+  <section id="panel-about" class="panel" hidden>
+    <div class="prose" id="about"></div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" hidden aria-live="polite">
+  <button id="drawerclose" class="x" aria-label="Close">×</button>
+  <div id="drawerbody"></div>
+</aside>
+<div id="scrim" class="scrim" hidden></div>
+
+<footer class="wrap foot">
+  <p id="footnote"></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

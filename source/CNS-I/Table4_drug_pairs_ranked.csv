@@ -1,0 +1,947 @@
+Drug A,Class A,Drug B,Class B,Weighted overlap,Same class,Shared targets (p>=0.5),Shared target genes
+Bupivacaine,Local anaesthetics,Ropivacaine,Local anaesthetics,0.9320,Yes,10,CYP2D6; HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6; BCHE; OPRD1; HDAC6
+Olanzapine,Antipsychotics,Clozapine,Antipsychotics,0.7785,Yes,27,SLC6A4; KCNH2; HTR7; HTR6; HTR3A; HTR2C; HTR2B; HTR2A; HTR1B; HTR1A; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A
+Olanzapine,Antipsychotics,Quetiapine,Antipsychotics,0.7271,Yes,22,KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A
+Quetiapine,Antipsychotics,Clozapine,Antipsychotics,0.6555,Yes,24,SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A; HRH4
+Risperidone,Antipsychotics,Clozapine,Antipsychotics,0.6298,Yes,26,SLC6A4; SIGMAR1; KCNH2; HTR7; HTR6; HTR5A; HTR2C; HTR2B; HTR2A; HTR1B; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A; HRH3
+Risperidone,Antipsychotics,Olanzapine,Antipsychotics,0.6109,Yes,22,SLC6A4; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1B; HTR1A; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A
+Amitriptyline,Antidepressants,Imipramine,Antidepressants,0.5852,Yes,24,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; HRH1; DRD2; SLC6A3; SIGMAR1; HTR6; HTR2B; HRH2; DRD3; DRD1; CYP2D6; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Olanzapine,Antipsychotics,Mirtazapine,Antidepressants,0.5817,No,23,HTR7; HTR3A; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; ADRA1A; HTR2B; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA1D; SLC6A4; HTR6; DRD4; DRD2; DRD1
+Risperidone,Antipsychotics,Quetiapine,Antipsychotics,0.5695,Yes,20,SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD4; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1B; ADRA1A
+Sertraline,Antidepressants,Imipramine,Antidepressants,0.5348,Yes,15,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; SLC6A3; SIGMAR1; HTR2B; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Clozapine,Antipsychotics,Amitriptyline,Antidepressants,0.5225,No,24,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH2; HRH1; DRD5; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; HTR7
+Clozapine,Antipsychotics,Imipramine,Antidepressants,0.5212,No,22,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; HRH1; DRD2; SIGMAR1; HTR6; HTR2B; HRH2; DRD3; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Quetiapine,Antipsychotics,Mirtazapine,Antidepressants,0.5204,No,20,HTR7; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; ADRA1A; HTR2B; CHRM5; CHRM4; CHRM2; CHRM1; ADRA1D; HTR6; DRD4; DRD2; DRD1
+Olanzapine,Antipsychotics,Amitriptyline,Antidepressants,0.5161,No,21,SLC6A4; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH1; DRD5; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; HTR7
+Olanzapine,Antipsychotics,Imipramine,Antidepressants,0.5146,No,19,SLC6A4; KCNH2; HTR2C; HTR2A; HRH1; DRD2; HTR6; HTR2B; DRD3; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Clozapine,Antipsychotics,Mirtazapine,Antidepressants,0.5128,No,25,HTR7; HTR3A; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; ADRA1A; HTR2B; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA1D; SLC6A4; SLC6A2; HTR6; HRH2; DRD4; DRD2; DRD1
+Quetiapine,Antipsychotics,Imipramine,Antidepressants,0.5087,No,18,KCNH2; HTR2C; HTR2A; HRH1; DRD2; SIGMAR1; HTR6; HTR2B; DRD3; DRD1; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Sertraline,Antidepressants,Amitriptyline,Antidepressants,0.5065,Yes,16,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; CYP2C19
+Chlorpromazine,Antipsychotics,Amitriptyline,Antidepressants,0.4779,No,26,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH2; HRH1; DRD5; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; CYP2D6; HTR7
+Haloperidol,Antipsychotics,Risperidone,Antipsychotics,0.4776,Yes,25,SLC6A4; SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1A; ADRA1B; HTR5A; HTR1D
+Haloperidol,Antipsychotics,Chlorpromazine,Antipsychotics,0.4750,Yes,29,SLC6A4; SLC6A2; SIGMAR1; OPRM1; KCNK2; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ABCB1; SLC6A3; OPRK1; OPRD1
+Quetiapine,Antipsychotics,Amitriptyline,Antidepressants,0.4747,No,19,SIGMAR1; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH1; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; HTR7
+Haloperidol,Antipsychotics,Clozapine,Antipsychotics,0.4727,Yes,26,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1A; ADRA1B; HTR5A
+Chlorpromazine,Antipsychotics,Imipramine,Antidepressants,0.4709,No,24,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; HRH1; DRD2; SLC6A3; SIGMAR1; HTR6; HTR2B; HRH2; DRD3; DRD1; CYP2D6; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Quetiapine,Antipsychotics,Sertraline,Antidepressants,0.4621,No,12,SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Diazepam,Sedative-hypnotics,Alprazolam,Sedative-hypnotics,0.4619,Yes,12,GABRB2; GABRA5; GABRA3; GABRA2; GABRA1; GABA-A a3b2g2; GABA-A a2b2g2; GABA-A a1b2g2; GABA-A a5b3g2; GABA-A a3b3g2; GABA-A a2b3g2; GABA-A a1b3g2
+Imipramine,Antidepressants,Mirtazapine,Antidepressants,0.4600,Yes,20,HTR2C; HTR2A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; HTR2B; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA1D; SLC6A4; SLC6A2; HTR6; HRH2; DRD2; DRD1
+Chlorpromazine,Antipsychotics,Clozapine,Antipsychotics,0.4546,Yes,26,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Risperidone,Antipsychotics,Imipramine,Antidepressants,0.4524,No,18,SLC6A4; KCNH2; HTR2C; HTR2A; HRH1; DRD2; SIGMAR1; HTR6; HTR2B; HRH2; DRD3; DRD1; CYP2D6; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Risperidone,Antipsychotics,Amitriptyline,Antidepressants,0.4522,No,20,SLC6A4; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH2; HRH1; DRD5; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; CYP2D6; HTR7
+Olanzapine,Antipsychotics,Sertraline,Antidepressants,0.4519,No,12,SLC6A4; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Risperidone,Antipsychotics,Mirtazapine,Antidepressants,0.4490,No,20,HTR7; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; ADRA1A; HTR2B; CHRM1; ADRA1D; SLC6A4; HTR6; HTR1D; HRH2; DRD4; DRD2; DRD1
+Clozapine,Antipsychotics,Sertraline,Antidepressants,0.4466,No,14,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Haloperidol,Antipsychotics,Olanzapine,Antipsychotics,0.4450,Yes,22,SLC6A4; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1A; ADRA1B
+Chlorpromazine,Antipsychotics,Olanzapine,Antipsychotics,0.4437,Yes,23,SLC6A4; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Haloperidol,Antipsychotics,Imipramine,Antidepressants,0.4317,No,20,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; HRH1; DRD2; SIGMAR1; HTR6; HTR2B; HRH2; DRD3; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; SLC6A3
+Fluoxetine,Antidepressants,Imipramine,Antidepressants,0.4286,Yes,14,SLC6A4; SLC6A2; KCNH2; HTR2C; HTR2A; SLC6A3; SIGMAR1; HTR6; CYP2D6; CHRM5; CHRM3; CHRM1; ADRA2B; ADRA2A
+Haloperidol,Antipsychotics,Quetiapine,Antipsychotics,0.4256,Yes,21,SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; ADRA1A; ADRA1B
+Venlafaxine,Antidepressants,Bupropion,Antidepressants,0.4217,Yes,4,SLC6A3; SLC6A2; SLC6A4; KCNH2
+Fluoxetine,Antidepressants,Sertraline,Antidepressants,0.4196,Yes,11,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2A; CHRM5; CHRM1; ADRA2B; ADRA2A
+Chlorpromazine,Antipsychotics,Sertraline,Antidepressants,0.4186,No,16,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; MC5R; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Haloperidol,Antipsychotics,Amitriptyline,Antidepressants,0.4151,No,22,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2B; HTR2A; HRH2; HRH1; DRD5; DRD3; DRD2; DRD1; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; SLC6A3; HTR7
+Diazepam,Sedative-hypnotics,Zolpidem,Sedative-hypnotics,0.4095,Yes,11,GABRA3; GABRA2; GABRA1; GABA-A a3b3g2; GABA-A a3b2g2; GABA-A a2b3g2; GABA-A a2b2g2; GABA-A a1b3g2; GABA-A a1b2g2; GABA-A a1b1g2; TSPO
+Amitriptyline,Antidepressants,Mirtazapine,Antidepressants,0.4085,Yes,21,HTR2C; HTR2A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; HTR2B; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA1D; SLC6A4; SLC6A2; HTR6; HRH2; DRD2; DRD1; HTR7
+Haloperidol,Antipsychotics,Sertraline,Antidepressants,0.4063,No,13,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; CHRM5; CHRM1; ADRA2C; ADRA2B; ADRA2A; SLC6A3
+Sertraline,Antidepressants,Mirtazapine,Antidepressants,0.4046,Yes,12,HTR2C; HTR2A; ADRA2C; ADRA2B; ADRA2A; HTR2B; CHRM5; CHRM4; CHRM2; CHRM1; SLC6A4; SLC6A2
+Chlorpromazine,Antipsychotics,Quetiapine,Antipsychotics,0.4041,Yes,21,SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH1; DRD4; DRD3; DRD2; DRD1; CHRM5; CHRM4; CHRM2; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D
+Halothane,General anaesthetics,Desflurane,General anaesthetics,0.3932,Yes,0,
+Chlorpromazine,Antipsychotics,Risperidone,Antipsychotics,0.3914,Yes,22,SLC6A4; SIGMAR1; KCNH2; HTR7; HTR6; HTR2C; HTR2B; HTR2A; HTR1A; HRH2; HRH1; DRD5; DRD4; DRD3; DRD2; DRD1; CHRM1; ADRA2C; ADRA2B; ADRA2A; ADRA1D; CYP2D6
+Sevoflurane,General anaesthetics,Desflurane,General anaesthetics,0.3881,Yes,0,
+Chlorpromazine,Antipsychotics,Fluoxetine,Antidepressants,0.3806,No,17,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM3; CHRM1; ADRA2B; ADRA2A; KCNK2; CYP2D6; HTR1A; ACHE
+Procaine,Local anaesthetics,Chloroprocaine,Local anaesthetics,0.3782,Yes,1,PHLPP2
+Haloperidol,Antipsychotics,Mirtazapine,Antidepressants,0.3758,No,22,HTR7; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; ADRA1A; HTR2B; CHRM5; CHRM1; ADRA1D; SLC6A4; SLC6A2; HTR6; HTR1D; HRH2; DRD4; DRD2; DRD1
+Sertraline,Antidepressants,Bupropion,Antidepressants,0.3746,Yes,6,SLC6A3; SLC6A2; CYP2C19; SLC6A4; KCNH2; SIGMAR1
+Sertraline,Antidepressants,Venlafaxine,Antidepressants,0.3735,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Fluoxetine,Antidepressants,Amitriptyline,Antidepressants,0.3716,Yes,14,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM3; CHRM1; ADRA2B; ADRA2A; CYP2D6
+Risperidone,Antipsychotics,Sertraline,Antidepressants,0.3644,No,10,SLC6A4; SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; CHRM1; ADRA2C; ADRA2B; ADRA2A
+Chlorpromazine,Antipsychotics,Mirtazapine,Antidepressants,0.3547,No,23,HTR7; HTR2C; HTR2A; HTR1A; HRH1; DRD3; ADRA2C; ADRA2B; ADRA2A; HTR2B; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; ADRA1D; SLC6A4; SLC6A2; HTR6; HRH2; DRD4; DRD2; DRD1
+Haloperidol,Antipsychotics,Fluoxetine,Antidepressants,0.3506,No,14,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM1; ADRA2B; ADRA2A; KCNK2; HTR1A; SLC6A3
+Buspirone,Anxiolytics,Quetiapine,Antipsychotics,0.3503,No,10,SIGMAR1; KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Haloperidol,Antipsychotics,Venlafaxine,Antidepressants,0.3491,No,8,SLC6A4; SLC6A2; SLC6A3; KCNH2; OPRM1; OPRK1; OPRD1; GRIN2B
+Escitalopram,Antidepressants,Imipramine,Antidepressants,0.3491,Yes,9,SLC6A4; SLC6A2; KCNH2; HTR2C; HRH1; SIGMAR1; HTR6; HTR2B; ADRA1D
+Sertraline,Antidepressants,Escitalopram,Antidepressants,0.3459,Yes,6,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B
+Alprazolam,Sedative-hypnotics,Zolpidem,Sedative-hypnotics,0.3435,Yes,9,GABRA3; GABRA2; GABRA1; GABA-A a3b2g2; GABA-A a2b2g2; GABA-A a1b2g2; GABA-A a3b3g2; GABA-A a2b3g2; GABA-A a1b3g2
+Diazepam,Sedative-hypnotics,Lorazepam,Sedative-hypnotics,0.3431,Yes,0,
+Clozapine,Antipsychotics,Fluoxetine,Antidepressants,0.3356,No,14,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM3; CHRM1; ADRA2B; ADRA2A; HTR1A; HRH3
+Escitalopram,Antidepressants,Amitriptyline,Antidepressants,0.3288,Yes,9,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6
+Venlafaxine,Antidepressants,Imipramine,Antidepressants,0.3248,Yes,4,SLC6A4; SLC6A2; SLC6A3; KCNH2
+Buspirone,Anxiolytics,Risperidone,Antipsychotics,0.3206,No,11,SLC47A1; SIGMAR1; KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Risperidone,Antipsychotics,Fluoxetine,Antidepressants,0.3194,No,12,SLC6A4; SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; HRH3; CYP2D6; CHRM1; ADRA2B; ADRA2A; HTR1A
+Olanzapine,Antipsychotics,Fluoxetine,Antidepressants,0.3183,No,11,SLC6A4; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM3; CHRM1; ADRA2B; ADRA2A; HTR1A
+Fluoxetine,Antidepressants,Venlafaxine,Antidepressants,0.3182,Yes,6,SLC6A4; SLC6A3; SLC6A2; KCNH2; HRH3; MAOB
+Ketamine,General anaesthetics,Bupropion,Antidepressants,0.3129,No,0,
+Fluoxetine,Antidepressants,Escitalopram,Antidepressants,0.3057,Yes,6,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR6
+Ketamine,General anaesthetics,Venlafaxine,Antidepressants,0.3048,No,0,
+Quetiapine,Antipsychotics,Escitalopram,Antidepressants,0.3031,No,7,SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6
+Quetiapine,Antipsychotics,Fluoxetine,Antidepressants,0.3018,No,10,SIGMAR1; KCNH2; HTR6; HTR2C; HTR2A; CHRM5; CHRM1; ADRA2B; ADRA2A; HTR1A
+Olanzapine,Antipsychotics,Escitalopram,Antidepressants,0.2962,No,7,SLC6A4; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6
+Clozapine,Antipsychotics,Escitalopram,Antidepressants,0.2957,No,9,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6
+Desflurane,General anaesthetics,Methoxyflurane,General anaesthetics,0.2942,Yes,0,
+Fluoxetine,Antidepressants,Mirtazapine,Antidepressants,0.2939,Yes,11,HTR2C; HTR2A; ADRA2B; ADRA2A; HTR1A; CHRM5; CHRM3; CHRM1; SLC6A4; SLC6A2; HTR6
+Phenelzine,Antidepressants,Bupropion,Antidepressants,0.2911,Yes,1,CYP2C19
+Risperidone,Antipsychotics,Escitalopram,Antidepressants,0.2878,No,8,SLC6A4; SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6
+Buspirone,Anxiolytics,Olanzapine,Antipsychotics,0.2856,No,9,KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Haloperidol,Antipsychotics,Escitalopram,Antidepressants,0.2842,No,10,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6; OPRK1
+Halothane,General anaesthetics,Sevoflurane,General anaesthetics,0.2809,Yes,0,
+Venlafaxine,Antidepressants,Phenelzine,Antidepressants,0.2803,Yes,1,MAOB
+Escitalopram,Antidepressants,Mirtazapine,Antidepressants,0.2781,Yes,7,HTR2C; HRH1; HTR2B; ADRA1D; SLC6A4; SLC6A2; HTR6
+Fluoxetine,Antidepressants,Bupropion,Antidepressants,0.2747,Yes,5,SLC6A3; SLC6A2; SLC6A4; KCNH2; SIGMAR1
+Buspirone,Anxiolytics,Escitalopram,Antidepressants,0.2733,No,5,SIGMAR1; KCNH2; HTR2C; HTR2B; ADRA1D
+Escitalopram,Antidepressants,Venlafaxine,Antidepressants,0.2728,Yes,4,SLC6A4; SLC6A2; KCNH2; OPRK1
+Chlorpromazine,Antipsychotics,Venlafaxine,Antidepressants,0.2727,No,7,SLC6A4; SLC6A3; SLC6A2; KCNH2; OPRM1; OPRK1; OPRD1
+Escitalopram,Antidepressants,Duloxetine,Antidepressants,0.2669,Yes,3,SLC6A4; SLC6A2; KCNH2
+Chlorpromazine,Antipsychotics,Escitalopram,Antidepressants,0.2657,No,10,SLC6A4; SLC6A2; SIGMAR1; KCNH2; HTR2C; HTR2B; HRH1; ADRA1D; HTR6; OPRK1
+Buspirone,Anxiolytics,Clozapine,Antipsychotics,0.2616,No,10,SIGMAR1; KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Haloperidol,Antipsychotics,Bupropion,Antidepressants,0.2600,No,5,SLC6A2; SLC6A4; SLC6A3; KCNH2; SIGMAR1
+Imipramine,Antidepressants,Bupropion,Antidepressants,0.2598,Yes,5,SLC6A2; SLC6A3; SLC6A4; KCNH2; SIGMAR1
+Lorazepam,Sedative-hypnotics,Alprazolam,Sedative-hypnotics,0.2596,Yes,0,
+Escitalopram,Antidepressants,Bupropion,Antidepressants,0.2556,Yes,4,SLC6A2; SLC6A4; KCNH2; SIGMAR1
+Buspirone,Anxiolytics,Mirtazapine,Antidepressants,0.2535,No,8,HTR7; HTR2C; HTR2A; HTR1A; DRD3; HTR2B; ADRA1D; DRD2
+Buspirone,Anxiolytics,Imipramine,Antidepressants,0.2493,No,8,KCNH2; HTR2C; HTR2A; DRD2; SIGMAR1; HTR2B; DRD3; ADRA1D
+Venlafaxine,Antidepressants,Mirtazapine,Antidepressants,0.2488,Yes,2,SLC6A4; SLC6A2
+Venlafaxine,Antidepressants,Amitriptyline,Antidepressants,0.2483,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Fluoxetine,Antidepressants,Duloxetine,Antidepressants,0.2456,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Amitriptyline,Antidepressants,Bupropion,Antidepressants,0.2451,Yes,6,SLC6A3; SLC6A2; CYP2C19; SLC6A4; KCNH2; SIGMAR1
+Clozapine,Antipsychotics,Venlafaxine,Antidepressants,0.2450,No,4,SLC6A4; SLC6A2; KCNH2; HRH3
+Ketamine,General anaesthetics,Sertraline,Antidepressants,0.2431,No,0,
+Duloxetine,Antidepressants,Bupropion,Antidepressants,0.2431,Yes,4,SLC6A3; SLC6A2; SLC6A4; KCNH2
+Bupivacaine,Local anaesthetics,Venlafaxine,Antidepressants,0.2429,No,1,OPRD1
+Ropivacaine,Local anaesthetics,Venlafaxine,Antidepressants,0.2421,No,1,OPRD1
+Sertraline,Antidepressants,Phenelzine,Antidepressants,0.2415,Yes,1,CYP2C19
+Lidocaine,Local anaesthetics,Bupivacaine,Local anaesthetics,0.2363,Yes,1,BCHE
+Ketamine,General anaesthetics,Ropivacaine,Local anaesthetics,0.2357,No,0,
+Lidocaine,Local anaesthetics,Ropivacaine,Local anaesthetics,0.2333,Yes,1,BCHE
+Lidocaine,Local anaesthetics,Phenelzine,Antidepressants,0.2325,No,0,
+Ketamine,General anaesthetics,Lidocaine,Local anaesthetics,0.2319,No,0,
+Buspirone,Anxiolytics,Amitriptyline,Antidepressants,0.2315,No,9,SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A; DRD3; DRD2; ADRA1D; HTR7
+Ketamine,General anaesthetics,Bupivacaine,Local anaesthetics,0.2314,No,0,
+Ketamine,General anaesthetics,Escitalopram,Antidepressants,0.2302,No,0,
+Lidocaine,Local anaesthetics,Venlafaxine,Antidepressants,0.2297,No,0,
+Ketamine,General anaesthetics,Phenelzine,Antidepressants,0.2292,No,0,
+Ropivacaine,Local anaesthetics,Bupropion,Antidepressants,0.2286,No,0,
+Olanzapine,Antipsychotics,Venlafaxine,Antidepressants,0.2282,No,2,SLC6A4; KCNH2
+Buspirone,Anxiolytics,Sertraline,Antidepressants,0.2257,No,5,SIGMAR1; KCNH2; HTR2C; HTR2B; HTR2A
+Bupivacaine,Local anaesthetics,Bupropion,Antidepressants,0.2247,No,0,
+Ropivacaine,Local anaesthetics,Fluoxetine,Antidepressants,0.2237,No,4,CYP2D6; HTR1A; HTR2A; HTR6
+Ropivacaine,Local anaesthetics,Imipramine,Antidepressants,0.2230,No,4,CYP2D6; HTR2B; HTR2A; HTR6
+Bupivacaine,Local anaesthetics,Fluoxetine,Antidepressants,0.2210,No,4,CYP2D6; HTR2A; HTR1A; HTR6
+Bupivacaine,Local anaesthetics,Imipramine,Antidepressants,0.2209,No,4,CYP2D6; HTR2B; HTR2A; HTR6
+Sertraline,Antidepressants,Duloxetine,Antidepressants,0.2199,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Venlafaxine,Antidepressants,Duloxetine,Antidepressants,0.2194,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Ropivacaine,Local anaesthetics,Sertraline,Antidepressants,0.2189,No,2,HTR2B; HTR2A
+Lorazepam,Sedative-hypnotics,Zolpidem,Sedative-hypnotics,0.2189,Yes,0,
+Fluoxetine,Antidepressants,Phenelzine,Antidepressants,0.2153,Yes,2,CYP2D6; MAOB
+Risperidone,Antipsychotics,Venlafaxine,Antidepressants,0.2144,No,3,SLC6A4; KCNH2; HRH3
+Ropivacaine,Local anaesthetics,Haloperidol,Antipsychotics,0.2136,No,7,HTR2B; HTR1A; HTR2A; HTR7; ADRA1B; HTR6; OPRD1
+Buspirone,Anxiolytics,Haloperidol,Antipsychotics,0.2127,No,10,SIGMAR1; KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Bupivacaine,Local anaesthetics,Sertraline,Antidepressants,0.2123,No,2,HTR2B; HTR2A
+Bupivacaine,Local anaesthetics,Haloperidol,Antipsychotics,0.2081,No,7,HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6; OPRD1
+Ketamine,General anaesthetics,Fluoxetine,Antidepressants,0.2075,No,0,
+Mirtazapine,Antidepressants,Bupropion,Antidepressants,0.2067,Yes,2,SLC6A4; SLC6A2
+Chlorpromazine,Antipsychotics,Bupropion,Antidepressants,0.2064,No,5,SLC6A3; SLC6A2; SLC6A4; KCNH2; SIGMAR1
+Lidocaine,Local anaesthetics,Bupropion,Antidepressants,0.2036,No,0,
+Ketamine,General anaesthetics,Haloperidol,Antipsychotics,0.2035,No,1,GRIN1
+Ethosuximide,Antiepileptics,Levetiracetam,Antiepileptics,0.2032,Yes,0,
+Ropivacaine,Local anaesthetics,Mirtazapine,Antidepressants,0.2002,No,5,HTR2B; HTR1A; HTR2A; HTR7; HTR6
+Buspirone,Anxiolytics,Chlorpromazine,Antipsychotics,0.1999,No,10,SIGMAR1; KCNH2; HTR7; HTR2C; HTR2B; HTR2A; HTR1A; DRD3; DRD2; ADRA1D
+Bupivacaine,Local anaesthetics,Mirtazapine,Antidepressants,0.1977,No,5,HTR2B; HTR2A; HTR1A; HTR7; HTR6
+Imipramine,Antidepressants,Phenelzine,Antidepressants,0.1954,Yes,1,CYP2D6
+Quetiapine,Antipsychotics,Venlafaxine,Antidepressants,0.1951,No,1,KCNH2
+Clozapine,Antipsychotics,Bupropion,Antidepressants,0.1949,No,4,SLC6A2; SLC6A4; KCNH2; SIGMAR1
+Lidocaine,Local anaesthetics,Escitalopram,Antidepressants,0.1933,No,0,
+Duloxetine,Antidepressants,Imipramine,Antidepressants,0.1923,Yes,4,SLC6A4; SLC6A2; SLC6A3; KCNH2
+Halothane,General anaesthetics,Methoxyflurane,General anaesthetics,0.1922,Yes,0,
+Olanzapine,Antipsychotics,Bupropion,Antidepressants,0.1918,No,2,SLC6A4; KCNH2
+Ropivacaine,Local anaesthetics,Chlorpromazine,Antipsychotics,0.1917,No,8,CYP2D6; HTR2B; HTR1A; HTR2A; HTR7; HTR6; BCHE; OPRD1
+Buspirone,Anxiolytics,Fluoxetine,Antidepressants,0.1908,No,5,SIGMAR1; KCNH2; HTR2C; HTR2A; HTR1A
+Ketamine,General anaesthetics,Duloxetine,Antidepressants,0.1898,No,0,
+Bupivacaine,Local anaesthetics,Phenelzine,Antidepressants,0.1878,No,1,CYP2D6
+Ropivacaine,Local anaesthetics,Phenelzine,Antidepressants,0.1877,No,1,CYP2D6
+Lidocaine,Local anaesthetics,Mirtazapine,Antidepressants,0.1864,No,2,DRD3; DRD4
+Bupivacaine,Local anaesthetics,Chlorpromazine,Antipsychotics,0.1862,No,8,CYP2D6; HTR2B; HTR2A; HTR1A; HTR7; HTR6; OPRD1; BCHE
+Procaine,Local anaesthetics,Phenelzine,Antidepressants,0.1850,No,1,MAOA
+Lidocaine,Local anaesthetics,Fluoxetine,Antidepressants,0.1830,No,0,
+Amitriptyline,Antidepressants,Phenelzine,Antidepressants,0.1829,Yes,2,CYP2D6; CYP2C19
+Bupivacaine,Local anaesthetics,Escitalopram,Antidepressants,0.1819,No,2,HTR2B; HTR6
+Ropivacaine,Local anaesthetics,Escitalopram,Antidepressants,0.1812,No,2,HTR2B; HTR6
+Escitalopram,Antidepressants,Phenelzine,Antidepressants,0.1802,Yes,0,
+Procaine,Local anaesthetics,Lidocaine,Local anaesthetics,0.1794,Yes,0,
+Phenelzine,Antidepressants,Mirtazapine,Antidepressants,0.1787,Yes,0,
+Procaine,Local anaesthetics,Bupropion,Antidepressants,0.1763,No,1,SIGMAR1
+Propofol,General anaesthetics,Escitalopram,Antidepressants,0.1756,No,3,SLC6A2; HTR2C; HTR2B
+Ropivacaine,Local anaesthetics,Risperidone,Antipsychotics,0.1744,No,7,CYP2D6; HTR2B; HTR1A; HTR2A; HTR7; ADRA1B; HTR6
+Quetiapine,Antipsychotics,Bupropion,Antidepressants,0.1741,No,2,KCNH2; SIGMAR1
+Bupivacaine,Local anaesthetics,Risperidone,Antipsychotics,0.1740,No,7,CYP2D6; HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6
+Chlorpromazine,Antipsychotics,Phenelzine,Antidepressants,0.1738,No,2,KDM1A; CYP2D6
+Lidocaine,Local anaesthetics,Sertraline,Antidepressants,0.1723,No,0,
+Procaine,Local anaesthetics,Venlafaxine,Antidepressants,0.1715,No,1,HRH3
+Lidocaine,Local anaesthetics,Imipramine,Antidepressants,0.1709,No,1,DRD3
+Ropivacaine,Local anaesthetics,Amitriptyline,Antidepressants,0.1698,No,5,CYP2D6; HTR2B; HTR2A; HTR6; HTR7
+Bupivacaine,Local anaesthetics,Amitriptyline,Antidepressants,0.1688,No,5,CYP2D6; HTR2B; HTR2A; HTR6; HTR7
+Risperidone,Antipsychotics,Bupropion,Antidepressants,0.1680,No,3,SLC6A4; KCNH2; SIGMAR1
+Ketamine,General anaesthetics,Ethosuximide,Antiepileptics,0.1667,No,0,
+Lidocaine,Local anaesthetics,Duloxetine,Antidepressants,0.1658,No,0,
+Alprazolam,Sedative-hypnotics,Zopiclone,Sedative-hypnotics,0.1641,Yes,3,GABRA1; GABA-A a3b2g2; GABA-A a2b2g2
+Haloperidol,Antipsychotics,Phenelzine,Antidepressants,0.1641,No,0,
+Duloxetine,Antidepressants,Amitriptyline,Antidepressants,0.1638,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Bupivacaine,Local anaesthetics,Quetiapine,Antipsychotics,0.1638,No,6,HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6
+Ropivacaine,Local anaesthetics,Levetiracetam,Antiepileptics,0.1635,No,0,
+Bupivacaine,Local anaesthetics,Levetiracetam,Antiepileptics,0.1631,No,0,
+Ropivacaine,Local anaesthetics,Olanzapine,Antipsychotics,0.1624,No,6,HTR2B; HTR1A; HTR2A; HTR7; ADRA1B; HTR6
+Risperidone,Antipsychotics,Phenelzine,Antidepressants,0.1615,No,1,CYP2D6
+Ropivacaine,Local anaesthetics,Quetiapine,Antipsychotics,0.1613,No,6,HTR2B; HTR1A; HTR2A; HTR7; ADRA1B; HTR6
+Procaine,Local anaesthetics,Fluoxetine,Antidepressants,0.1612,No,4,HRH3; SIGMAR1; HTR2A; HTR2C
+Procaine,Local anaesthetics,Escitalopram,Antidepressants,0.1611,No,2,SIGMAR1; HTR2C
+Bupivacaine,Local anaesthetics,Olanzapine,Antipsychotics,0.1603,No,6,HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6
+Bupivacaine,Local anaesthetics,Buspirone,Anxiolytics,0.1598,No,4,HTR2B; HTR2A; HTR1A; HTR7
+Buspirone,Anxiolytics,Bupropion,Antidepressants,0.1592,No,2,KCNH2; SIGMAR1
+Ketamine,General anaesthetics,Imipramine,Antidepressants,0.1582,No,0,
+Ropivacaine,Local anaesthetics,Buspirone,Anxiolytics,0.1582,No,4,HTR2B; HTR1A; HTR2A; HTR7
+Duloxetine,Antidepressants,Phenelzine,Antidepressants,0.1572,Yes,0,
+Phenobarbital,Sedative-hypnotics,Phenytoin,Antiepileptics,0.1569,No,0,
+Ropivacaine,Local anaesthetics,Clozapine,Antipsychotics,0.1568,No,6,HTR2B; HTR1A; HTR2A; HTR7; ADRA1B; HTR6
+Procaine,Local anaesthetics,Amitriptyline,Antidepressants,0.1566,No,6,SIGMAR1; HTR2A; HTR2C; SCN9A; SCN5A; SCN2A
+Procaine,Local anaesthetics,Sertraline,Antidepressants,0.1559,No,3,SIGMAR1; HTR2A; HTR2C
+Bupivacaine,Local anaesthetics,Clozapine,Antipsychotics,0.1547,No,6,HTR2B; HTR2A; HTR1A; HTR7; ADRA1B; HTR6
+Lidocaine,Local anaesthetics,Haloperidol,Antipsychotics,0.1546,No,2,DRD4; DRD3
+Sevoflurane,General anaesthetics,Methoxyflurane,General anaesthetics,0.1539,Yes,0,
+Ketamine,General anaesthetics,Procaine,Local anaesthetics,0.1537,No,0,
+Bupivacaine,Local anaesthetics,Ethosuximide,Antiepileptics,0.1517,No,0,
+Zolpidem,Sedative-hypnotics,Zopiclone,Sedative-hypnotics,0.1510,Yes,3,GABRA1; GABA-A a3b2g2; GABA-A a2b2g2
+Ketamine,General anaesthetics,Chlorpromazine,Antipsychotics,0.1510,No,0,
+Olanzapine,Antipsychotics,Phenelzine,Antidepressants,0.1476,No,0,
+Lidocaine,Local anaesthetics,Risperidone,Antipsychotics,0.1463,No,2,DRD4; DRD3
+Chloroprocaine,Local anaesthetics,Lidocaine,Local anaesthetics,0.1460,Yes,0,
+Ropivacaine,Local anaesthetics,Ethosuximide,Antiepileptics,0.1453,No,0,
+Haloperidol,Antipsychotics,Duloxetine,Antidepressants,0.1447,No,4,SLC6A4; SLC6A2; SLC6A3; KCNH2
+Ketamine,General anaesthetics,Mirtazapine,Antidepressants,0.1429,No,0,
+Lidocaine,Local anaesthetics,Olanzapine,Antipsychotics,0.1428,No,2,DRD4; DRD3
+Clozapine,Antipsychotics,Phenelzine,Antidepressants,0.1411,No,0,
+Ketamine,General anaesthetics,Amitriptyline,Antidepressants,0.1408,No,0,
+Ketamine,General anaesthetics,Phenytoin,Antiepileptics,0.1390,No,0,
+Phenytoin,Antiepileptics,Venlafaxine,Antidepressants,0.1382,No,1,HRH3
+Procaine,Local anaesthetics,Imipramine,Antidepressants,0.1378,No,3,SIGMAR1; HTR2A; HTR2C
+Chloroprocaine,Local anaesthetics,Bupropion,Antidepressants,0.1377,No,0,
+Ethosuximide,Antiepileptics,Bupropion,Antidepressants,0.1361,No,0,
+Lidocaine,Local anaesthetics,Chlorpromazine,Antipsychotics,0.1358,No,3,DRD4; DRD3; BCHE
+Procaine,Local anaesthetics,Mirtazapine,Antidepressants,0.1356,No,2,HTR2A; HTR2C
+Ketamine,General anaesthetics,Levetiracetam,Antiepileptics,0.1351,No,0,
+Chlorpromazine,Antipsychotics,Duloxetine,Antidepressants,0.1343,No,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Bupivacaine,Local anaesthetics,Duloxetine,Antidepressants,0.1343,No,0,
+Ropivacaine,Local anaesthetics,Duloxetine,Antidepressants,0.1341,No,0,
+Diazepam,Sedative-hypnotics,Zopiclone,Sedative-hypnotics,0.1335,Yes,3,GABRA1; GABA-A a3b2g2; GABA-A a2b2g2
+Lidocaine,Local anaesthetics,Amitriptyline,Antidepressants,0.1334,No,1,DRD3
+Propofol,General anaesthetics,Sertraline,Antidepressants,0.1318,No,3,SLC6A2; HTR2C; HTR2B
+Propofol,General anaesthetics,Ketamine,General anaesthetics,0.1300,Yes,0,
+Ketamine,General anaesthetics,Chloroprocaine,Local anaesthetics,0.1299,No,0,
+Lidocaine,Local anaesthetics,Quetiapine,Antipsychotics,0.1293,No,2,DRD4; DRD3
+Lidocaine,Local anaesthetics,Clozapine,Antipsychotics,0.1288,No,2,DRD4; DRD3
+Buspirone,Anxiolytics,Venlafaxine,Antidepressants,0.1284,No,1,KCNH2
+Propofol,General anaesthetics,Bupropion,Antidepressants,0.1276,No,1,SLC6A2
+Propofol,General anaesthetics,Phenelzine,Antidepressants,0.1274,No,0,
+Phenytoin,Antiepileptics,Phenelzine,Antidepressants,0.1274,No,0,
+Chloroprocaine,Local anaesthetics,Venlafaxine,Antidepressants,0.1262,No,0,
+Duloxetine,Antidepressants,Mirtazapine,Antidepressants,0.1259,Yes,2,SLC6A4; SLC6A2
+Levetiracetam,Antiepileptics,Bupropion,Antidepressants,0.1256,No,0,
+Lidocaine,Local anaesthetics,Ethosuximide,Antiepileptics,0.1255,No,0,
+Lorazepam,Sedative-hypnotics,Zopiclone,Sedative-hypnotics,0.1253,Yes,0,
+Propofol,General anaesthetics,Imipramine,Antidepressants,0.1242,No,3,SLC6A2; HTR2C; HTR2B
+Chloroprocaine,Local anaesthetics,Phenelzine,Antidepressants,0.1223,No,0,
+Propofol,General anaesthetics,Venlafaxine,Antidepressants,0.1218,No,1,SLC6A2
+Bupivacaine,Local anaesthetics,Phenytoin,Antiepileptics,0.1216,No,0,
+Quetiapine,Antipsychotics,Phenelzine,Antidepressants,0.1213,No,0,
+Lidocaine,Local anaesthetics,Buspirone,Anxiolytics,0.1212,No,1,DRD3
+Procaine,Local anaesthetics,Clozapine,Antipsychotics,0.1211,No,4,HRH3; SIGMAR1; HTR2A; HTR2C
+Propofol,General anaesthetics,Lidocaine,Local anaesthetics,0.1191,No,0,
+Lidocaine,Local anaesthetics,Phenytoin,Antiepileptics,0.1187,No,0,
+Propofol,General anaesthetics,Mirtazapine,Antidepressants,0.1183,No,3,HTR2C; HTR2B; SLC6A2
+Etomidate,General anaesthetics,Zolpidem,Sedative-hypnotics,0.1182,No,1,GABA-A a2b2g2
+Ropivacaine,Local anaesthetics,Phenytoin,Antiepileptics,0.1169,No,0,
+Procaine,Local anaesthetics,Haloperidol,Antipsychotics,0.1162,No,3,SIGMAR1; HTR2A; HTR2C
+Chloroprocaine,Local anaesthetics,Escitalopram,Antidepressants,0.1160,No,0,
+Chloroprocaine,Local anaesthetics,Duloxetine,Antidepressants,0.1158,No,0,
+Propofol,General anaesthetics,Fluoxetine,Antidepressants,0.1157,No,2,SLC6A2; HTR2C
+Phenytoin,Antiepileptics,Fluoxetine,Antidepressants,0.1153,No,1,HRH3
+Phenytoin,Antiepileptics,Bupropion,Antidepressants,0.1149,No,0,
+Phenytoin,Antiepileptics,Sertraline,Antidepressants,0.1141,No,0,
+Propofol,General anaesthetics,Chlorpromazine,Antipsychotics,0.1139,No,4,SLC6A2; HTR2C; HTR2B; PTGS1
+Propofol,General anaesthetics,Amitriptyline,Antidepressants,0.1137,No,3,SLC6A2; HTR2C; HTR2B
+Chloroprocaine,Local anaesthetics,Phenytoin,Antiepileptics,0.1131,No,0,
+Clozapine,Antipsychotics,Duloxetine,Antidepressants,0.1130,No,3,SLC6A4; SLC6A2; KCNH2
+Methoxyflurane,General anaesthetics,Benzodiazepine,Anxiolytics,0.1130,No,0,
+Procaine,Local anaesthetics,Buspirone,Anxiolytics,0.1123,No,3,SIGMAR1; HTR2A; HTR2C
+Ketamine,General anaesthetics,Buspirone,Anxiolytics,0.1122,No,0,
+Procaine,Local anaesthetics,Quetiapine,Antipsychotics,0.1105,No,3,SIGMAR1; HTR2A; HTR2C
+Procaine,Local anaesthetics,Risperidone,Antipsychotics,0.1100,No,4,HRH3; SIGMAR1; HTR2A; HTR2C
+Ketamine,General anaesthetics,Olanzapine,Antipsychotics,0.1097,No,0,
+Chloroprocaine,Local anaesthetics,Sertraline,Antidepressants,0.1094,No,0,
+Phenytoin,Antiepileptics,Escitalopram,Antidepressants,0.1091,No,0,
+Buspirone,Anxiolytics,Levetiracetam,Antiepileptics,0.1091,No,2,DPP4; DPP8
+Etomidate,General anaesthetics,Zopiclone,Sedative-hypnotics,0.1091,No,1,GABA-A a2b2g2
+Procaine,Local anaesthetics,Bupivacaine,Local anaesthetics,0.1088,Yes,1,HTR2A
+Propofol,General anaesthetics,Procaine,Local anaesthetics,0.1085,No,1,HTR2C
+Ketamine,General anaesthetics,Clozapine,Antipsychotics,0.1082,No,0,
+Olanzapine,Antipsychotics,Duloxetine,Antidepressants,0.1074,No,2,SLC6A4; KCNH2
+Procaine,Local anaesthetics,Ropivacaine,Local anaesthetics,0.1073,Yes,1,HTR2A
+Procaine,Local anaesthetics,Olanzapine,Antipsychotics,0.1072,No,2,HTR2A; HTR2C
+Propofol,General anaesthetics,Duloxetine,Antidepressants,0.1070,No,1,SLC6A2
+Ketamine,General anaesthetics,Quetiapine,Antipsychotics,0.1070,No,0,
+Chloroprocaine,Local anaesthetics,Fluoxetine,Antidepressants,0.1070,No,0,
+Phenytoin,Antiepileptics,Ethosuximide,Antiepileptics,0.1063,Yes,0,
+Risperidone,Antipsychotics,Duloxetine,Antidepressants,0.1057,No,2,SLC6A4; KCNH2
+Procaine,Local anaesthetics,Duloxetine,Antidepressants,0.1057,No,0,
+Lidocaine,Local anaesthetics,Levetiracetam,Antiepileptics,0.1050,No,0,
+Procaine,Local anaesthetics,Ethosuximide,Antiepileptics,0.1040,No,0,
+Phenytoin,Antiepileptics,Imipramine,Antidepressants,0.1034,No,0,
+Phenytoin,Antiepileptics,Duloxetine,Antidepressants,0.1026,No,0,
+Propofol,General anaesthetics,Haloperidol,Antipsychotics,0.1024,No,3,SLC6A2; HTR2C; HTR2B
+Procaine,Local anaesthetics,Phenytoin,Antiepileptics,0.1020,No,1,HRH3
+Buspirone,Anxiolytics,Phenelzine,Antidepressants,0.1016,No,0,
+Etomidate,General anaesthetics,Lorazepam,Sedative-hypnotics,0.1015,No,0,
+Procaine,Local anaesthetics,Chlorpromazine,Antipsychotics,0.1012,No,3,SIGMAR1; HTR2A; HTR2C
+Chloroprocaine,Local anaesthetics,Mirtazapine,Antidepressants,0.0995,No,0,
+Ethosuximide,Antiepileptics,Venlafaxine,Antidepressants,0.0984,No,0,
+Procaine,Local anaesthetics,Levetiracetam,Antiepileptics,0.0979,No,0,
+Ketamine,General anaesthetics,Risperidone,Antipsychotics,0.0978,No,0,
+Propofol,General anaesthetics,Bupivacaine,Local anaesthetics,0.0973,No,1,HTR2B
+Phenytoin,Antiepileptics,Mirtazapine,Antidepressants,0.0967,No,0,
+Ethosuximide,Antiepileptics,Phenelzine,Antidepressants,0.0964,No,0,
+Propofol,General anaesthetics,Clozapine,Antipsychotics,0.0951,No,3,SLC6A2; HTR2C; HTR2B
+Propofol,General anaesthetics,Ropivacaine,Local anaesthetics,0.0943,No,1,HTR2B
+Chloroprocaine,Local anaesthetics,Amitriptyline,Antidepressants,0.0926,No,0,
+Propofol,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0912,No,2,GABA-A a1b3g2; GABA-A a1b2g2
+Propofol,General anaesthetics,Quetiapine,Antipsychotics,0.0911,No,2,HTR2C; HTR2B
+Buspirone,Anxiolytics,Duloxetine,Antidepressants,0.0911,No,1,KCNH2
+Valproate,Antiepileptics,Ethosuximide,Antiepileptics,0.0909,Yes,0,
+Chloroprocaine,Local anaesthetics,Imipramine,Antidepressants,0.0904,No,0,
+Bupivacaine,Local anaesthetics,Phenobarbital,Sedative-hypnotics,0.0897,No,0,
+Propofol,General anaesthetics,Olanzapine,Antipsychotics,0.0894,No,2,HTR2C; HTR2B
+Ketamine,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0879,No,0,
+Etomidate,General anaesthetics,Diazepam,Sedative-hypnotics,0.0879,No,1,GABA-A a2b2g2
+Phenobarbital,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0873,No,0,
+Lidocaine,Local anaesthetics,Phenobarbital,Sedative-hypnotics,0.0864,No,0,
+Phenytoin,Antiepileptics,Amitriptyline,Antidepressants,0.0862,No,0,
+Ropivacaine,Local anaesthetics,Phenobarbital,Sedative-hypnotics,0.0861,No,0,
+Methoxyflurane,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0857,No,0,
+Etomidate,General anaesthetics,Benzodiazepine,Anxiolytics,0.0851,No,0,
+Phenytoin,Antiepileptics,Levetiracetam,Antiepileptics,0.0848,Yes,0,
+Propofol,General anaesthetics,Buspirone,Anxiolytics,0.0843,No,2,HTR2C; HTR2B
+Phenobarbital,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0841,No,0,
+Levetiracetam,Antiepileptics,Phenelzine,Antidepressants,0.0840,No,0,
+Propofol,General anaesthetics,Diazepam,Sedative-hypnotics,0.0839,No,3,GABA-A a1b3g2; GABA-A a1b2g2; TRPV1
+Etomidate,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0834,No,1,GABA-A a2b2g2
+Levetiracetam,Antiepileptics,Venlafaxine,Antidepressants,0.0817,No,0,
+Phenytoin,Antiepileptics,Clozapine,Antipsychotics,0.0814,No,1,HRH3
+Propofol,General anaesthetics,Valproate,Antiepileptics,0.0809,No,0,
+Propofol,General anaesthetics,Phenytoin,Antiepileptics,0.0809,No,0,
+Phenobarbital,Sedative-hypnotics,Phenelzine,Antidepressants,0.0808,No,0,
+Chloroprocaine,Local anaesthetics,Ropivacaine,Local anaesthetics,0.0802,Yes,0,
+Chloroprocaine,Local anaesthetics,Bupivacaine,Local anaesthetics,0.0796,Yes,0,
+Buspirone,Anxiolytics,Phenytoin,Antiepileptics,0.0795,No,0,
+Propofol,General anaesthetics,Risperidone,Antipsychotics,0.0794,No,2,HTR2C; HTR2B
+Chloroprocaine,Local anaesthetics,Olanzapine,Antipsychotics,0.0789,No,0,
+Phenytoin,Antiepileptics,Quetiapine,Antipsychotics,0.0783,No,0,
+Methoxyflurane,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0777,No,0,
+Phenytoin,Antiepileptics,Chlorpromazine,Antipsychotics,0.0775,No,0,
+Quetiapine,Antipsychotics,Duloxetine,Antidepressants,0.0769,No,1,KCNH2
+Chloroprocaine,Local anaesthetics,Clozapine,Antipsychotics,0.0769,No,0,
+Chloroprocaine,Local anaesthetics,Levetiracetam,Antiepileptics,0.0759,No,0,
+Benzodiazepine,Anxiolytics,Lamotrigine,Antiepileptics,0.0756,No,0,
+Methoxyflurane,General anaesthetics,Phenytoin,Antiepileptics,0.0751,No,0,
+Desflurane,General anaesthetics,Benzodiazepine,Anxiolytics,0.0751,No,0,
+Chloroprocaine,Local anaesthetics,Buspirone,Anxiolytics,0.0750,No,0,
+Desflurane,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0750,No,0,
+Chloroprocaine,Local anaesthetics,Haloperidol,Antipsychotics,0.0746,No,0,
+Phenytoin,Antiepileptics,Olanzapine,Antipsychotics,0.0734,No,0,
+Zolpidem,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0730,No,0,
+Propofol,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0730,No,0,
+Propofol,General anaesthetics,Ethosuximide,Antiepileptics,0.0729,No,0,
+Phenytoin,Antiepileptics,Risperidone,Antipsychotics,0.0713,No,1,HRH3
+Chloroprocaine,Local anaesthetics,Ethosuximide,Antiepileptics,0.0712,No,0,
+Phenobarbital,Sedative-hypnotics,Bupropion,Antidepressants,0.0691,No,0,
+Phenytoin,Antiepileptics,Haloperidol,Antipsychotics,0.0676,No,0,
+Methoxyflurane,General anaesthetics,Lamotrigine,Antiepileptics,0.0655,No,0,
+Methoxyflurane,General anaesthetics,Etomidate,General anaesthetics,0.0644,Yes,0,
+Chloroprocaine,Local anaesthetics,Quetiapine,Antipsychotics,0.0642,No,0,
+Etomidate,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0641,No,0,
+Chloroprocaine,Local anaesthetics,Chlorpromazine,Antipsychotics,0.0630,No,0,
+Chloroprocaine,Local anaesthetics,Phenobarbital,Sedative-hypnotics,0.0624,No,0,
+Desflurane,General anaesthetics,Phenytoin,Antiepileptics,0.0621,No,0,
+Phenobarbital,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0606,No,0,
+Sevoflurane,General anaesthetics,Carbamazepine,Antiepileptics,0.0604,No,0,
+Levetiracetam,Antiepileptics,Sertraline,Antidepressants,0.0603,No,0,
+Benzodiazepine,Anxiolytics,Ethosuximide,Antiepileptics,0.0600,No,0,
+Desflurane,General anaesthetics,Carbamazepine,Antiepileptics,0.0593,No,0,
+Chloroprocaine,Local anaesthetics,Risperidone,Antipsychotics,0.0585,No,0,
+Benzodiazepine,Anxiolytics,Phenelzine,Antidepressants,0.0577,No,0,
+Desflurane,General anaesthetics,Etomidate,General anaesthetics,0.0566,Yes,0,
+Propofol,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0563,No,2,GABA-A a1b2g2; GABA-A a1b3g2
+Phenobarbital,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0563,No,0,
+Buspirone,Anxiolytics,Ethosuximide,Antiepileptics,0.0558,No,0,
+Ethosuximide,Antiepileptics,Haloperidol,Antipsychotics,0.0554,No,0,
+Phenobarbital,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0550,No,0,
+Levetiracetam,Antiepileptics,Fluoxetine,Antidepressants,0.0549,No,0,
+Ketamine,General anaesthetics,Benzodiazepine,Anxiolytics,0.0547,No,0,
+Levetiracetam,Antiepileptics,Mirtazapine,Antidepressants,0.0545,No,0,
+Ethosuximide,Antiepileptics,Escitalopram,Antidepressants,0.0544,No,0,
+Ethosuximide,Antiepileptics,Fluoxetine,Antidepressants,0.0542,No,0,
+Lidocaine,Local anaesthetics,Benzodiazepine,Anxiolytics,0.0541,No,0,
+Procaine,Local anaesthetics,Benzodiazepine,Anxiolytics,0.0536,No,0,
+Procaine,Local anaesthetics,Phenobarbital,Sedative-hypnotics,0.0534,No,0,
+Levetiracetam,Antiepileptics,Escitalopram,Antidepressants,0.0532,No,0,
+Etomidate,General anaesthetics,Phenytoin,Antiepileptics,0.0530,No,0,
+Ethosuximide,Antiepileptics,Sertraline,Antidepressants,0.0529,No,0,
+Phenobarbital,Sedative-hypnotics,Buspirone,Anxiolytics,0.0526,No,0,
+Methoxyflurane,General anaesthetics,Procaine,Local anaesthetics,0.0525,No,0,
+Levetiracetam,Antiepileptics,Haloperidol,Antipsychotics,0.0523,No,0,
+Phenobarbital,Sedative-hypnotics,Duloxetine,Antidepressants,0.0521,No,0,
+Halothane,General anaesthetics,Phenytoin,Antiepileptics,0.0515,No,0,
+Halothane,General anaesthetics,Benzodiazepine,Anxiolytics,0.0514,No,0,
+Chloroprocaine,Local anaesthetics,Benzodiazepine,Anxiolytics,0.0510,No,0,
+Propofol,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0508,No,0,
+Diazepam,Sedative-hypnotics,Phenytoin,Antiepileptics,0.0508,No,0,
+Propofol,General anaesthetics,Benzodiazepine,Anxiolytics,0.0501,No,0,
+Phenobarbital,Sedative-hypnotics,Sertraline,Antidepressants,0.0500,No,0,
+Methoxyflurane,General anaesthetics,Ketamine,General anaesthetics,0.0499,Yes,0,
+Halothane,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0490,No,0,
+Ethosuximide,Antiepileptics,Duloxetine,Antidepressants,0.0488,No,0,
+Desflurane,General anaesthetics,Lamotrigine,Antiepileptics,0.0483,No,0,
+Methoxyflurane,General anaesthetics,Propofol,General anaesthetics,0.0480,Yes,0,
+Lidocaine,Local anaesthetics,Zolpidem,Sedative-hypnotics,0.0479,No,0,
+Levetiracetam,Antiepileptics,Imipramine,Antidepressants,0.0479,No,0,
+Methoxyflurane,General anaesthetics,Lidocaine,Local anaesthetics,0.0473,No,0,
+Methoxyflurane,General anaesthetics,Duloxetine,Antidepressants,0.0470,No,0,
+Levetiracetam,Antiepileptics,Chlorpromazine,Antipsychotics,0.0470,No,0,
+Ethosuximide,Antiepileptics,Chlorpromazine,Antipsychotics,0.0469,No,0,
+Methoxyflurane,General anaesthetics,Phenelzine,Antidepressants,0.0466,No,0,
+Lidocaine,Local anaesthetics,Diazepam,Sedative-hypnotics,0.0465,No,0,
+Phenytoin,Antiepileptics,Carbamazepine,Antiepileptics,0.0455,Yes,0,
+Etomidate,General anaesthetics,Lamotrigine,Antiepileptics,0.0455,No,0,
+Sevoflurane,General anaesthetics,Lamotrigine,Antiepileptics,0.0448,No,0,
+Etomidate,General anaesthetics,Valproate,Antiepileptics,0.0447,No,0,
+Levetiracetam,Antiepileptics,Amitriptyline,Antidepressants,0.0439,No,0,
+Diazepam,Sedative-hypnotics,Valproate,Antiepileptics,0.0436,No,0,
+Phenobarbital,Sedative-hypnotics,Escitalopram,Antidepressants,0.0431,No,0,
+Desflurane,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0429,No,0,
+Benzodiazepine,Anxiolytics,Phenytoin,Antiepileptics,0.0425,No,0,
+Methoxyflurane,General anaesthetics,Escitalopram,Antidepressants,0.0423,No,0,
+Diazepam,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0423,No,0,
+Propofol,General anaesthetics,Levetiracetam,Antiepileptics,0.0418,No,0,
+Procaine,Local anaesthetics,Diazepam,Sedative-hypnotics,0.0417,No,0,
+Phenobarbital,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0415,No,0,
+Carbamazepine,Antiepileptics,Lamotrigine,Antiepileptics,0.0410,Yes,0,
+Ethosuximide,Antiepileptics,Imipramine,Antidepressants,0.0410,No,0,
+Methoxyflurane,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0410,No,0,
+Lorazepam,Sedative-hypnotics,Phenobarbital,Sedative-hypnotics,0.0407,Yes,0,
+Propofol,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0406,No,0,
+Methoxyflurane,General anaesthetics,Levetiracetam,Antiepileptics,0.0405,No,0,
+Methoxyflurane,General anaesthetics,Carbamazepine,Antiepileptics,0.0405,No,0,
+Ketamine,General anaesthetics,Diazepam,Sedative-hypnotics,0.0404,No,0,
+Diazepam,Sedative-hypnotics,Phenelzine,Antidepressants,0.0403,No,0,
+Sevoflurane,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0402,No,0,
+Benzodiazepine,Anxiolytics,Levetiracetam,Antiepileptics,0.0401,No,0,
+Procaine,Local anaesthetics,Topiramate,Antiepileptics,0.0400,No,0,
+Benzodiazepine,Anxiolytics,Valproate,Antiepileptics,0.0396,No,0,
+Etomidate,General anaesthetics,Ethosuximide,Antiepileptics,0.0396,No,0,
+Diazepam,Sedative-hypnotics,Duloxetine,Antidepressants,0.0395,No,0,
+Ethosuximide,Antiepileptics,Mirtazapine,Antidepressants,0.0393,No,0,
+Zolpidem,Sedative-hypnotics,Phenelzine,Antidepressants,0.0391,No,0,
+Ketamine,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0387,No,0,
+Zolpidem,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0384,No,0,
+Bupivacaine,Local anaesthetics,Valproate,Antiepileptics,0.0383,No,0,
+Bupivacaine,Local anaesthetics,Diazepam,Sedative-hypnotics,0.0383,No,0,
+Bupivacaine,Local anaesthetics,Zolpidem,Sedative-hypnotics,0.0382,No,0,
+Ropivacaine,Local anaesthetics,Zolpidem,Sedative-hypnotics,0.0381,No,0,
+Ketamine,General anaesthetics,Valproate,Antiepileptics,0.0380,No,0,
+Ropivacaine,Local anaesthetics,Diazepam,Sedative-hypnotics,0.0377,No,0,
+Phenobarbital,Sedative-hypnotics,Imipramine,Antidepressants,0.0376,No,0,
+Phenobarbital,Sedative-hypnotics,Topiramate,Antiepileptics,0.0375,No,0,
+Zolpidem,Sedative-hypnotics,Phenobarbital,Sedative-hypnotics,0.0374,Yes,0,
+Etomidate,General anaesthetics,Ketamine,General anaesthetics,0.0370,Yes,0,
+Ropivacaine,Local anaesthetics,Valproate,Antiepileptics,0.0370,No,0,
+Chloroprocaine,Local anaesthetics,Lamotrigine,Antiepileptics,0.0370,No,0,
+Zolpidem,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0368,No,0,
+Diazepam,Sedative-hypnotics,Phenobarbital,Sedative-hypnotics,0.0366,Yes,0,
+Zolpidem,Sedative-hypnotics,Valproate,Antiepileptics,0.0366,No,0,
+Ethosuximide,Antiepileptics,Topiramate,Antiepileptics,0.0366,Yes,0,
+Levetiracetam,Antiepileptics,Quetiapine,Antipsychotics,0.0361,No,0,
+Methoxyflurane,General anaesthetics,Bupropion,Antidepressants,0.0359,No,0,
+Valproate,Antiepileptics,Levetiracetam,Antiepileptics,0.0359,Yes,0,
+Desflurane,General anaesthetics,Topiramate,Antiepileptics,0.0358,No,0,
+Phenobarbital,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0356,No,0,
+Sevoflurane,General anaesthetics,Phenytoin,Antiepileptics,0.0355,No,0,
+Methoxyflurane,General anaesthetics,Venlafaxine,Antidepressants,0.0353,No,0,
+Propofol,General anaesthetics,Etomidate,General anaesthetics,0.0352,Yes,0,
+Halothane,General anaesthetics,Carbamazepine,Antiepileptics,0.0352,No,0,
+Sevoflurane,General anaesthetics,Benzodiazepine,Anxiolytics,0.0350,No,0,
+Benzodiazepine,Anxiolytics,Bupropion,Antidepressants,0.0347,No,0,
+Levetiracetam,Antiepileptics,Duloxetine,Antidepressants,0.0347,No,0,
+Desflurane,General anaesthetics,Ethosuximide,Antiepileptics,0.0346,No,0,
+Methoxyflurane,General anaesthetics,Mirtazapine,Antidepressants,0.0343,No,0,
+Methoxyflurane,General anaesthetics,Bupivacaine,Local anaesthetics,0.0341,No,0,
+Methoxyflurane,General anaesthetics,Ethosuximide,Antiepileptics,0.0338,No,0,
+Propofol,General anaesthetics,Topiramate,Antiepileptics,0.0338,No,1,CA2
+Topiramate,Antiepileptics,Phenelzine,Antidepressants,0.0338,No,0,
+Diazepam,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0338,No,0,
+Diazepam,Sedative-hypnotics,Escitalopram,Antidepressants,0.0337,No,0,
+Methoxyflurane,General anaesthetics,Ropivacaine,Local anaesthetics,0.0333,No,0,
+Lorazepam,Sedative-hypnotics,Valproate,Antiepileptics,0.0333,No,0,
+Zolpidem,Sedative-hypnotics,Phenytoin,Antiepileptics,0.0332,No,0,
+Zolpidem,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0331,No,0,
+Diazepam,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0326,No,0,
+Sevoflurane,General anaesthetics,Etomidate,General anaesthetics,0.0324,Yes,0,
+Halothane,General anaesthetics,Lamotrigine,Antiepileptics,0.0323,No,0,
+Desflurane,General anaesthetics,Levetiracetam,Antiepileptics,0.0323,No,0,
+Benzodiazepine,Anxiolytics,Venlafaxine,Antidepressants,0.0319,No,0,
+Halothane,General anaesthetics,Etomidate,General anaesthetics,0.0317,Yes,0,
+Levetiracetam,Antiepileptics,Clozapine,Antipsychotics,0.0316,No,0,
+Levetiracetam,Antiepileptics,Risperidone,Antipsychotics,0.0316,No,0,
+Lidocaine,Local anaesthetics,Valproate,Antiepileptics,0.0316,No,0,
+Valproate,Antiepileptics,Phenelzine,Antidepressants,0.0316,No,0,
+Diazepam,Sedative-hypnotics,Bupropion,Antidepressants,0.0314,No,0,
+Etomidate,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0314,No,0,
+Zolpidem,Sedative-hypnotics,Imipramine,Antidepressants,0.0313,No,0,
+Phenobarbital,Sedative-hypnotics,Valproate,Antiepileptics,0.0312,No,0,
+Phenobarbital,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0310,No,0,
+Chloroprocaine,Local anaesthetics,Diazepam,Sedative-hypnotics,0.0310,No,0,
+Lidocaine,Local anaesthetics,Topiramate,Antiepileptics,0.0307,No,0,
+Ketamine,General anaesthetics,Topiramate,Antiepileptics,0.0305,No,0,
+Diazepam,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0304,No,0,
+Benzodiazepine,Anxiolytics,Carbamazepine,Antiepileptics,0.0303,No,0,
+Etomidate,General anaesthetics,Duloxetine,Antidepressants,0.0302,No,0,
+Diazepam,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0302,No,0,
+Valproate,Antiepileptics,Topiramate,Antiepileptics,0.0301,Yes,0,
+Procaine,Local anaesthetics,Valproate,Antiepileptics,0.0300,No,0,
+Zolpidem,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0300,No,0,
+Diazepam,Sedative-hypnotics,Imipramine,Antidepressants,0.0300,No,0,
+Methoxyflurane,General anaesthetics,Diazepam,Sedative-hypnotics,0.0300,No,0,
+Lorazepam,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0299,No,0,
+Methoxyflurane,General anaesthetics,Sertraline,Antidepressants,0.0299,No,0,
+Diazepam,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0298,No,0,
+Benzodiazepine,Anxiolytics,Mirtazapine,Antidepressants,0.0297,No,0,
+Zolpidem,Sedative-hypnotics,Duloxetine,Antidepressants,0.0296,No,0,
+Methoxyflurane,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0290,No,0,
+Lidocaine,Local anaesthetics,Carbamazepine,Antiepileptics,0.0288,No,0,
+Methoxyflurane,General anaesthetics,Buspirone,Anxiolytics,0.0283,No,0,
+Levetiracetam,Antiepileptics,Olanzapine,Antipsychotics,0.0283,No,0,
+Diazepam,Sedative-hypnotics,Sertraline,Antidepressants,0.0283,No,0,
+Lidocaine,Local anaesthetics,Lorazepam,Sedative-hypnotics,0.0279,No,0,
+Benzodiazepine,Anxiolytics,Duloxetine,Antidepressants,0.0276,No,0,
+Phenytoin,Antiepileptics,Valproate,Antiepileptics,0.0275,Yes,0,
+Zolpidem,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0274,No,0,
+Etomidate,General anaesthetics,Phenelzine,Antidepressants,0.0271,No,0,
+Carbamazepine,Antiepileptics,Phenelzine,Antidepressants,0.0269,No,0,
+Methoxyflurane,General anaesthetics,Fluoxetine,Antidepressants,0.0269,No,0,
+Ethosuximide,Antiepileptics,Amitriptyline,Antidepressants,0.0265,No,0,
+Lorazepam,Sedative-hypnotics,Phenytoin,Antiepileptics,0.0265,No,0,
+Diazepam,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0262,No,0,
+Etomidate,General anaesthetics,Bupropion,Antidepressants,0.0260,No,0,
+Methoxyflurane,General anaesthetics,Valproate,Antiepileptics,0.0257,No,0,
+Zolpidem,Sedative-hypnotics,Escitalopram,Antidepressants,0.0256,No,0,
+Sevoflurane,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0254,No,0,
+Zolpidem,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0250,No,0,
+Phenobarbital,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0249,No,0,
+Diazepam,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0249,No,0,
+Carbamazepine,Antiepileptics,Imipramine,Antidepressants,0.0248,No,0,
+Methoxyflurane,General anaesthetics,Imipramine,Antidepressants,0.0247,No,0,
+Bupivacaine,Local anaesthetics,Carbamazepine,Antiepileptics,0.0244,No,0,
+Ropivacaine,Local anaesthetics,Carbamazepine,Antiepileptics,0.0243,No,0,
+Chloroprocaine,Local anaesthetics,Zolpidem,Sedative-hypnotics,0.0241,No,0,
+Zolpidem,Sedative-hypnotics,Bupropion,Antidepressants,0.0240,No,0,
+Phenobarbital,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0238,No,0,
+Etomidate,General anaesthetics,Lidocaine,Local anaesthetics,0.0237,No,0,
+Chloroprocaine,Local anaesthetics,Carbamazepine,Antiepileptics,0.0237,No,0,
+Alprazolam,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0235,No,0,
+Etomidate,General anaesthetics,Levetiracetam,Antiepileptics,0.0235,No,0,
+Diazepam,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0232,No,0,
+Desflurane,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0230,No,0,
+Carbamazepine,Antiepileptics,Venlafaxine,Antidepressants,0.0229,No,0,
+Methoxyflurane,General anaesthetics,Amitriptyline,Antidepressants,0.0228,No,0,
+Desflurane,General anaesthetics,Procaine,Local anaesthetics,0.0227,No,0,
+Valproate,Antiepileptics,Venlafaxine,Antidepressants,0.0226,No,0,
+Sevoflurane,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0225,No,0,
+Benzodiazepine,Anxiolytics,Fluoxetine,Antidepressants,0.0223,No,0,
+Chloroprocaine,Local anaesthetics,Lorazepam,Sedative-hypnotics,0.0220,No,0,
+Lorazepam,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0220,No,0,
+Desflurane,General anaesthetics,Valproate,Antiepileptics,0.0219,No,0,
+Zolpidem,Sedative-hypnotics,Sertraline,Antidepressants,0.0219,No,0,
+Etomidate,General anaesthetics,Bupivacaine,Local anaesthetics,0.0218,No,0,
+Benzodiazepine,Anxiolytics,Escitalopram,Antidepressants,0.0218,No,0,
+Etomidate,General anaesthetics,Escitalopram,Antidepressants,0.0217,No,0,
+Valproate,Antiepileptics,Bupropion,Antidepressants,0.0216,No,0,
+Ethosuximide,Antiepileptics,Quetiapine,Antipsychotics,0.0215,No,0,
+Etomidate,General anaesthetics,Carbamazepine,Antiepileptics,0.0214,No,0,
+Chloroprocaine,Local anaesthetics,Valproate,Antiepileptics,0.0214,No,0,
+Desflurane,General anaesthetics,Lidocaine,Local anaesthetics,0.0212,No,0,
+Bupivacaine,Local anaesthetics,Benzodiazepine,Anxiolytics,0.0210,No,0,
+Lorazepam,Sedative-hypnotics,Duloxetine,Antidepressants,0.0210,No,0,
+Carbamazepine,Antiepileptics,Fluoxetine,Antidepressants,0.0209,No,0,
+Procaine,Local anaesthetics,Lorazepam,Sedative-hypnotics,0.0208,No,0,
+Desflurane,General anaesthetics,Diazepam,Sedative-hypnotics,0.0208,No,0,
+Diazepam,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0207,No,0,
+Methoxyflurane,General anaesthetics,Topiramate,Antiepileptics,0.0206,No,0,
+Etomidate,General anaesthetics,Venlafaxine,Antidepressants,0.0206,No,0,
+Diazepam,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0206,No,0,
+Phenobarbital,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0206,No,0,
+Ropivacaine,Local anaesthetics,Benzodiazepine,Anxiolytics,0.0206,No,0,
+Halothane,General anaesthetics,Topiramate,Antiepileptics,0.0206,No,0,
+Alprazolam,Sedative-hypnotics,Valproate,Antiepileptics,0.0204,No,0,
+Propofol,General anaesthetics,Carbamazepine,Antiepileptics,0.0203,No,0,
+Ethosuximide,Antiepileptics,Risperidone,Antipsychotics,0.0202,No,0,
+Diazepam,Sedative-hypnotics,Buspirone,Anxiolytics,0.0200,No,0,
+Diazepam,Sedative-hypnotics,Risperidone,Antipsychotics,0.0198,No,0,
+Etomidate,General anaesthetics,Procaine,Local anaesthetics,0.0198,No,0,
+Desflurane,General anaesthetics,Ketamine,General anaesthetics,0.0198,Yes,0,
+Diazepam,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0197,No,0,
+Desflurane,General anaesthetics,Phenelzine,Antidepressants,0.0196,No,0,
+Etomidate,General anaesthetics,Fluoxetine,Antidepressants,0.0195,No,0,
+Etomidate,General anaesthetics,Ropivacaine,Local anaesthetics,0.0194,No,0,
+Carbamazepine,Antiepileptics,Ethosuximide,Antiepileptics,0.0194,Yes,0,
+Phenobarbital,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0192,No,0,
+Methoxyflurane,General anaesthetics,Haloperidol,Antipsychotics,0.0192,No,0,
+Benzodiazepine,Anxiolytics,Imipramine,Antidepressants,0.0192,No,0,
+Lorazepam,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0190,No,0,
+Procaine,Local anaesthetics,Lamotrigine,Antiepileptics,0.0189,No,0,
+Ethosuximide,Antiepileptics,Clozapine,Antipsychotics,0.0189,No,0,
+Zolpidem,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0189,No,0,
+Ethosuximide,Antiepileptics,Olanzapine,Antipsychotics,0.0188,No,0,
+Zolpidem,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0187,No,0,
+Carbamazepine,Antiepileptics,Duloxetine,Antidepressants,0.0186,No,0,
+Levetiracetam,Antiepileptics,Topiramate,Antiepileptics,0.0184,Yes,0,
+Methoxyflurane,General anaesthetics,Olanzapine,Antipsychotics,0.0183,No,0,
+Desflurane,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0183,No,0,
+Halothane,General anaesthetics,Levetiracetam,Antiepileptics,0.0182,No,0,
+Benzodiazepine,Anxiolytics,Buspirone,Anxiolytics,0.0181,Yes,0,
+Halothane,General anaesthetics,Ethosuximide,Antiepileptics,0.0181,No,0,
+Benzodiazepine,Anxiolytics,Sertraline,Antidepressants,0.0178,No,0,
+Etomidate,General anaesthetics,Amitriptyline,Antidepressants,0.0178,No,0,
+Lorazepam,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0175,No,0,
+Benzodiazepine,Anxiolytics,Topiramate,Antiepileptics,0.0174,No,0,
+Diazepam,Sedative-hypnotics,Clozapine,Antipsychotics,0.0171,No,0,
+Sevoflurane,General anaesthetics,Ethosuximide,Antiepileptics,0.0169,No,0,
+Ketamine,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0168,No,0,
+Phenobarbital,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0168,No,0,
+Chloroprocaine,Local anaesthetics,Topiramate,Antiepileptics,0.0167,No,0,
+Methoxyflurane,General anaesthetics,Quetiapine,Antipsychotics,0.0166,No,0,
+Etomidate,General anaesthetics,Mirtazapine,Antidepressants,0.0165,No,0,
+Benzodiazepine,Anxiolytics,Haloperidol,Antipsychotics,0.0164,No,0,
+Procaine,Local anaesthetics,Zolpidem,Sedative-hypnotics,0.0164,No,0,
+Phenytoin,Antiepileptics,Topiramate,Antiepileptics,0.0164,Yes,0,
+Phenytoin,Antiepileptics,Lamotrigine,Antiepileptics,0.0162,Yes,0,
+Zolpidem,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0162,No,0,
+Lorazepam,Sedative-hypnotics,Phenelzine,Antidepressants,0.0162,No,0,
+Etomidate,General anaesthetics,Buspirone,Anxiolytics,0.0161,No,0,
+Topiramate,Antiepileptics,Bupropion,Antidepressants,0.0161,No,0,
+Methoxyflurane,General anaesthetics,Chlorpromazine,Antipsychotics,0.0158,No,0,
+Halothane,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0157,No,0,
+Benzodiazepine,Anxiolytics,Chlorpromazine,Antipsychotics,0.0157,No,0,
+Carbamazepine,Antiepileptics,Levetiracetam,Antiepileptics,0.0156,Yes,0,
+Etomidate,General anaesthetics,Sertraline,Antidepressants,0.0156,No,0,
+Lorazepam,Sedative-hypnotics,Escitalopram,Antidepressants,0.0155,No,0,
+Zolpidem,Sedative-hypnotics,Buspirone,Anxiolytics,0.0154,No,0,
+Zolpidem,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0153,No,0,
+Methoxyflurane,General anaesthetics,Clozapine,Antipsychotics,0.0152,No,0,
+Sevoflurane,General anaesthetics,Levetiracetam,Antiepileptics,0.0150,No,0,
+Sevoflurane,General anaesthetics,Topiramate,Antiepileptics,0.0150,No,0,
+Desflurane,General anaesthetics,Bupivacaine,Local anaesthetics,0.0149,No,0,
+Etomidate,General anaesthetics,Imipramine,Antidepressants,0.0149,No,0,
+Desflurane,General anaesthetics,Propofol,General anaesthetics,0.0148,Yes,0,
+Desflurane,General anaesthetics,Ropivacaine,Local anaesthetics,0.0146,No,0,
+Phenobarbital,Sedative-hypnotics,Risperidone,Antipsychotics,0.0145,No,0,
+Phenobarbital,Sedative-hypnotics,Clozapine,Antipsychotics,0.0145,No,0,
+Buspirone,Anxiolytics,Carbamazepine,Antiepileptics,0.0141,No,0,
+Sevoflurane,General anaesthetics,Diazepam,Sedative-hypnotics,0.0139,No,0,
+Benzodiazepine,Anxiolytics,Amitriptyline,Antidepressants,0.0138,No,0,
+Lorazepam,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0138,No,0,
+Procaine,Local anaesthetics,Carbamazepine,Antiepileptics,0.0137,No,0,
+Etomidate,General anaesthetics,Chlorpromazine,Antipsychotics,0.0134,No,0,
+Alprazolam,Sedative-hypnotics,Phenobarbital,Sedative-hypnotics,0.0134,Yes,0,
+Ketamine,General anaesthetics,Carbamazepine,Antiepileptics,0.0134,No,0,
+Methoxyflurane,General anaesthetics,Risperidone,Antipsychotics,0.0132,No,0,
+Carbamazepine,Antiepileptics,Bupropion,Antidepressants,0.0132,No,0,
+Carbamazepine,Antiepileptics,Mirtazapine,Antidepressants,0.0132,No,0,
+Diazepam,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0132,No,0,
+Halothane,General anaesthetics,Valproate,Antiepileptics,0.0131,No,0,
+Halothane,General anaesthetics,Diazepam,Sedative-hypnotics,0.0129,No,0,
+Buspirone,Anxiolytics,Lamotrigine,Antiepileptics,0.0125,No,0,
+Ethosuximide,Antiepileptics,Lamotrigine,Antiepileptics,0.0124,Yes,0,
+Benzodiazepine,Anxiolytics,Quetiapine,Antipsychotics,0.0122,No,0,
+Carbamazepine,Antiepileptics,Escitalopram,Antidepressants,0.0121,No,0,
+Lorazepam,Sedative-hypnotics,Buspirone,Anxiolytics,0.0120,No,0,
+Valproate,Antiepileptics,Haloperidol,Antipsychotics,0.0120,No,0,
+Lorazepam,Sedative-hypnotics,Bupropion,Antidepressants,0.0119,No,0,
+Halothane,General anaesthetics,Phenelzine,Antidepressants,0.0118,No,0,
+Halothane,General anaesthetics,Lidocaine,Local anaesthetics,0.0118,No,0,
+Lidocaine,Local anaesthetics,Alprazolam,Sedative-hypnotics,0.0117,No,0,
+Halothane,General anaesthetics,Ketamine,General anaesthetics,0.0117,Yes,0,
+Desflurane,General anaesthetics,Bupropion,Antidepressants,0.0115,No,0,
+Lorazepam,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0115,No,0,
+Valproate,Antiepileptics,Chlorpromazine,Antipsychotics,0.0114,No,0,
+Desflurane,General anaesthetics,Duloxetine,Antidepressants,0.0113,No,0,
+Lidocaine,Local anaesthetics,Lamotrigine,Antiepileptics,0.0111,No,0,
+Lorazepam,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0111,No,0,
+Alprazolam,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0110,No,0,
+Halothane,General anaesthetics,Procaine,Local anaesthetics,0.0109,No,0,
+Bupivacaine,Local anaesthetics,Lorazepam,Sedative-hypnotics,0.0107,No,0,
+Zopiclone,Sedative-hypnotics,Valproate,Antiepileptics,0.0106,No,0,
+Ropivacaine,Local anaesthetics,Alprazolam,Sedative-hypnotics,0.0106,No,0,
+Zopiclone,Sedative-hypnotics,Phenobarbital,Sedative-hypnotics,0.0106,Yes,0,
+Lamotrigine,Antiepileptics,Topiramate,Antiepileptics,0.0106,Yes,0,
+Methoxyflurane,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0106,No,0,
+Sevoflurane,General anaesthetics,Procaine,Local anaesthetics,0.0105,No,0,
+Ropivacaine,Local anaesthetics,Lorazepam,Sedative-hypnotics,0.0104,No,0,
+Lorazepam,Sedative-hypnotics,Sertraline,Antidepressants,0.0104,No,0,
+Etomidate,General anaesthetics,Haloperidol,Antipsychotics,0.0104,No,0,
+Benzodiazepine,Anxiolytics,Risperidone,Antipsychotics,0.0104,No,0,
+Lorazepam,Sedative-hypnotics,Imipramine,Antidepressants,0.0104,No,0,
+Lamotrigine,Antiepileptics,Phenelzine,Antidepressants,0.0103,No,0,
+Zolpidem,Sedative-hypnotics,Risperidone,Antipsychotics,0.0103,No,0,
+Halothane,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0102,No,0,
+Sevoflurane,General anaesthetics,Ketamine,General anaesthetics,0.0102,Yes,0,
+Lorazepam,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0102,No,0,
+Desflurane,General anaesthetics,Buspirone,Anxiolytics,0.0101,No,0,
+Desflurane,General anaesthetics,Venlafaxine,Antidepressants,0.0100,No,0,
+Bupivacaine,Local anaesthetics,Alprazolam,Sedative-hypnotics,0.0100,No,0,
+Etomidate,General anaesthetics,Quetiapine,Antipsychotics,0.0100,No,0,
+Carbamazepine,Antiepileptics,Sertraline,Antidepressants,0.0099,No,0,
+Sevoflurane,General anaesthetics,Lidocaine,Local anaesthetics,0.0097,No,0,
+Sevoflurane,General anaesthetics,Valproate,Antiepileptics,0.0097,No,0,
+Lorazepam,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0097,No,0,
+Propofol,General anaesthetics,Lamotrigine,Antiepileptics,0.0096,No,0,
+Topiramate,Antiepileptics,Venlafaxine,Antidepressants,0.0096,No,0,
+Benzodiazepine,Anxiolytics,Olanzapine,Antipsychotics,0.0095,No,0,
+Lamotrigine,Antiepileptics,Mirtazapine,Antidepressants,0.0093,No,0,
+Sevoflurane,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0090,No,0,
+Valproate,Antiepileptics,Mirtazapine,Antidepressants,0.0090,No,0,
+Halothane,General anaesthetics,Propofol,General anaesthetics,0.0089,Yes,0,
+Carbamazepine,Antiepileptics,Amitriptyline,Antidepressants,0.0086,No,0,
+Levetiracetam,Antiepileptics,Lamotrigine,Antiepileptics,0.0085,Yes,0,
+Valproate,Antiepileptics,Amitriptyline,Antidepressants,0.0084,No,0,
+Sevoflurane,General anaesthetics,Bupivacaine,Local anaesthetics,0.0084,No,0,
+Desflurane,General anaesthetics,Imipramine,Antidepressants,0.0082,No,0,
+Sevoflurane,General anaesthetics,Phenelzine,Antidepressants,0.0082,No,0,
+Sevoflurane,General anaesthetics,Ropivacaine,Local anaesthetics,0.0081,No,0,
+Benzodiazepine,Anxiolytics,Clozapine,Antipsychotics,0.0080,No,0,
+Valproate,Antiepileptics,Fluoxetine,Antidepressants,0.0079,No,0,
+Lorazepam,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0077,No,0,
+Etomidate,General anaesthetics,Olanzapine,Antipsychotics,0.0075,No,0,
+Sevoflurane,General anaesthetics,Duloxetine,Antidepressants,0.0075,No,0,
+Halothane,General anaesthetics,Bupropion,Antidepressants,0.0074,No,0,
+Alprazolam,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0073,No,0,
+Lorazepam,Sedative-hypnotics,Risperidone,Antipsychotics,0.0073,No,0,
+Carbamazepine,Antiepileptics,Chlorpromazine,Antipsychotics,0.0073,No,0,
+Zolpidem,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0073,No,0,
+Diazepam,Sedative-hypnotics,Topiramate,Antiepileptics,0.0072,No,0,
+Sevoflurane,General anaesthetics,Propofol,General anaesthetics,0.0071,Yes,0,
+Etomidate,General anaesthetics,Risperidone,Antipsychotics,0.0070,No,0,
+Valproate,Antiepileptics,Imipramine,Antidepressants,0.0070,No,0,
+Lorazepam,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0070,No,0,
+Zopiclone,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0070,No,0,
+Halothane,General anaesthetics,Bupivacaine,Local anaesthetics,0.0069,No,0,
+Zolpidem,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0069,No,0,
+Sevoflurane,General anaesthetics,Buspirone,Anxiolytics,0.0069,No,0,
+Lorazepam,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0068,No,0,
+Halothane,General anaesthetics,Ropivacaine,Local anaesthetics,0.0068,No,0,
+Zolpidem,Sedative-hypnotics,Clozapine,Antipsychotics,0.0068,No,0,
+Buspirone,Anxiolytics,Valproate,Antiepileptics,0.0068,No,0,
+Zopiclone,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0066,No,0,
+Valproate,Antiepileptics,Duloxetine,Antidepressants,0.0064,No,0,
+Desflurane,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0064,No,0,
+Lorazepam,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0062,No,0,
+Etomidate,General anaesthetics,Topiramate,Antiepileptics,0.0060,No,0,
+Desflurane,General anaesthetics,Mirtazapine,Antidepressants,0.0059,No,0,
+Carbamazepine,Antiepileptics,Valproate,Antiepileptics,0.0059,Yes,0,
+Alprazolam,Sedative-hypnotics,Phenelzine,Antidepressants,0.0058,No,0,
+Valproate,Antiepileptics,Escitalopram,Antidepressants,0.0058,No,0,
+Lorazepam,Sedative-hypnotics,Clozapine,Antipsychotics,0.0058,No,0,
+Sevoflurane,General anaesthetics,Bupropion,Antidepressants,0.0057,No,0,
+Chloroprocaine,Local anaesthetics,Zopiclone,Sedative-hypnotics,0.0056,No,0,
+Ketamine,General anaesthetics,Lamotrigine,Antiepileptics,0.0056,No,0,
+Lamotrigine,Antiepileptics,Duloxetine,Antidepressants,0.0055,No,0,
+Etomidate,General anaesthetics,Clozapine,Antipsychotics,0.0054,No,0,
+Carbamazepine,Antiepileptics,Risperidone,Antipsychotics,0.0054,No,0,
+Desflurane,General anaesthetics,Sertraline,Antidepressants,0.0054,No,0,
+Valproate,Antiepileptics,Lamotrigine,Antiepileptics,0.0053,Yes,0,
+Sevoflurane,General anaesthetics,Venlafaxine,Antidepressants,0.0053,No,0,
+Halothane,General anaesthetics,Venlafaxine,Antidepressants,0.0052,No,0,
+Sevoflurane,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0051,No,0,
+Desflurane,General anaesthetics,Fluoxetine,Antidepressants,0.0050,No,0,
+Valproate,Antiepileptics,Quetiapine,Antipsychotics,0.0050,No,0,
+Lamotrigine,Antiepileptics,Escitalopram,Antidepressants,0.0049,No,0,
+Bupivacaine,Local anaesthetics,Lamotrigine,Antiepileptics,0.0049,No,0,
+Carbamazepine,Antiepileptics,Haloperidol,Antipsychotics,0.0048,No,0,
+Ropivacaine,Local anaesthetics,Lamotrigine,Antiepileptics,0.0048,No,0,
+Zopiclone,Sedative-hypnotics,Duloxetine,Antidepressants,0.0047,No,0,
+Lamotrigine,Antiepileptics,Amitriptyline,Antidepressants,0.0047,No,0,
+Carbamazepine,Antiepileptics,Olanzapine,Antipsychotics,0.0046,No,0,
+Methoxyflurane,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0046,No,0,
+Desflurane,General anaesthetics,Haloperidol,Antipsychotics,0.0045,No,0,
+Lamotrigine,Antiepileptics,Venlafaxine,Antidepressants,0.0045,No,0,
+Halothane,General anaesthetics,Duloxetine,Antidepressants,0.0044,No,0,
+Desflurane,General anaesthetics,Chlorpromazine,Antipsychotics,0.0044,No,0,
+Sevoflurane,General anaesthetics,Sertraline,Antidepressants,0.0043,No,0,
+Zopiclone,Sedative-hypnotics,Phenytoin,Antiepileptics,0.0043,No,0,
+Sevoflurane,General anaesthetics,Imipramine,Antidepressants,0.0043,No,0,
+Halothane,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0043,No,0,
+Lamotrigine,Antiepileptics,Bupropion,Antidepressants,0.0042,No,0,
+Zopiclone,Sedative-hypnotics,Buspirone,Anxiolytics,0.0042,No,0,
+Carbamazepine,Antiepileptics,Topiramate,Antiepileptics,0.0041,Yes,0,
+Alprazolam,Sedative-hypnotics,Duloxetine,Antidepressants,0.0041,No,0,
+Lidocaine,Local anaesthetics,Zopiclone,Sedative-hypnotics,0.0040,No,0,
+Zopiclone,Sedative-hypnotics,Escitalopram,Antidepressants,0.0040,No,0,
+Zopiclone,Sedative-hypnotics,Benzodiazepine,Anxiolytics,0.0040,No,0,
+Sevoflurane,General anaesthetics,Escitalopram,Antidepressants,0.0040,No,0,
+Carbamazepine,Antiepileptics,Quetiapine,Antipsychotics,0.0039,No,0,
+Zopiclone,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0039,No,0,
+Desflurane,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0039,No,0,
+Lamotrigine,Antiepileptics,Sertraline,Antidepressants,0.0039,No,0,
+Desflurane,General anaesthetics,Amitriptyline,Antidepressants,0.0039,No,0,
+Lamotrigine,Antiepileptics,Imipramine,Antidepressants,0.0038,No,0,
+Carbamazepine,Antiepileptics,Clozapine,Antipsychotics,0.0037,No,0,
+Alprazolam,Sedative-hypnotics,Carbamazepine,Antiepileptics,0.0037,No,0,
+Alprazolam,Sedative-hypnotics,Lamotrigine,Antiepileptics,0.0037,No,0,
+Lamotrigine,Antiepileptics,Chlorpromazine,Antipsychotics,0.0036,No,0,
+Desflurane,General anaesthetics,Escitalopram,Antidepressants,0.0036,No,0,
+Alprazolam,Sedative-hypnotics,Mirtazapine,Antidepressants,0.0035,No,0,
+Lamotrigine,Antiepileptics,Fluoxetine,Antidepressants,0.0034,No,0,
+Ketamine,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0034,No,0,
+Sevoflurane,General anaesthetics,Mirtazapine,Antidepressants,0.0033,No,0,
+Sevoflurane,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0033,No,0,
+Lorazepam,Sedative-hypnotics,Topiramate,Antiepileptics,0.0033,No,0,
+Procaine,Local anaesthetics,Zopiclone,Sedative-hypnotics,0.0033,No,0,
+Halothane,General anaesthetics,Fluoxetine,Antidepressants,0.0032,No,0,
+Alprazolam,Sedative-hypnotics,Phenytoin,Antiepileptics,0.0031,No,0,
+Sevoflurane,General anaesthetics,Chlorpromazine,Antipsychotics,0.0030,No,0,
+Halothane,General anaesthetics,Imipramine,Antidepressants,0.0030,No,0,
+Zopiclone,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0029,No,0,
+Lamotrigine,Antiepileptics,Olanzapine,Antipsychotics,0.0028,No,0,
+Zopiclone,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0028,No,0,
+Lamotrigine,Antiepileptics,Haloperidol,Antipsychotics,0.0027,No,0,
+Zopiclone,Sedative-hypnotics,Phenelzine,Antidepressants,0.0026,No,0,
+Alprazolam,Sedative-hypnotics,Bupropion,Antidepressants,0.0026,No,0,
+Zopiclone,Sedative-hypnotics,Ethosuximide,Antiepileptics,0.0025,No,0,
+Zopiclone,Sedative-hypnotics,Risperidone,Antipsychotics,0.0025,No,0,
+Alprazolam,Sedative-hypnotics,Sertraline,Antidepressants,0.0025,No,0,
+Sevoflurane,General anaesthetics,Fluoxetine,Antidepressants,0.0025,No,0,
+Ropivacaine,Local anaesthetics,Zopiclone,Sedative-hypnotics,0.0025,No,0,
+Zopiclone,Sedative-hypnotics,Bupropion,Antidepressants,0.0025,No,0,
+Bupivacaine,Local anaesthetics,Zopiclone,Sedative-hypnotics,0.0024,No,0,
+Lamotrigine,Antiepileptics,Risperidone,Antipsychotics,0.0024,No,0,
+Zopiclone,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0023,No,0,
+Desflurane,General anaesthetics,Risperidone,Antipsychotics,0.0023,No,0,
+Valproate,Antiepileptics,Sertraline,Antidepressants,0.0023,No,0,
+Alprazolam,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0023,No,0,
+Zopiclone,Sedative-hypnotics,Clozapine,Antipsychotics,0.0023,No,0,
+Halothane,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0022,No,0,
+Sevoflurane,General anaesthetics,Risperidone,Antipsychotics,0.0022,No,0,
+Zopiclone,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0022,No,0,
+Zopiclone,Sedative-hypnotics,Imipramine,Antidepressants,0.0022,No,0,
+Sevoflurane,General anaesthetics,Haloperidol,Antipsychotics,0.0022,No,0,
+Zopiclone,Sedative-hypnotics,Sertraline,Antidepressants,0.0021,No,0,
+Propofol,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0021,No,0,
+Zopiclone,Sedative-hypnotics,Levetiracetam,Antiepileptics,0.0021,No,0,
+Alprazolam,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0021,No,0,
+Zopiclone,Sedative-hypnotics,Amitriptyline,Antidepressants,0.0020,No,0,
+Sevoflurane,General anaesthetics,Amitriptyline,Antidepressants,0.0019,No,0,
+Lamotrigine,Antiepileptics,Clozapine,Antipsychotics,0.0019,No,0,
+Zopiclone,Sedative-hypnotics,Chlorpromazine,Antipsychotics,0.0017,No,0,
+Alprazolam,Sedative-hypnotics,Buspirone,Anxiolytics,0.0016,No,0,
+Alprazolam,Sedative-hypnotics,Imipramine,Antidepressants,0.0016,No,0,
+Alprazolam,Sedative-hypnotics,Risperidone,Antipsychotics,0.0015,No,0,
+Halothane,General anaesthetics,Buspirone,Anxiolytics,0.0015,No,0,
+Zopiclone,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0015,No,0,
+Lamotrigine,Antiepileptics,Quetiapine,Antipsychotics,0.0014,No,0,
+Procaine,Local anaesthetics,Alprazolam,Sedative-hypnotics,0.0014,No,0,
+Halothane,General anaesthetics,Escitalopram,Antidepressants,0.0014,No,0,
+Zopiclone,Sedative-hypnotics,Topiramate,Antiepileptics,0.0013,No,0,
+Topiramate,Antiepileptics,Imipramine,Antidepressants,0.0013,No,0,
+Halothane,General anaesthetics,Chlorpromazine,Antipsychotics,0.0012,No,0,
+Halothane,General anaesthetics,Amitriptyline,Antidepressants,0.0012,No,0,
+Halothane,General anaesthetics,Haloperidol,Antipsychotics,0.0012,No,0,
+Topiramate,Antiepileptics,Duloxetine,Antidepressants,0.0011,No,0,
+Alprazolam,Sedative-hypnotics,Haloperidol,Antipsychotics,0.0011,No,0,
+Halothane,General anaesthetics,Mirtazapine,Antidepressants,0.0010,No,0,
+Valproate,Antiepileptics,Risperidone,Antipsychotics,0.0009,No,0,
+Halothane,General anaesthetics,Sertraline,Antidepressants,0.0009,No,0,
+Alprazolam,Sedative-hypnotics,Fluoxetine,Antidepressants,0.0008,No,0,
+Halothane,General anaesthetics,Risperidone,Antipsychotics,0.0008,No,0,
+Alprazolam,Sedative-hypnotics,Escitalopram,Antidepressants,0.0007,No,0,
+Zolpidem,Sedative-hypnotics,Topiramate,Antiepileptics,0.0007,No,0,
+Sevoflurane,General anaesthetics,Clozapine,Antipsychotics,0.0007,No,0,
+Desflurane,General anaesthetics,Clozapine,Antipsychotics,0.0006,No,0,
+Topiramate,Antiepileptics,Fluoxetine,Antidepressants,0.0006,No,0,
+Sevoflurane,General anaesthetics,Quetiapine,Antipsychotics,0.0006,No,0,
+Valproate,Antiepileptics,Clozapine,Antipsychotics,0.0006,No,0,
+Sevoflurane,General anaesthetics,Olanzapine,Antipsychotics,0.0005,No,0,
+Topiramate,Antiepileptics,Sertraline,Antidepressants,0.0005,No,0,
+Topiramate,Antiepileptics,Escitalopram,Antidepressants,0.0005,No,0,
+Desflurane,General anaesthetics,Olanzapine,Antipsychotics,0.0005,No,0,
+Topiramate,Antiepileptics,Amitriptyline,Antidepressants,0.0005,No,0,
+Topiramate,Antiepileptics,Clozapine,Antipsychotics,0.0005,No,0,
+Topiramate,Antiepileptics,Quetiapine,Antipsychotics,0.0004,No,0,
+Halothane,General anaesthetics,Clozapine,Antipsychotics,0.0004,No,0,
+Buspirone,Anxiolytics,Topiramate,Antiepileptics,0.0004,No,0,
+Topiramate,Antiepileptics,Chlorpromazine,Antipsychotics,0.0004,No,0,
+Alprazolam,Sedative-hypnotics,Olanzapine,Antipsychotics,0.0003,No,0,
+Topiramate,Antiepileptics,Mirtazapine,Antidepressants,0.0003,No,0,
+Topiramate,Antiepileptics,Risperidone,Antipsychotics,0.0003,No,0,
+Bupivacaine,Local anaesthetics,Topiramate,Antiepileptics,0.0003,No,0,
+Alprazolam,Sedative-hypnotics,Topiramate,Antiepileptics,0.0003,No,0,
+Ropivacaine,Local anaesthetics,Topiramate,Antiepileptics,0.0003,No,0,
+Topiramate,Antiepileptics,Olanzapine,Antipsychotics,0.0003,No,0,
+Topiramate,Antiepileptics,Haloperidol,Antipsychotics,0.0003,No,0,
+Desflurane,General anaesthetics,Quetiapine,Antipsychotics,0.0002,No,0,
+Valproate,Antiepileptics,Olanzapine,Antipsychotics,0.0002,No,0,
+Halothane,General anaesthetics,Quetiapine,Antipsychotics,0.0002,No,0,
+Alprazolam,Sedative-hypnotics,Clozapine,Antipsychotics,0.0001,No,0,
+Halothane,General anaesthetics,Olanzapine,Antipsychotics,0.0001,No,0,
+Alprazolam,Sedative-hypnotics,Quetiapine,Antipsychotics,0.0001,No,0,
+Alprazolam,Sedative-hypnotics,Venlafaxine,Antidepressants,0.0000,No,0,
+Chloroprocaine,Local anaesthetics,Alprazolam,Sedative-hypnotics,0.0000,No,0,
+Halothane,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0000,No,0,
+Halothane,General anaesthetics,Isoflurane,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Amitriptyline,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Benzodiazepine,Anxiolytics,0.0000,No,0,
+Isoflurane,General anaesthetics,Bupivacaine,Local anaesthetics,0.0000,No,0,
+Isoflurane,General anaesthetics,Bupropion,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Buspirone,Anxiolytics,0.0000,No,0,
+Isoflurane,General anaesthetics,Carbamazepine,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Chloroprocaine,Local anaesthetics,0.0000,No,0,
+Isoflurane,General anaesthetics,Chlorpromazine,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Clozapine,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Desflurane,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Diazepam,Sedative-hypnotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Duloxetine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Escitalopram,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Ethosuximide,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Etomidate,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Fluoxetine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Haloperidol,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Imipramine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Ketamine,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Lamotrigine,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Levetiracetam,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Lidocaine,Local anaesthetics,0.0000,No,0,
+Isoflurane,General anaesthetics,Lorazepam,Sedative-hypnotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Methoxyflurane,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Mirtazapine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Olanzapine,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Phenelzine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Phenobarbital,Sedative-hypnotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Phenytoin,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Procaine,Local anaesthetics,0.0000,No,0,
+Isoflurane,General anaesthetics,Propofol,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Quetiapine,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Risperidone,Antipsychotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Ropivacaine,Local anaesthetics,0.0000,No,0,
+Isoflurane,General anaesthetics,Sertraline,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Sevoflurane,General anaesthetics,0.0000,Yes,0,
+Isoflurane,General anaesthetics,Topiramate,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Valproate,Antiepileptics,0.0000,No,0,
+Isoflurane,General anaesthetics,Venlafaxine,Antidepressants,0.0000,No,0,
+Isoflurane,General anaesthetics,Zolpidem,Sedative-hypnotics,0.0000,No,0,
+Isoflurane,General anaesthetics,Zopiclone,Sedative-hypnotics,0.0000,No,0,
+Ketamine,General anaesthetics,Alprazolam,Sedative-hypnotics,0.0000,No,0,

@@ -1,0 +1,51 @@
+Data licence — PROVISIONAL, not yet in force
+============================================
+
+This file records the intended licence for the contents of data/ and source/.
+It is not yet in force: the repository is private and the licensing questions in
+RELEASE_CHECKLIST.md are unresolved. Do not rely on this file until that
+checklist is complete.
+
+Intended licence: Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/
+
+Why ShareAlike rather than plain Attribution: part of this dataset derives from
+ChEMBL, which is published under CC BY-SA 3.0. Under that licence ShareAlike
+attaches to Adaptations. The ChEMBL-derived fields here have been extracted and
+reshaped rather than reproduced whole, which points towards Adaptation rather
+than Collection, so ShareAlike is taken to apply. CC BY-SA 3.0 permits
+redistribution under a later version with the same licence elements, which makes
+CC BY-SA 4.0 the compatible choice.
+
+Attribution required when reusing this data
+-------------------------------------------
+Cite this library, and separately cite each source resource:
+
+  SwissTargetPrediction — Daina A, Michielin O, Zoete V. Nucleic Acids Res.
+  2019;47(W1):W357-W364. doi:10.1093/nar/gkz382
+
+  ChEMBL — Zdrazil B, et al. Nucleic Acids Res. 2024;52(D1):D1180-D1192.
+  doi:10.1093/nar/gkad1004
+
+  UniProt — UniProt Consortium. Nucleic Acids Res. 2023;51(D1):D523-D531.
+  doi:10.1093/nar/gkac1052
+
+  STRING — Szklarczyk D, et al. Nucleic Acids Res. 2023;51(D1):D638-D646.
+  doi:10.1093/nar/gkac1000
+
+Per-source position
+-------------------
+STRING          CC BY 4.0. Redistribution of derived files explicitly permitted
+                with attribution. Commercial use permitted. CONFIRMED.
+
+ChEMBL          CC BY-SA 3.0. ShareAlike applies — see above. CONFIRMED.
+
+UniProt         NOT VERIFIED. Affects the protein function text only. Rebuild
+                with UNIPROT_TEXT=0 to exclude it if it cannot be confirmed.
+
+SwissTargetPrediction
+                UNRESOLVED. Terms are internally inconsistent for this use.
+                Written consent from SIB required before release.
+
+Not legal advice. Have these decisions reviewed by the appropriate person at
+your institution.
