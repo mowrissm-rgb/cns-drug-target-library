@@ -18,7 +18,10 @@ redistribute the underlying data. Three items below are genuine blockers.
       A public, searchable drug-to-target lookup is arguably a "similar service".
       Their own citation clause does anticipate publishing *results* derived from
       the tool, so the paper itself is not in question — the searchable database is.
-      **Action:** email SIB and get consent in writing. A draft is in
+      **Action:** get consent in writing. SIB publish no email address for
+      the tool, so this goes through their contact form at
+      https://www.swisstargetprediction.ch/contact.php. A draft, the fallback
+      routes and a note on keeping proof of submission are in
       `docs/permission-request.md`. Keep the reply.
 
 - [ ] **UniProt — licence not yet verified.**
