@@ -1,6 +1,14 @@
 # Release checklist
 
-**Do not make this repository public until every box is ticked.**
+**The repository is now public**, at the owner's decision, with the SIB item below
+still open. The site is live at
+https://mowrissm-rgb.github.io/cns-drug-target-library/.
+
+If SIB decline, undo it in one command — the site goes with it:
+
+```
+gh repo edit mowrissm-rgb/cns-drug-target-library --visibility private --accept-visibility-change-consequences
+```
 
 This applies to the Streamlit app as well. Deploying `streamlit_app.py` to
 Streamlit Community Cloud, or anywhere else reachable from the internet, publishes
@@ -30,7 +38,9 @@ redistribute the underlying data. Three items below are genuine blockers.
       routes and a note on keeping proof of submission are in
       `docs/permission-request.md`. Keep the reply.
       The request must cover **both** studies: 76 compounds in total, 44 in CNS-I
-      and 32 in CNS-II, all predicted with the same tool.
+      and 32 in CNS-II, all predicted with the same tool. The letter in
+      `docs/permission-request.md` is written for the situation as it now stands:
+      it states that the dataset is already online and offers to take it down.
 
 - [ ] **UniProt — licence not yet verified.**
       Every attempt to read uniprot.org/help/license returned a fallback page, a
@@ -54,7 +64,8 @@ redistribute the underlying data. Three items below are genuine blockers.
 
 ## Before going public
 
-- [ ] Paper accepted, or a decision made that prior release is acceptable
+- [x] Paper accepted, or a decision made that prior release is acceptable
+      — released ahead of the paper, 25 December 2026
 - [ ] Check the target journal's policy on prior public release of the dataset
 - [ ] Add the paper's DOI to `CITATION.cff` and to the About tab
 - [ ] Create the Zenodo deposit and add its DOI badge to the README

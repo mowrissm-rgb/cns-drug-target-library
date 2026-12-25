@@ -70,11 +70,10 @@ can read them straight from the URL. See [DATA.md](DATA.md).
 
 ## Publishing
 
-See [DEPLOY.md](DEPLOY.md) for the full procedure. In short: the repository stays
-private while the paper is under review, then on release day it goes public,
-GitHub Pages serves the site, and a GitHub release mints a Zenodo DOI. Note that
-on a free GitHub account Pages requires a public repository, so there is no
-live-but-private option.
+The site is live at <https://mowrissm-rgb.github.io/cns-drug-target-library/>,
+served by GitHub Pages from `main`. [DEPLOY.md](DEPLOY.md) has the full procedure,
+including how to add a further study and how to mint a Zenodo DOI from a GitHub
+release — that deposit has not been made yet.
 
 ## Adding another study
 
