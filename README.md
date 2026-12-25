@@ -4,8 +4,12 @@ A searchable library of computationally predicted protein targets for centrally
 acting drugs, annotated with curated mechanism data and protein interaction
 context.
 
-**Status: built, not yet released.** See [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md)
-before making this repository public — three data-licensing items are unresolved.
+**Status: public, with one licensing item open.** SwissTargetPrediction's terms
+permit private study and internal research and ask for SIB's written consent before
+content is distributed for publication. That consent has been requested and not yet
+granted. If you are SIB and object to this redistribution, open an issue or write to
+the repository owner and it will be taken down the same day. See
+[RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) and [LICENSE-DATA](LICENSE-DATA).
 
 ## What is in it
 

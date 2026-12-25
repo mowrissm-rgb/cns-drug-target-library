@@ -3,10 +3,9 @@ title: CNS Drug-Target Library
 message: If you use this library, please cite it and each source database.
 type: dataset
 authors:
-  - given-names: "[GIVEN NAME]"
-    family-names: "[FAMILY NAME]"
-    affiliation: "[INSTITUTION]"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  # TODO before the Zenodo deposit: replace this with your given and family names,
+  # your institution and your ORCID, which is what a citation needs.
+  - name: "Mowriss"
 abstract: >-
   A searchable library of computationally predicted protein targets for 76
   centrally acting drugs across two studies, comprising 965 drug-target

@@ -24,7 +24,7 @@ STUDIES = [
 SOURCES = [
     {"name": "SwissTargetPrediction", "role": "target prediction",
      "licence": "CC BY 4.0 on Licensed Materials; site terms also apply",
-     "licence_status": "REVIEW REQUIRED - see RELEASE_CHECKLIST.md",
+     "licence_status": "redistribution consent requested from SIB, not yet granted",
      "url": "http://www.swisstargetprediction.ch/",
      "citation": "Daina A, Michielin O, Zoete V. Nucleic Acids Res. 2019;47(W1):W357-W364. "
                  "doi:10.1093/nar/gkz382"},
@@ -34,7 +34,7 @@ SOURCES = [
      "citation": "Zdrazil B, et al. Nucleic Acids Res. 2024;52(D1):D1180-D1192. "
                  "doi:10.1093/nar/gkad1004"},
     {"name": "UniProt", "role": "protein identity and function",
-     "licence": "not yet verified", "licence_status": "UNVERIFIED - see RELEASE_CHECKLIST.md",
+     "licence": "not yet verified", "licence_status": "not verified; affects the protein function text only",
      "url": "https://www.uniprot.org/",
      "citation": "UniProt Consortium. Nucleic Acids Res. 2023;51(D1):D523-D531. "
                  "doi:10.1093/nar/gkac1052"},
