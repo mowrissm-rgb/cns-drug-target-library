@@ -9,14 +9,27 @@ before making this repository public — three data-licensing items are unresolv
 
 ## What is in it
 
-| | |
-|---|---|
-| Compounds | 44 |
-| Shared protein targets | 75 |
-| Drug–target associations at p ≥ 0.5 | 540 |
-| Pairwise compound comparisons | 946 |
-| Protein–protein interactions | 378 |
-| Enriched functional terms | 495 |
+Two studies, held side by side and filterable to either one.
+
+| | CNS-I | CNS-II | Total |
+|---|---|---|---|
+| Compounds | 44 | 32 | 76 |
+| Pharmacological classes | 7 | 10 | 16 distinct |
+| Shared protein targets | 75 | 83 | 158 rows, 118 distinct genes |
+| Drug–target associations at p ≥ 0.5 | 540 | 425 | 965 |
+| Pairwise compound comparisons | 946 | 496 | 1,442 |
+| Protein–protein interactions | 378 | 399 | 777 |
+| Enriched functional terms | 495 | 559 | 1,054 |
+
+CNS-I covers general and local anaesthetics, sedative-hypnotics, anxiolytics,
+antiepileptics, antipsychotics and antidepressants. CNS-II covers antiparkinson and
+anti-dementia agents, CNS stimulants, opioid analgesics and antagonists, an
+antimigraine agent, antiseizure and neuropathic-pain agents, antidepressants, muscle
+relaxants and dependence pharmacotherapy.
+
+The two sets were analysed separately, so they are kept separate: a drug or gene in
+both has one record per study, carrying that study's own counts and drug lists.
+[DATA.md](DATA.md) explains the format in full.
 
 Every association is a **prediction of binding**. It says nothing about whether a
 compound activates or inhibits its target, and nothing about whether the target is
@@ -24,14 +37,32 @@ engaged at clinically achievable concentrations. Entries are hypotheses, not fin
 
 ## Running it locally
 
-The site is static — no build step, no framework, no dependencies. Browsers block
-`fetch` from `file://`, so serve the folder over HTTP:
+**The website.** Static — no build step, no framework, no dependencies. Browsers
+block `fetch` from `file://`, so serve the folder over HTTP:
 
 ```
 python -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
+
+**The Streamlit app.** `streamlit_app.py` reads the same `data/*.json` files, so the
+two never drift apart:
+
+```
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+It runs unchanged on Streamlit Community Cloud: point it at this repository and at
+`streamlit_app.py`, with no secrets and no configuration. To have it read a remote
+copy of the data rather than the files beside it, set `DATA_URL` to the folder the
+JSON is served from, for example
+`DATA_URL=https://<user>.github.io/<repo>/data streamlit run streamlit_app.py`.
+
+**Anywhere else.** The JSON files are flat arrays with stable keys and are
+CORS-readable once published, so a notebook, an R script, Observable or a dashboard
+can read them straight from the URL. See [DATA.md](DATA.md).
 
 ## Publishing
 
@@ -41,28 +72,31 @@ GitHub Pages serves the site, and a GitHub release mints a Zenodo DOI. Note that
 on a free GitHub account Pages requires a public repository, so there is no
 live-but-private option.
 
-## Adding the second study
+## Adding another study
 
-The data model carries a `study` field throughout, so a second set merges in
-without restructuring.
+Every record carries a `study` field, so a further set merges in without
+restructuring.
 
 1. Put that study's `Table1…Table7` CSVs in `source/<STUDY-ID>/`
 2. Add the study to the `STUDIES` list at the top of `scripts/build_data.py`
 3. Run `python scripts/build_data.py`
 
-The JSON is rebuilt, counts and filters update themselves, and the About tab picks
-up the new study automatically. Compounds appearing in both studies keep separate
-rows; targets are merged across studies and record which studies they came from.
+The JSON is rebuilt, and the counts, the filters, the study selector and the About
+tab all read the study list from `meta.json`, so neither the site nor the Streamlit
+app needs changing.
 
 ## Repository layout
 
 ```
-index.html              the whole interface
+index.html              the whole web interface
 assets/style.css        styling
 assets/app.js           client logic, no dependencies
+streamlit_app.py        Streamlit front end over the same data
+requirements.txt        its two dependencies
 data/*.json             generated — do not edit by hand
 source/<STUDY>/*.csv    inputs from the analysis pipeline
 scripts/build_data.py   builds data/ from source/
+DATA.md                 the data format, for other platforms
 docs/                   permission correspondence
 ```
 

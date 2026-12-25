@@ -161,20 +161,54 @@ Then commit and push.
 
 ---
 
-## Phase 3 — adding the second study later
+## Phase 3 — adding a further study later
+
+CNS set II is already in, as v2.0.0. A third set follows the same three steps:
 
 ```
-# 1. put that study's CSVs in source/CNS-II/
+# 1. put that study's CSVs in source/CNS-III/
 # 2. add it to the STUDIES list in scripts/build_data.py
 python scripts/build_data.py
 git add -A
-git commit -m "Add CNS set II"
+git commit -m "Add CNS set III"
 git push
-gh release create v1.1.0 --title "v1.1.0 — adds CNS set II" --notes "..."
+gh release create v3.0.0 --title "v3.0.0 — adds CNS set III" --notes "..."
 ```
 
-The site updates within ten minutes. The new release mints a new version DOI;
-the concept DOI, if there is one, follows it automatically.
+Nothing in `index.html`, `assets/app.js` or `streamlit_app.py` needs touching: all
+three read the study list out of `data/meta.json`. The site updates within ten
+minutes. The new release mints a new version DOI; the concept DOI, if there is
+one, follows it automatically.
+
+Remember that the SIB permission has to cover the added compounds too.
+
+---
+
+## The Streamlit app
+
+`streamlit_app.py` is a second front end over the same `data/*.json`, so it shows
+whatever the last build produced and cannot drift from the website.
+
+**Locally** — `pip install -r requirements.txt`, then
+`streamlit run streamlit_app.py`.
+
+**On Streamlit Community Cloud** — share.streamlit.io, "New app", pick this
+repository, main file `streamlit_app.py`. No secrets, no configuration. It installs
+`requirements.txt` itself.
+
+**Deploying it publishes the data.** A Community Cloud app is reachable by anyone
+with its URL whether or not the source repository is private, so it is subject to
+the same blockers as GitHub Pages. Keep it local until SIB reply.
+
+**Reading the data from elsewhere** — set `DATA_URL` to the folder the JSON is
+served from and the app fetches it over HTTP instead of from disk:
+
+```
+DATA_URL=https://<user>.github.io/<repo>/data streamlit run streamlit_app.py
+```
+
+That also lets other platforms — notebooks, R, Observable, a BI tool — read the
+published files directly. [DATA.md](DATA.md) documents every field.
 
 ---
 

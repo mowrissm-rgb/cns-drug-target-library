@@ -2,12 +2,24 @@
 (function () {
   "use strict";
 
-  var DB = {}, EL = {}, state = { tab: "compounds", sort: {}, q: "" };
+  var DB = {}, EL = {}, state = { tab: "compounds", sort: {}, q: "", study: "" };
   var CLASS_KEY = {
     "General anaesthetics": "k1", "Local anaesthetics": "k2",
     "Sedative-hypnotics": "k3", "Anxiolytics": "k4", "Antiepileptics": "k5",
-    "Antipsychotics": "k6", "Antidepressants": "k7"
+    "Antipsychotics": "k6", "Antidepressants": "k7",
+    "Antiparkinson agents": "k9", "Anti-dementia agents": "k10",
+    "CNS stimulants": "k11", "Opioid analgesics": "k12",
+    "Opioid antagonists": "k13", "Antimigraine agent": "k14",
+    "Antiseizure / neuropathic-pain agents": "k15", "Muscle relaxants": "k16",
+    "Dependence pharmacotherapy": "k17"
   };
+
+  // A drug or a gene can appear in more than one study, so every row is addressed
+  // by "<study>/<name>", never by name alone.
+  function studyTag(id) {
+    return '<span class="study">' + esc(String(id).split("/")[0]) + "</span>";
+  }
+  function inStudy(r) { return !state.study || r.study === state.study; }
 
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -37,7 +49,8 @@
   /* ---------- table rendering ---------- */
   var COLS = {
     compounds: [
-      { k: "name", t: "Compound", f: function (r) { return "<b>" + esc(r.name) + "</b>"; } },
+      { k: "name", t: "Compound",
+        f: function (r) { return "<b>" + esc(r.name) + "</b> " + studyTag(r.id); } },
       { k: "class", t: "Class", f: function (r) { return pill(r["class"]); } },
       { k: "n_returned", t: "Targets returned", n: 1 },
       { k: "n_strong", t: "At p ≥ 0.5", n: 1 },
@@ -47,7 +60,8 @@
         cls: "wrapcell" }
     ],
     targets: [
-      { k: "gene", t: "Gene", f: function (r) { return '<span class="gene">' + esc(r.gene) + "</span>"; } },
+      { k: "gene", t: "Gene",
+        f: function (r) { return '<span class="gene">' + esc(r.gene) + "</span> " + studyTag(r.id); } },
       { k: "name", t: "Protein", cls: "wrapcell" },
       { k: "n_drugs", t: "Compounds", n: 1 },
       { k: "classes", t: "Classes",
@@ -139,6 +153,7 @@
     q = q.trim().toLowerCase();
     var cf = ($(".classfilter[data-for=" + tab + "]") || {}).value || "";
     return DB[tab].filter(function (r) {
+      if (!inStudy(r)) return false;
       if (cf) {
         if (tab === "compounds" && r["class"] !== cf) return false;
         if (tab === "targets" && r.classes.indexOf(cf) < 0) return false;
@@ -168,14 +183,18 @@
   }
   function closeDrawer() { $("#drawer").hidden = true; $("#scrim").hidden = true; }
 
-  function compoundCard(name) {
-    var c = DB.compounds.filter(function (x) { return x.name === name; })[0];
+  function compoundCard(id) {
+    var c = DB.compounds.filter(function (x) { return x.id === id; })[0] ||
+            DB.compounds.filter(function (x) { return x.name === id; })[0];
     if (!c) return;
-    var as = DB.associations.filter(function (a) { return a.drug === name; })
+    var name = c.name, st = c.study;
+    var as = DB.associations.filter(function (a) { return a.drug === name && a.study === st; })
       .sort(function (x, y) { return y.p - x.p; });
-    var near = DB.pairs.filter(function (p) { return p.a === name || p.b === name; })
-      .sort(function (x, y) { return y.overlap - x.overlap; }).slice(0, 8);
-    var h = "<h2>" + esc(c.name) + "</h2><p class='lead'>" + pill(c["class"]) + "</p>" +
+    var near = DB.pairs.filter(function (p) {
+      return p.study === st && (p.a === name || p.b === name);
+    }).sort(function (x, y) { return y.overlap - x.overlap; }).slice(0, 8);
+    var h = "<h2>" + esc(c.name) + "</h2><p class='lead'>" + pill(c["class"]) + " " +
+      studyTag(c.id) + "</p>" +
       "<dl class='kv'><dt>Targets returned</dt><dd>" + c.n_returned + "</dd>" +
       "<dt>At p ≥ 0.5</dt><dd>" + c.n_strong + "</dd>" +
       "<dt>Max probability</dt><dd>" + fx(c.max_p) + "</dd>" +
@@ -191,7 +210,7 @@
       h += "<h3>Most similar compounds</h3>" + table(near, [
         ["Compound", function (r) {
           var o = r.a === name ? r.b : r.a;
-          return '<a href="#" data-drug="' + esc(o) + '">' + esc(o) + "</a>";
+          return '<a href="#" data-drug="' + esc(st + "/" + o) + '">' + esc(o) + "</a>";
         }],
         ["Overlap", function (r) { return fx(r.overlap, 3) + " " + bar(r.overlap); }],
         ["Shared", function (r) { return r.n; }]
@@ -200,15 +219,19 @@
     openDrawer(h);
   }
 
-  function targetCard(gene) {
-    var t = DB.targets.filter(function (x) { return x.gene === gene; })[0];
+  function targetCard(id) {
+    var t = DB.targets.filter(function (x) { return x.id === id; })[0] ||
+            DB.targets.filter(function (x) { return x.gene === id; })[0];
     if (!t) return;
-    var as = DB.associations.filter(function (a) { return a.gene === gene; })
+    var gene = t.gene, st = t.study;
+    var as = DB.associations.filter(function (a) { return a.gene === gene && a.study === st; })
       .sort(function (x, y) { return y.p - x.p; });
-    var ints = DB.interactions.filter(function (i) { return i.a === gene || i.b === gene; })
-      .sort(function (x, y) { return y.score - x.score; });
+    var ints = DB.interactions.filter(function (i) {
+      return i.study === st && (i.a === gene || i.b === gene);
+    }).sort(function (x, y) { return y.score - x.score; });
+    var also = DB.targets.filter(function (x) { return x.gene === gene && x.study !== st; });
     var h = "<h2 class='gene' style='font-size:21px'>" + esc(t.gene) + "</h2>" +
-      "<p class='lead'>" + esc(t.name) + "</p><dl class='kv'>" +
+      "<p class='lead'>" + esc(t.name) + " " + studyTag(t.id) + "</p><dl class='kv'>" +
       "<dt>Compounds</dt><dd>" + t.n_drugs + "</dd>" +
       "<dt>Classes</dt><dd>" + t.classes.map(pill).join(" ") + "</dd>" +
       "<dt>UniProt</dt><dd>" + (t.uniprot
@@ -218,8 +241,15 @@
       encodeURIComponent(t.gene) + "&species=9606' target='_blank' rel='noopener'>network</a></dd>" +
       "</dl>";
     if (t["function"]) h += "<h3>Function</h3><p>" + esc(t["function"]) + "</p>";
+    if (also.length) {
+      h += "<p class='muted'>Also a shared target in " + also.map(function (o) {
+        return '<a href="#" data-target="' + esc(o.id) + '">' + esc(o.study) + "</a>";
+      }).join(", ") + ".</p>";
+    }
     h += "<h3>Predicted by</h3>" + table(as, [
-      ["Compound", function (r) { return '<a href="#" data-drug="' + esc(r.drug) + '">' + esc(r.drug) + "</a>"; }],
+      ["Compound", function (r) {
+        return '<a href="#" data-drug="' + esc(st + "/" + r.drug) + '">' + esc(r.drug) + "</a>";
+      }],
       ["Class", function (r) { return pill(r["class"]); }],
       ["p", function (r) { return fx(r.p, 3); }]
     ]);
@@ -227,7 +257,7 @@
       h += "<h3>Interaction partners (" + ints.length + ")</h3>" + table(ints.slice(0, 15), [
         ["Partner", function (r) {
           var o = r.a === gene ? r.b : r.a;
-          return '<a href="#" data-gene="' + esc(o) + '" class="gene">' + esc(o) + "</a>";
+          return '<a href="#" data-target="' + esc(st + "/" + o) + '" class="gene">' + esc(o) + "</a>";
         }],
         ["Score", function (r) { return fx(r.score, 3); }]
       ]);
@@ -248,21 +278,21 @@
     q = q.trim().toLowerCase();
     if (q.length < 2) { $("#hits").hidden = true; return; }
     var out = [];
-    DB.compounds.forEach(function (c) {
+    DB.compounds.filter(inStudy).forEach(function (c) {
       var i = c.name.toLowerCase().indexOf(q);
-      if (i >= 0) out.push({ s: i, kind: "drug", label: c.name,
-        meta: c["class"] + " · " + c.n_strong + " targets" });
+      if (i >= 0) out.push({ s: i, kind: "drug", label: c.name, id: c.id,
+        meta: c.study + " · " + c["class"] + " · " + c.n_strong + " targets" });
     });
-    DB.targets.forEach(function (t) {
+    DB.targets.filter(inStudy).forEach(function (t) {
       var i = Math.min.apply(null, [t.gene.toLowerCase().indexOf(q),
         t.name.toLowerCase().indexOf(q)].map(function (v) { return v < 0 ? 999 : v; }));
-      if (i < 999) out.push({ s: i, kind: "target", label: t.gene,
-        meta: t.name.slice(0, 48) + " · " + t.n_drugs + " drugs" });
+      if (i < 999) out.push({ s: i, kind: "target", label: t.gene, id: t.id,
+        meta: t.study + " · " + t.name.slice(0, 44) + " · " + t.n_drugs + " drugs" });
     });
     out.sort(function (a, b) { return a.s - b.s || a.label.localeCompare(b.label); });
     out = out.slice(0, 25);
     $("#hits").innerHTML = out.length ? out.map(function (o) {
-      return '<div class="hit" data-kind="' + o.kind + '" data-label="' + esc(o.label) + '">' +
+      return '<div class="hit" data-kind="' + o.kind + '" data-label="' + esc(o.id) + '">' +
         '<span class="kind">' + o.kind + "</span><b>" + esc(o.label) + "</b>" +
         '<span class="meta">' + esc(o.meta) + "</span></div>";
     }).join("") : '<div class="empty">No drug or target matches “' + esc(q) + '”.</div>';
@@ -283,7 +313,10 @@
       "effect — whether a compound acts as an agonist, antagonist or inhibitor — and no evidence " +
       "that the target is engaged at therapeutically achievable concentrations. Treat each entry " +
       "as a hypothesis requiring experimental confirmation.</div>";
-    h += "<h2>Studies</h2>";
+    h += "<h2>Studies</h2><p>The library holds " + m.studies.length + " studies. A drug or a " +
+      "gene that appears in more than one is held once per study, so each row always carries the " +
+      "drug list, class list and counts of its own study. Use the study selector at the top to " +
+      "look at one at a time.</p>";
     m.studies.forEach(function (s) {
       h += "<div class='src'><b>" + esc(s.label) + " (" + esc(s.id) + ") — " + s.n_compounds +
         " compounds</b>" + esc(s.description) + "</div>";
@@ -316,13 +349,34 @@
     if (t !== "about") render(t);
   }
 
+  function subtitle() {
+    var c = DB.compounds.filter(inStudy).length,
+        t = DB.targets.filter(inStudy).length,
+        a = DB.associations.filter(inStudy).length;
+    $("#subtitle").textContent = c + " compounds · " + t + " shared targets · " +
+      a.toLocaleString() + " associations at p ≥ " + DB.meta.threshold +
+      (state.study ? " · " + state.study : " · " + DB.meta.studies.length + " studies");
+  }
+
   function init() {
-    $("#subtitle").textContent = DB.meta.counts.compounds + " compounds · " +
-      DB.meta.counts.targets + " shared targets · " +
-      DB.meta.counts.associations.toLocaleString() + " associations at p ≥ " + DB.meta.threshold;
+    subtitle();
     $("#footnote").innerHTML = "CNS Drug–Target Library v" + esc(DB.meta.version) +
       " · built " + esc(DB.meta.built) +
       " · predictions require experimental validation · see the About tab for sources and licences.";
+
+    var sf = $("#studyfilter");
+    DB.meta.studies.forEach(function (st) {
+      var o = document.createElement("option");
+      o.value = st.id; o.textContent = st.label + " (" + st.n_compounds + " compounds)";
+      sf.appendChild(o);
+    });
+    sf.addEventListener("change", function () {
+      state.study = this.value;
+      closeDrawer();
+      $("#hits").hidden = true;
+      subtitle();
+      if (state.tab !== "about") render(state.tab);
+    });
 
     var classes = [];
     DB.compounds.forEach(function (c) {
@@ -378,7 +432,7 @@
       if (tr) {
         var tb = tr.closest(".panel").id.replace("panel-", "");
         var row = $("#t-" + tb)._rows[+tr.dataset.i];
-        if (tb === "compounds") compoundCard(row.name); else targetCard(row.gene);
+        if (tb === "compounds") compoundCard(row.id); else targetCard(row.id);
         return;
       }
       var hit = e.target.closest ? e.target.closest(".hit") : null;
@@ -390,8 +444,8 @@
       }
       var dl = e.target.closest ? e.target.closest("[data-drug]") : null;
       if (dl) { e.preventDefault(); compoundCard(dl.dataset.drug); return; }
-      var gl = e.target.closest ? e.target.closest("[data-gene]") : null;
-      if (gl) { e.preventDefault(); targetCard(gl.dataset.gene); return; }
+      var gl = e.target.closest ? e.target.closest("[data-target]") : null;
+      if (gl) { e.preventDefault(); targetCard(gl.dataset.target); return; }
       if (!e.target.closest || !e.target.closest(".search")) $("#hits").hidden = true;
     });
 

@@ -1,22 +1,29 @@
 {
   "name": "CNS Drug-Target Library",
-  "version": "1.0.0",
-  "built": "2026-12-24",
+  "version": "2.0.0",
+  "built": "2026-12-25",
   "studies": [
     {
       "id": "CNS-I",
       "label": "CNS set I",
       "description": "Centrally acting drugs across eight therapeutic areas: general and local anaesthetics, sedative-hypnotics, anxiolytics, antiepileptics, antipsychotics and antidepressants.",
       "n_compounds": 44
+    },
+    {
+      "id": "CNS-II",
+      "label": "CNS set II",
+      "description": "Centrally acting drugs across ten therapeutic areas: antiparkinson agents, anti-dementia agents, CNS stimulants, opioid analgesics and antagonists, an antimigraine agent, antiseizure and neuropathic-pain agents, antidepressants, muscle relaxants and dependence pharmacotherapy.",
+      "n_compounds": 32
     }
   ],
   "counts": {
-    "compounds": 44,
-    "targets": 75,
-    "associations": 540,
-    "pairs": 946,
-    "interactions": 378,
-    "enrichment": 495
+    "compounds": 76,
+    "targets": 158,
+    "genes": 118,
+    "associations": 965,
+    "pairs": 1442,
+    "interactions": 777,
+    "enrichment": 1054
   },
   "threshold": 0.5,
   "uniprot_text_included": true,

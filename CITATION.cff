@@ -8,9 +8,10 @@ authors:
     affiliation: "[INSTITUTION]"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 abstract: >-
-  A searchable library of computationally predicted protein targets for 44
-  centrally acting drugs, comprising 540 drug-target associations at a
-  prediction probability of 0.5 or above across 75 shared targets, annotated
+  A searchable library of computationally predicted protein targets for 76
+  centrally acting drugs across two studies, comprising 965 drug-target
+  associations at a prediction probability of 0.5 or above across 118 distinct
+  shared target genes, annotated
   with curated mechanism of action from ChEMBL and protein identity and
   function from UniProt, with protein-protein association and functional
   enrichment context from STRING. All associations are computational
@@ -21,7 +22,7 @@ keywords:
   - target prediction
   - central nervous system
   - cheminformatics
-version: 1.0.0
-date-released: "2026-12-24"
+version: 2.0.0
+date-released: "2026-12-25"
 license: CC-BY-SA-4.0
 # doi: 10.5281/zenodo.XXXXXXX     # add after the Zenodo deposit

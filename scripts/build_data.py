@@ -14,7 +14,11 @@ STUDIES = [
      "description": "Centrally acting drugs across eight therapeutic areas: general and "
                     "local anaesthetics, sedative-hypnotics, anxiolytics, antiepileptics, "
                     "antipsychotics and antidepressants."},
-    # {"id": "CNS-II", "label": "CNS set II", "description": "..."},
+    {"id": "CNS-II", "label": "CNS set II",
+     "description": "Centrally acting drugs across ten therapeutic areas: antiparkinson "
+                    "agents, anti-dementia agents, CNS stimulants, opioid analgesics and "
+                    "antagonists, an antimigraine agent, antiseizure and neuropathic-pain "
+                    "agents, antidepressants, muscle relaxants and dependence pharmacotherapy."},
 ]
 
 SOURCES = [
@@ -85,7 +89,7 @@ for st in STUDIES:
 
     for r in rows(s, "Table1"):
         compounds.append({
-            "study": s, "code": r["Code"], "name": r["Drug"],
+            "id": s + "/" + r["Drug"], "study": s, "code": r["Code"], "name": r["Drug"],
             "class": r["Pharmacological class"],
             "n_returned": num(r["Targets returned"], int, 0),
             "n_strong": num(r["Targets p>=0.5"], int, 0),
@@ -96,15 +100,14 @@ for st in STUDIES:
 
     for r in rows(s, "Table2"):
         g = r["Gene"]
-        t = targets.setdefault(g, {
+        t = targets.setdefault((s, g), {
+            "id": s + "/" + g, "study": s,
             "gene": g, "name": r["Target name"], "uniprot": r["UniProt"],
-            "chembl": r["ChEMBL"], "studies": [], "n_drugs": 0,
+            "chembl": r["ChEMBL"], "n_drugs": 0,
             "classes": [], "drugs": [],
             "function": tidy(r.get("Molecular / physiological function (UniProt)", ""))
                         if INCLUDE_UNIPROT_TEXT else "",
         })
-        if s not in t["studies"]:
-            t["studies"].append(s)
         t["n_drugs"] += num(r["No. of drugs (p>=0.5)"], int, 0)
         for c in [x.strip() for x in r["Pharmacological classes"].split(";") if x.strip()]:
             if c not in t["classes"]:
@@ -144,14 +147,16 @@ for st in STUDIES:
         inter.append({"study": s, "a": r["Protein A"], "b": r["Protein B"],
                       "score": num(r["STRING combined score"])})
 
-tlist = sorted(targets.values(), key=lambda t: (-t["n_drugs"], t["gene"]))
+tlist = sorted(targets.values(), key=lambda t: (-t["n_drugs"], t["gene"], t["study"]))
+genes_distinct = len({t["gene"] for t in tlist})
 meta = {
     "name": "CNS Drug-Target Library",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "built": datetime.date.today().isoformat(),
     "studies": [dict(st, n_compounds=sum(1 for c in compounds if c["study"] == st["id"]))
                 for st in STUDIES],
     "counts": {"compounds": len(compounds), "targets": len(tlist),
+               "genes": genes_distinct,
                "associations": len(assoc), "pairs": len(pairs),
                "interactions": len(inter), "enrichment": len(enrich)},
     "threshold": 0.5,

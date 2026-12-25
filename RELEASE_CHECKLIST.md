@@ -2,6 +2,12 @@
 
 **Do not make this repository public until every box is ticked.**
 
+This applies to the Streamlit app as well. Deploying `streamlit_app.py` to
+Streamlit Community Cloud, or anywhere else reachable from the internet, publishes
+the data to anyone with the URL just as GitHub Pages would — a private source
+repository does not change that. Run it locally until the blockers below are
+cleared.
+
 The build and the site are finished. What is not finished is permission to
 redistribute the underlying data. Three items below are genuine blockers.
 
@@ -23,6 +29,8 @@ redistribute the underlying data. Three items below are genuine blockers.
       https://www.swisstargetprediction.ch/contact.php. A draft, the fallback
       routes and a note on keeping proof of submission are in
       `docs/permission-request.md`. Keep the reply.
+      The request must cover **both** studies: 76 compounds in total, 44 in CNS-I
+      and 32 in CNS-II, all predicted with the same tool.
 
 - [ ] **UniProt — licence not yet verified.**
       Every attempt to read uniprot.org/help/license returned a fallback page, a
@@ -51,6 +59,8 @@ redistribute the underlying data. Three items below are genuine blockers.
 - [ ] Add the paper's DOI to `CITATION.cff` and to the About tab
 - [ ] Create the Zenodo deposit and add its DOI badge to the README
 - [ ] Confirm every source citation in `data/meta.json` is correct and current
+- [ ] Confirm the counts in `README.md` and `CITATION.cff` match the latest build
+- [ ] Decide whether the Streamlit app is deployed too, and where
 - [ ] Re-read the disclaimer on the About tab: predictions, not measurements
 
 ## Notes

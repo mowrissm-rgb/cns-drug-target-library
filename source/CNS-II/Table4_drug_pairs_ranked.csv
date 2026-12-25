@@ -1,0 +1,497 @@
+Drug A,Class A,Drug B,Class B,Weighted overlap,Same class,Shared targets (p>=0.5),Shared target genes
+Naloxone,Opioid antagonists,Naltrexone,Opioid antagonists,0.9892,Yes,6,OPRM1; OPRK1; OPRD1; CYP2D6; CYBB; SIGMAR1
+Morphine,Opioid analgesics,Codeine,Opioid analgesics,0.8738,Yes,8,OPRM1; OPRK1; OPRD1; ADRA2A; SIGMAR1; ARRB1; OPRL1; ADRA2A/OPRM1
+Gabapentin,Antiseizure / neuropathic-pain agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.7447,Yes,13,CACNA2D1; CACNA2D2; CACNA2D1/CACNA1C+1; PLG; LTA4H; SLC1A2; SLC6A12; GRIK1; GRM2; GRIK2; ENPEP; CPB2; ANPEP
+Buprenorphine,Opioid analgesics,Naloxone,Opioid antagonists,0.5948,No,5,OPRM1; OPRK1; OPRD1; SIGMAR1; CYP2D6
+Buprenorphine,Opioid analgesics,Naltrexone,Opioid antagonists,0.5946,No,5,OPRM1; OPRK1; OPRD1; SIGMAR1; CYP2D6
+Levodopa,Antiparkinson agents,Carbidopa,Antiparkinson agents,0.5501,Yes,4,LCK; FYN; KDM4E; EGFR
+Codeine,Opioid analgesics,Buprenorphine,Opioid analgesics,0.5465,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Morphine,Opioid analgesics,Buprenorphine,Opioid analgesics,0.5415,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Trihexyphenidyl,Antiparkinson agents,Tramadol,Opioid analgesics,0.4822,No,20,OPRM1; OPRK1; OPRD1; SLC6A4; SLC6A2; SIGMAR1; CYP2D6; SLC6A3; CHRM4; CHRM3; CHRM2; CHRM1; CHRM5; DRD2; HTR2C; HRH3; GRIN2B; GRIN1/GRIN2B; KCNH2; OPRL1
+Selegiline,Antiparkinson agents,Rasagiline,Antiparkinson agents,0.4734,Yes,7,MAOB; MAOA; SIGMAR1; SLC6A4; CHRNA7; KCNH2; ACHE
+Tramadol,Opioid analgesics,Methadone,Opioid analgesics,0.4725,Yes,9,OPRM1; OPRK1; OPRD1; SLC6A3; KCNH2; SLC6A4; SIGMAR1; SLC6A2; OPRL1
+Selegiline,Antiparkinson agents,Amphetamine,CNS stimulants,0.4666,No,11,MAOB; MAOA; SIGMAR1; ADRA2A; SLC6A3; SLC18A2; SLC6A4; SLC6A2; DRD3; HTR2A; CYP2D6
+Morphine,Opioid analgesics,Naloxone,Opioid antagonists,0.4581,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Morphine,Opioid analgesics,Naltrexone,Opioid antagonists,0.4581,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Codeine,Opioid analgesics,Naltrexone,Opioid antagonists,0.4371,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Codeine,Opioid analgesics,Naloxone,Opioid antagonists,0.4369,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Selegiline,Antiparkinson agents,Tramadol,Opioid analgesics,0.4239,No,9,SIGMAR1; SLC6A3; SLC6A4; SLC6A2; HRH3; KCNH2; CYP2D6; OPRM1; GRIN2B
+Trihexyphenidyl,Antiparkinson agents,Methadone,Opioid analgesics,0.4004,No,13,OPRM1; OPRK1; OPRD1; DRD3; KCNH2; CHRNB4/CHRNA3; OPRL1; SLC6A3; HRH1; SLC6A4; SIGMAR1; SLC6A2; HTR2A
+Rasagiline,Antiparkinson agents,Amphetamine,CNS stimulants,0.3984,No,6,MAOB; MAOA; KDM1A; SIGMAR1; SLC6A4; HTR2B
+Ropinirole,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.3903,No,5,HTR2A; HTR1A; HTR1D; HTR1B; HTR2C
+Rasagiline,Antiparkinson agents,Tramadol,Opioid analgesics,0.3873,No,3,SIGMAR1; SLC6A4; KCNH2
+Methylphenidate,CNS stimulants,Tramadol,Opioid analgesics,0.3869,No,9,SLC6A4; SLC6A2; SLC6A3; SIGMAR1; CHRM4; CHRM3; CHRM2; CHRM1; DRD2
+Selegiline,Antiparkinson agents,Methadone,Opioid analgesics,0.3783,No,8,DRD3; SLC6A3; KCNH2; SLC6A4; SIGMAR1; SLC6A2; OPRM1; HTR2A
+Rasagiline,Antiparkinson agents,Methadone,Opioid analgesics,0.3437,No,3,KCNH2; SLC6A4; SIGMAR1
+Amphetamine,CNS stimulants,Tramadol,Opioid analgesics,0.3431,No,7,SLC6A4; SLC6A2; SIGMAR1; SLC6A3; CYP2D6; HTR2C; DRD2
+Selegiline,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.3403,Yes,13,SIGMAR1; SLC6A3; DRD3; SLC18A2; SLC6A4; SLC6A2; HRH3; CHRNA7; KCNH2; HTR2A; CYP2D6; OPRM1; GRIN2B
+Trihexyphenidyl,Antiparkinson agents,Amitriptyline,Antidepressants,0.3291,No,20,SIGMAR1; CHRM5; CHRM4; CHRM3; CHRM2; CHRM1; CYP2D6; SLC6A4; SLC6A2; SLC6A3; HTR2A; HRH1; HTR2C; DRD2; DRD3; HTR2B; KCNH2; HRH2; HTR7; DRD1
+Trihexyphenidyl,Antiparkinson agents,Methylphenidate,CNS stimulants,0.3279,No,10,SLC6A4; SLC6A2; SLC6A3; CHRM3; SIGMAR1; CHRM4; CHRM2; CHRM1; DRD2; CCR5
+Methylphenidate,CNS stimulants,Methadone,Opioid analgesics,0.3225,No,4,SLC6A3; SLC6A4; SIGMAR1; SLC6A2
+Fentanyl,Opioid analgesics,Tramadol,Opioid analgesics,0.3216,Yes,12,OPRM1; OPRK1; OPRD1; SIGMAR1; CHRM3; CHRM2; CHRM4; CHRM1; CHRM5; KCNH2; DRD2; OPRL1
+Rasagiline,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.3071,Yes,5,CHRNA7; SIGMAR1; SLC6A4; KCNH2; HTR2B
+Methadone,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.3056,No,7,OPRM1; OPRK1; OPRD1; CHRNB4/CHRNA3; SLC6A3; SLC6A4; SLC6A2
+Rasagiline,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.3024,No,2,CHRNA7; SLC6A4
+Selegiline,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.3021,No,5,SLC6A4; SLC6A3; SLC6A2; CHRNA7; OPRM1
+Tramadol,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.3009,No,6,OPRM1; OPRK1; SLC6A4; SLC6A3; SLC6A2; OPRD1
+Fentanyl,Opioid analgesics,Methadone,Opioid analgesics,0.2984,Yes,6,OPRM1; OPRK1; OPRD1; KCNH2; OPRL1; SIGMAR1
+Ropinirole,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.2945,No,2,HTR1D; HTR1B
+Trihexyphenidyl,Antiparkinson agents,Fentanyl,Opioid analgesics,0.2868,No,15,SIGMAR1; OPRM1; OPRK1; OPRD1; CHRM3; CHRM2; OPRL1; KCNH2; DRD4; CCR5; TMEM97; CHRM4; CHRM1; CHRM5; DRD2
+Tramadol,Opioid analgesics,Amitriptyline,Antidepressants,0.2819,No,13,SLC6A4; SLC6A2; SIGMAR1; CYP2D6; SLC6A3; CHRM4; CHRM3; CHRM2; CHRM1; CHRM5; DRD2; HTR2C; KCNH2
+Trihexyphenidyl,Antiparkinson agents,Amphetamine,CNS stimulants,0.2808,No,11,SLC6A4; SLC6A2; SLC6A3; HTR2A; SIGMAR1; SLC18A2; HTR2B; DRD3; CYP2D6; HTR2C; DRD2
+Donepezil,Anti-dementia agents,Methadone,Opioid analgesics,0.2769,No,3,KCNH2; SIGMAR1; HTR2A
+Amphetamine,CNS stimulants,Methadone,Opioid analgesics,0.2762,No,6,DRD3; SLC6A3; SLC6A4; SIGMAR1; SLC6A2; HTR2A
+Ropinirole,Antiparkinson agents,Selegiline,Antiparkinson agents,0.2717,Yes,4,MAOB; MAOA; DRD3; HTR2A
+Selegiline,Antiparkinson agents,Methylphenidate,CNS stimulants,0.2706,No,4,SIGMAR1; SLC6A3; SLC6A4; SLC6A2
+Ropinirole,Antiparkinson agents,Rasagiline,Antiparkinson agents,0.2700,Yes,2,MAOB; MAOA
+Donepezil,Anti-dementia agents,Tramadol,Opioid analgesics,0.2673,No,5,SIGMAR1; HRH3; DRD2; HTR2C; KCNH2
+Ropinirole,Antiparkinson agents,Tramadol,Opioid analgesics,0.2662,No,2,DRD2; HTR2C
+Ropinirole,Antiparkinson agents,Methadone,Opioid analgesics,0.2662,No,2,DRD3; HTR2A
+Rasagiline,Antiparkinson agents,Methylphenidate,CNS stimulants,0.2654,No,3,KDM1A; SIGMAR1; SLC6A4
+Methadone,Opioid analgesics,Buprenorphine,Opioid analgesics,0.2648,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Ropinirole,Antiparkinson agents,Amphetamine,CNS stimulants,0.2626,No,6,HTR2A; MAOB; MAOA; DRD3; DRD2; HTR2C
+Selegiline,Antiparkinson agents,Fentanyl,Opioid analgesics,0.2624,No,3,SIGMAR1; KCNH2; OPRM1
+Amphetamine,CNS stimulants,Varenicline,Dependence pharmacotherapy,0.2614,No,3,SLC6A4; SLC6A3; SLC6A2
+Rasagiline,Antiparkinson agents,Donepezil,Anti-dementia agents,0.2574,No,4,BCHE; ACHE; SIGMAR1; KCNH2
+Sumatriptan,Antimigraine agent,Varenicline,Dependence pharmacotherapy,0.2532,No,2,HTR1D; HTR1B
+Methadone,Opioid analgesics,Amitriptyline,Antidepressants,0.2505,No,8,KCNH2; DRD3; SLC6A3; HRH1; SLC6A4; SIGMAR1; SLC6A2; HTR2A
+Selegiline,Antiparkinson agents,Amitriptyline,Antidepressants,0.2503,No,10,ADRA2B; ADRA2A; SIGMAR1; SLC6A3; DRD3; SLC6A4; SLC6A2; KCNH2; HTR2A; CYP2D6
+Trihexyphenidyl,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.2482,No,9,CHRNB2/CHRNA4; CHRNA7; OPRM1; CHRNB4/CHRNA3; OPRK1; SLC6A4; SLC6A3; SLC6A2; OPRD1
+Amphetamine,CNS stimulants,Methylphenidate,CNS stimulants,0.2465,Yes,6,SLC6A4; SLC6A3; SLC6A2; SIGMAR1; KDM1A; DRD2
+Methylphenidate,CNS stimulants,Amitriptyline,Antidepressants,0.2436,No,9,SLC6A4; SLC6A3; SLC6A2; CHRM3; SIGMAR1; CHRM4; CHRM2; CHRM1; DRD2
+Tramadol,Opioid analgesics,Buprenorphine,Opioid analgesics,0.2420,Yes,6,OPRM1; OPRK1; OPRD1; SIGMAR1; CYP2D6; OPRL1
+Pramipexole,Antiparkinson agents,Ropinirole,Antiparkinson agents,0.2387,Yes,4,HTR2A; DRD4; DRD3; DRD2
+Amphetamine,CNS stimulants,Amitriptyline,Antidepressants,0.2376,No,12,SLC6A4; SLC6A3; SLC6A2; CYP2C19; HTR2A; SIGMAR1; ADRA2A; HTR2B; DRD3; CYP2D6; HTR2C; DRD2
+Rasagiline,Antiparkinson agents,Fentanyl,Opioid analgesics,0.2369,No,3,KDM1A; SIGMAR1; KCNH2
+Methylphenidate,CNS stimulants,Fentanyl,Opioid analgesics,0.2363,No,8,CHRM3; SIGMAR1; CHRM2; KDM1A; CHRM4; CHRM1; DRD2; CCR5
+Tramadol,Opioid analgesics,Sumatriptan,Antimigraine agent,0.2278,No,1,HTR2C
+Methadone,Opioid analgesics,Naloxone,Opioid antagonists,0.2261,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Methadone,Opioid analgesics,Naltrexone,Opioid antagonists,0.2246,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Methadone,Opioid analgesics,Sumatriptan,Antimigraine agent,0.2242,No,1,HTR2A
+Methylphenidate,CNS stimulants,Varenicline,Dependence pharmacotherapy,0.2225,No,3,SLC6A4; SLC6A3; SLC6A2
+Selegiline,Antiparkinson agents,Donepezil,Anti-dementia agents,0.2208,No,5,SIGMAR1; HRH3; KCNH2; HTR2A; ACHE
+Methylphenidate,CNS stimulants,Duloxetine,Antidepressants,0.2188,No,3,SLC6A4; SLC6A3; SLC6A2
+Amphetamine,CNS stimulants,Fentanyl,Opioid analgesics,0.2184,No,3,SIGMAR1; KDM1A; DRD2
+Pramipexole,Antiparkinson agents,Methadone,Opioid analgesics,0.2183,No,3,DRD3; HRH1; HTR2A
+Rasagiline,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.2163,No,0,
+Donepezil,Anti-dementia agents,Methylphenidate,CNS stimulants,0.2139,No,2,SIGMAR1; DRD2
+Tramadol,Opioid analgesics,Naloxone,Opioid antagonists,0.2120,No,5,OPRM1; OPRK1; OPRD1; SIGMAR1; CYP2D6
+Ropinirole,Antiparkinson agents,Donepezil,Anti-dementia agents,0.2110,No,3,DRD2; HTR2A; HTR2C
+Tramadol,Opioid analgesics,Naltrexone,Opioid antagonists,0.2109,No,5,OPRM1; OPRK1; OPRD1; CYP2D6; SIGMAR1
+Selegiline,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.2093,No,1,HTR2A
+Morphine,Opioid analgesics,Methadone,Opioid analgesics,0.2084,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Amphetamine,CNS stimulants,Sumatriptan,Antimigraine agent,0.2067,No,2,HTR2A; HTR2C
+Ropinirole,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.2048,Yes,6,HTR2A; DRD2; DRD3; HTR1A; DRD4; HTR2C
+Rasagiline,Antiparkinson agents,Memantine,Anti-dementia agents,0.2034,No,2,ACHE; SIGMAR1
+Selegiline,Antiparkinson agents,Memantine,Anti-dementia agents,0.2033,No,2,SIGMAR1; ACHE
+Codeine,Opioid analgesics,Methadone,Opioid analgesics,0.2030,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Rasagiline,Antiparkinson agents,Amitriptyline,Antidepressants,0.2020,No,5,HTR6; SIGMAR1; SLC6A4; KCNH2; HTR2B
+Trihexyphenidyl,Antiparkinson agents,Donepezil,Anti-dementia agents,0.2016,No,6,SIGMAR1; DRD2; KCNH2; HRH3; HTR2C; HTR2A
+Methadone,Opioid analgesics,Duloxetine,Antidepressants,0.2014,No,4,SLC6A3; KCNH2; SLC6A4; SLC6A2
+Tramadol,Opioid analgesics,Duloxetine,Antidepressants,0.1985,No,4,SLC6A4; SLC6A2; SLC6A3; KCNH2
+Donepezil,Anti-dementia agents,Rivastigmine,Anti-dementia agents,0.1980,Yes,3,MARK4; BCHE; ACHE
+Donepezil,Anti-dementia agents,Varenicline,Dependence pharmacotherapy,0.1953,No,0,
+Fentanyl,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.1934,No,3,OPRM1; OPRK1; OPRD1
+Donepezil,Anti-dementia agents,Fentanyl,Opioid analgesics,0.1902,No,3,SIGMAR1; KCNH2; DRD2
+Morphine,Opioid analgesics,Tramadol,Opioid analgesics,0.1885,Yes,5,OPRM1; OPRK1; OPRD1; SIGMAR1; OPRL1
+Pramipexole,Antiparkinson agents,Selegiline,Antiparkinson agents,0.1884,Yes,3,DRD3; HRH3; HTR2A
+Memantine,Anti-dementia agents,Amphetamine,CNS stimulants,0.1880,No,2,SIGMAR1; EPHX1
+Trihexyphenidyl,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.1854,No,4,HTR2A; HTR2C; HTR1A; HTR7
+Pramipexole,Antiparkinson agents,Amitriptyline,Antidepressants,0.1851,No,5,HTR2A; HRH2; HRH1; DRD3; DRD2
+Trihexyphenidyl,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.1847,No,6,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1; CYP2D6
+Selegiline,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.1841,No,3,SIGMAR1; CYP2D6; OPRM1
+Memantine,Anti-dementia agents,Fentanyl,Opioid analgesics,0.1834,No,7,SIGMAR1; CA9; CA12; CA4; CA7; CA5A; CA14
+Codeine,Opioid analgesics,Tramadol,Opioid analgesics,0.1834,Yes,5,OPRM1; OPRK1; OPRD1; SIGMAR1; OPRL1
+Fentanyl,Opioid analgesics,Buprenorphine,Opioid analgesics,0.1823,Yes,5,OPRM1; OPRK1; OPRD1; OPRL1; SIGMAR1
+Buprenorphine,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.1805,No,3,OPRM1; OPRK1; OPRD1
+Ropinirole,Antiparkinson agents,Amitriptyline,Antidepressants,0.1805,No,4,HTR2A; DRD3; DRD2; HTR2C
+Pramipexole,Antiparkinson agents,Tramadol,Opioid analgesics,0.1780,No,2,HRH3; DRD2
+Pramipexole,Antiparkinson agents,Rasagiline,Antiparkinson agents,0.1750,Yes,0,
+Selegiline,Antiparkinson agents,Duloxetine,Antidepressants,0.1739,No,4,SLC6A3; SLC6A4; SLC6A2; KCNH2
+Pramipexole,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.1716,Yes,7,HTR2A; HRH1; DRD2; DRD3; DRD4; HRH2; HRH3
+Duloxetine,Antidepressants,Varenicline,Dependence pharmacotherapy,0.1706,No,3,SLC6A4; SLC6A3; SLC6A2
+Donepezil,Anti-dementia agents,Amphetamine,CNS stimulants,0.1699,No,4,SIGMAR1; HTR2C; HTR2A; DRD2
+Ropinirole,Antiparkinson agents,Methylphenidate,CNS stimulants,0.1694,No,1,DRD2
+Sumatriptan,Antimigraine agent,Amitriptyline,Antidepressants,0.1686,No,3,HTR2C; HTR2A; HTR7
+Fentanyl,Opioid analgesics,Amitriptyline,Antidepressants,0.1675,No,8,SIGMAR1; KCNH2; CHRM3; CHRM2; CHRM4; CHRM1; CHRM5; DRD2
+Memantine,Anti-dementia agents,Tramadol,Opioid analgesics,0.1670,No,2,SIGMAR1; GRIN1/GRIN2B
+Pramipexole,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.1670,No,0,
+Amphetamine,CNS stimulants,Duloxetine,Antidepressants,0.1667,No,3,SLC6A4; SLC6A3; SLC6A2
+Memantine,Anti-dementia agents,Topiramate,Antiseizure / neuropathic-pain agents,0.1663,No,8,CA9; CA12; CA4; CA7; CA6; CA5B; CA5A; CA14
+Pramipexole,Antiparkinson agents,Donepezil,Anti-dementia agents,0.1644,No,3,DRD2; HRH3; HTR2A
+Amitriptyline,Antidepressants,Duloxetine,Antidepressants,0.1639,Yes,4,SLC6A4; SLC6A3; SLC6A2; KCNH2
+Fentanyl,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.1624,No,9,CA4; CA2; CA12; CA1; CA9; CA7; CA5A; CA14; CA13
+Ropinirole,Antiparkinson agents,Fentanyl,Opioid analgesics,0.1606,No,2,DRD4; DRD2
+Rasagiline,Antiparkinson agents,Duloxetine,Antidepressants,0.1588,No,2,SLC6A4; KCNH2
+Pramipexole,Antiparkinson agents,Methylphenidate,CNS stimulants,0.1584,No,1,DRD2
+Rasagiline,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.1570,No,2,BCHE; ACHE
+Naloxone,Opioid antagonists,Varenicline,Dependence pharmacotherapy,0.1568,No,3,OPRM1; OPRK1; OPRD1
+Naltrexone,Opioid antagonists,Varenicline,Dependence pharmacotherapy,0.1556,No,3,OPRM1; OPRK1; OPRD1
+Donepezil,Anti-dementia agents,Sumatriptan,Antimigraine agent,0.1551,No,2,HTR2C; HTR2A
+Ropinirole,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.1549,No,0,
+Trihexyphenidyl,Antiparkinson agents,Naloxone,Opioid antagonists,0.1547,No,5,CYP2D6; OPRM1; OPRK1; OPRD1; SIGMAR1
+Selegiline,Antiparkinson agents,Morphine,Opioid analgesics,0.1538,No,3,ADRA2A; SIGMAR1; OPRM1
+Trihexyphenidyl,Antiparkinson agents,Naltrexone,Opioid antagonists,0.1537,No,5,CYP2D6; OPRM1; OPRK1; OPRD1; SIGMAR1
+Methylphenidate,CNS stimulants,Sumatriptan,Antimigraine agent,0.1536,No,0,
+Rasagiline,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.1524,No,1,SIGMAR1
+Morphine,Opioid analgesics,Fentanyl,Opioid analgesics,0.1522,Yes,5,OPRM1; OPRK1; OPRD1; SIGMAR1; OPRL1
+Selegiline,Antiparkinson agents,Naloxone,Opioid antagonists,0.1498,No,3,SIGMAR1; CYP2D6; OPRM1
+Codeine,Opioid analgesics,Fentanyl,Opioid analgesics,0.1494,Yes,5,OPRM1; OPRK1; OPRD1; SIGMAR1; OPRL1
+Memantine,Anti-dementia agents,Methadone,Opioid analgesics,0.1493,No,1,SIGMAR1
+Sumatriptan,Antimigraine agent,Tizanidine,Muscle relaxants,0.1489,No,0,
+Donepezil,Anti-dementia agents,Buprenorphine,Opioid analgesics,0.1488,No,1,SIGMAR1
+Selegiline,Antiparkinson agents,Naltrexone,Opioid antagonists,0.1488,No,3,SIGMAR1; CYP2D6; OPRM1
+Selegiline,Antiparkinson agents,Codeine,Opioid analgesics,0.1484,No,3,ADRA2A; SIGMAR1; OPRM1
+Ropinirole,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.1472,No,0,
+Pramipexole,Antiparkinson agents,Amphetamine,CNS stimulants,0.1472,No,3,HTR2A; DRD3; DRD2
+Pramipexole,Antiparkinson agents,Fentanyl,Opioid analgesics,0.1463,No,2,DRD4; DRD2
+Trihexyphenidyl,Antiparkinson agents,Codeine,Opioid analgesics,0.1460,No,5,SIGMAR1; OPRM1; OPRK1; OPRD1; OPRL1
+Memantine,Anti-dementia agents,Varenicline,Dependence pharmacotherapy,0.1460,No,0,
+Modafinil,CNS stimulants,Duloxetine,Antidepressants,0.1448,No,2,SLC6A3; SLC6A4
+Trihexyphenidyl,Antiparkinson agents,Morphine,Opioid analgesics,0.1439,No,5,SIGMAR1; OPRM1; OPRK1; OPRD1; OPRL1
+Donepezil,Anti-dementia agents,Amitriptyline,Antidepressants,0.1435,No,5,SIGMAR1; KCNH2; DRD2; HTR2C; HTR2A
+Fentanyl,Opioid analgesics,Naloxone,Opioid antagonists,0.1428,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Fentanyl,Opioid analgesics,Naltrexone,Opioid antagonists,0.1419,No,4,OPRM1; OPRK1; OPRD1; SIGMAR1
+Naloxone,Opioid antagonists,Duloxetine,Antidepressants,0.1417,No,0,
+Levodopa,Antiparkinson agents,Selegiline,Antiparkinson agents,0.1416,Yes,0,
+Naltrexone,Opioid antagonists,Duloxetine,Antidepressants,0.1413,No,0,
+Amphetamine,CNS stimulants,Buprenorphine,Opioid analgesics,0.1407,No,2,SIGMAR1; CYP2D6
+Amitriptyline,Antidepressants,Varenicline,Dependence pharmacotherapy,0.1406,No,3,SLC6A4; SLC6A3; SLC6A2
+Pramipexole,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.1403,No,1,HTR2A
+Buprenorphine,Opioid analgesics,Duloxetine,Antidepressants,0.1393,No,0,
+Trihexyphenidyl,Antiparkinson agents,Duloxetine,Antidepressants,0.1381,No,4,SLC6A4; SLC6A2; SLC6A3; KCNH2
+Levodopa,Antiparkinson agents,Baclofen,Muscle relaxants,0.1378,No,0,
+Donepezil,Anti-dementia agents,Codeine,Opioid analgesics,0.1357,No,1,SIGMAR1
+Rivastigmine,Anti-dementia agents,Codeine,Opioid analgesics,0.1348,No,0,
+Amitriptyline,Antidepressants,Disulfiram,Dependence pharmacotherapy,0.1342,No,7,SLC6A3; HTR6; DRD3; DRD2; DRD1; ADRA2B; ADRA2A
+Pramipexole,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.1327,No,0,
+Morphine,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.1320,No,3,OPRM1; OPRK1; OPRD1
+Donepezil,Anti-dementia agents,Morphine,Opioid analgesics,0.1320,No,1,SIGMAR1
+Buprenorphine,Opioid analgesics,Sumatriptan,Antimigraine agent,0.1299,No,0,
+Donepezil,Anti-dementia agents,Naloxone,Opioid antagonists,0.1298,No,1,SIGMAR1
+Donepezil,Anti-dementia agents,Naltrexone,Opioid antagonists,0.1289,No,1,SIGMAR1
+Trihexyphenidyl,Antiparkinson agents,Memantine,Anti-dementia agents,0.1284,No,2,SIGMAR1; GRIN1/GRIN2B
+Codeine,Opioid analgesics,Varenicline,Dependence pharmacotherapy,0.1265,No,3,OPRM1; OPRK1; OPRD1
+Memantine,Anti-dementia agents,Methylphenidate,CNS stimulants,0.1262,No,1,SIGMAR1
+Rivastigmine,Anti-dementia agents,Morphine,Opioid analgesics,0.1257,No,0,
+Levodopa,Antiparkinson agents,Ropinirole,Antiparkinson agents,0.1253,Yes,0,
+Methylphenidate,CNS stimulants,Buprenorphine,Opioid analgesics,0.1250,No,1,SIGMAR1
+Ropinirole,Antiparkinson agents,Duloxetine,Antidepressants,0.1247,No,0,
+Methadone,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.1246,No,4,OPRM1; OPRK1; DRD3; SLC6A3
+Rasagiline,Antiparkinson agents,Naloxone,Opioid antagonists,0.1235,No,1,SIGMAR1
+Rivastigmine,Anti-dementia agents,Buprenorphine,Opioid analgesics,0.1229,No,0,
+Rasagiline,Antiparkinson agents,Naltrexone,Opioid antagonists,0.1228,No,1,SIGMAR1
+Donepezil,Anti-dementia agents,Memantine,Anti-dementia agents,0.1224,Yes,2,ACHE; SIGMAR1
+Ropinirole,Antiparkinson agents,Naloxone,Opioid antagonists,0.1220,No,0,
+Carbidopa,Antiparkinson agents,Baclofen,Muscle relaxants,0.1217,No,0,
+Pramipexole,Antiparkinson agents,Naloxone,Opioid antagonists,0.1215,No,0,
+Ropinirole,Antiparkinson agents,Naltrexone,Opioid antagonists,0.1210,No,0,
+Pramipexole,Antiparkinson agents,Naltrexone,Opioid antagonists,0.1207,No,0,
+Sumatriptan,Antimigraine agent,Duloxetine,Antidepressants,0.1207,No,0,
+Methylphenidate,CNS stimulants,Naloxone,Opioid antagonists,0.1202,No,1,SIGMAR1
+Ropinirole,Antiparkinson agents,Tizanidine,Muscle relaxants,0.1201,No,0,
+Pramipexole,Antiparkinson agents,Duloxetine,Antidepressants,0.1199,No,0,
+Levodopa,Antiparkinson agents,Tramadol,Opioid analgesics,0.1192,No,0,
+Methylphenidate,CNS stimulants,Naltrexone,Opioid antagonists,0.1187,No,1,SIGMAR1
+Fentanyl,Opioid analgesics,Sumatriptan,Antimigraine agent,0.1183,No,0,
+Levodopa,Antiparkinson agents,Amphetamine,CNS stimulants,0.1165,No,0,
+Donepezil,Anti-dementia agents,Duloxetine,Antidepressants,0.1163,No,1,KCNH2
+Amphetamine,CNS stimulants,Naloxone,Opioid antagonists,0.1144,No,2,SIGMAR1; CYP2D6
+Rasagiline,Antiparkinson agents,Codeine,Opioid analgesics,0.1144,No,1,SIGMAR1
+Amphetamine,CNS stimulants,Naltrexone,Opioid antagonists,0.1134,No,2,SIGMAR1; CYP2D6
+Rasagiline,Antiparkinson agents,Morphine,Opioid analgesics,0.1127,No,1,SIGMAR1
+Selegiline,Antiparkinson agents,Tizanidine,Muscle relaxants,0.1124,No,0,
+Selegiline,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.1121,No,5,ADRA2B; ADRA2A; SLC6A3; DRD3; OPRM1
+Levodopa,Antiparkinson agents,Rasagiline,Antiparkinson agents,0.1119,Yes,0,
+Ropinirole,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.1111,No,3,DRD4; DRD3; DRD2
+Rivastigmine,Anti-dementia agents,Duloxetine,Antidepressants,0.1107,No,0,
+Selegiline,Antiparkinson agents,Baclofen,Muscle relaxants,0.1098,No,0,
+Methadone,Opioid analgesics,Tizanidine,Muscle relaxants,0.1097,No,0,
+Selegiline,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.1097,No,1,ACHE
+Rivastigmine,Anti-dementia agents,Methadone,Opioid analgesics,0.1096,No,0,
+Pramipexole,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.1088,No,3,DRD4; DRD3; DRD2
+Morphine,Opioid analgesics,Duloxetine,Antidepressants,0.1085,No,0,
+Amphetamine,CNS stimulants,Baclofen,Muscle relaxants,0.1079,No,0,
+Rivastigmine,Anti-dementia agents,Naltrexone,Opioid antagonists,0.1076,No,0,
+Rivastigmine,Anti-dementia agents,Naloxone,Opioid antagonists,0.1074,No,0,
+Ropinirole,Antiparkinson agents,Morphine,Opioid analgesics,0.1061,No,0,
+Memantine,Anti-dementia agents,Sumatriptan,Antimigraine agent,0.1055,No,1,SLC47A1
+Pregabalin,Antiseizure / neuropathic-pain agents,Baclofen,Muscle relaxants,0.1053,No,1,GABBR1/GABBR2
+Amphetamine,CNS stimulants,Morphine,Opioid analgesics,0.1041,No,2,SIGMAR1; ADRA2A
+Levodopa,Antiparkinson agents,Methadone,Opioid analgesics,0.1040,No,0,
+Codeine,Opioid analgesics,Duloxetine,Antidepressants,0.1035,No,0,
+Ropinirole,Antiparkinson agents,Memantine,Anti-dementia agents,0.1033,No,0,
+Rivastigmine,Anti-dementia agents,Varenicline,Dependence pharmacotherapy,0.1030,No,0,
+Trihexyphenidyl,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.1028,No,7,OPRM1; OPRK1; SLC6A3; DRD2; DRD3; DRD4; DRD1
+Naloxone,Opioid antagonists,Sumatriptan,Antimigraine agent,0.1026,No,0,
+Naltrexone,Opioid antagonists,Sumatriptan,Antimigraine agent,0.1017,No,0,
+Tramadol,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.1003,No,4,OPRM1; OPRK1; SLC6A3; DRD2
+Tizanidine,Muscle relaxants,Varenicline,Dependence pharmacotherapy,0.1003,No,0,
+Rivastigmine,Anti-dementia agents,Memantine,Anti-dementia agents,0.1001,Yes,1,ACHE
+Rasagiline,Antiparkinson agents,Tizanidine,Muscle relaxants,0.1000,No,0,
+Fentanyl,Opioid analgesics,Duloxetine,Antidepressants,0.0999,No,1,KCNH2
+Amphetamine,CNS stimulants,Codeine,Opioid analgesics,0.0997,No,2,SIGMAR1; ADRA2A
+Ropinirole,Antiparkinson agents,Codeine,Opioid analgesics,0.0982,No,0,
+Pramipexole,Antiparkinson agents,Morphine,Opioid analgesics,0.0982,No,0,
+Buprenorphine,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.0981,No,2,OPRM1; OPRK1
+Rivastigmine,Anti-dementia agents,Tramadol,Opioid analgesics,0.0975,No,0,
+Buprenorphine,Opioid analgesics,Amitriptyline,Antidepressants,0.0970,No,2,SIGMAR1; CYP2D6
+Methadone,Opioid analgesics,Baclofen,Muscle relaxants,0.0968,No,0,
+Memantine,Anti-dementia agents,Amitriptyline,Antidepressants,0.0968,No,1,SIGMAR1
+Ropinirole,Antiparkinson agents,Baclofen,Muscle relaxants,0.0954,No,0,
+Morphine,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.0946,No,3,OPRM1; OPRK1; ADRA2A
+Duloxetine,Antidepressants,Baclofen,Muscle relaxants,0.0942,No,0,
+Levodopa,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.0942,No,0,
+Fentanyl,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.0938,No,4,OPRM1; OPRK1; DRD4; DRD2
+Tramadol,Opioid analgesics,Tizanidine,Muscle relaxants,0.0932,No,0,
+Methylphenidate,CNS stimulants,Morphine,Opioid analgesics,0.0932,No,1,SIGMAR1
+Memantine,Anti-dementia agents,Duloxetine,Antidepressants,0.0930,No,0,
+Codeine,Opioid analgesics,Disulfiram,Dependence pharmacotherapy,0.0926,No,3,OPRM1; OPRK1; ADRA2A
+Levodopa,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.0921,No,0,
+Methylphenidate,CNS stimulants,Baclofen,Muscle relaxants,0.0920,No,0,
+Pramipexole,Antiparkinson agents,Codeine,Opioid analgesics,0.0914,No,0,
+Baclofen,Muscle relaxants,Varenicline,Dependence pharmacotherapy,0.0912,No,0,
+Rasagiline,Antiparkinson agents,Baclofen,Muscle relaxants,0.0910,No,0,
+Methylphenidate,CNS stimulants,Modafinil,CNS stimulants,0.0907,Yes,3,SLC6A3; DRD2; SLC6A4
+Rivastigmine,Anti-dementia agents,Methylphenidate,CNS stimulants,0.0905,No,0,
+Levodopa,Antiparkinson agents,Fentanyl,Opioid analgesics,0.0903,No,0,
+Methylphenidate,CNS stimulants,Codeine,Opioid analgesics,0.0895,No,1,SIGMAR1
+Rasagiline,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.0890,No,1,HTR6
+Naloxone,Opioid antagonists,Amitriptyline,Antidepressants,0.0888,No,2,CYP2D6; SIGMAR1
+Gabapentin,Antiseizure / neuropathic-pain agents,Baclofen,Muscle relaxants,0.0886,No,0,
+Levodopa,Antiparkinson agents,Memantine,Anti-dementia agents,0.0885,No,0,
+Pramipexole,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.0882,No,0,
+Naltrexone,Opioid antagonists,Amitriptyline,Antidepressants,0.0882,No,2,CYP2D6; SIGMAR1
+Amphetamine,CNS stimulants,Tizanidine,Muscle relaxants,0.0880,No,0,
+Morphine,Opioid analgesics,Sumatriptan,Antimigraine agent,0.0871,No,0,
+Methylphenidate,CNS stimulants,Tizanidine,Muscle relaxants,0.0869,No,0,
+Memantine,Anti-dementia agents,Morphine,Opioid analgesics,0.0868,No,1,SIGMAR1
+Buprenorphine,Opioid analgesics,Tizanidine,Muscle relaxants,0.0866,No,0,
+Tramadol,Opioid analgesics,Baclofen,Muscle relaxants,0.0860,No,0,
+Levodopa,Antiparkinson agents,Donepezil,Anti-dementia agents,0.0858,No,0,
+Rivastigmine,Anti-dementia agents,Sumatriptan,Antimigraine agent,0.0856,No,0,
+Amphetamine,CNS stimulants,Disulfiram,Dependence pharmacotherapy,0.0846,No,4,SLC6A3; ADRA2A; DRD3; DRD2
+Morphine,Opioid analgesics,Amitriptyline,Antidepressants,0.0841,No,2,ADRA2A; SIGMAR1
+Memantine,Anti-dementia agents,Codeine,Opioid analgesics,0.0839,No,1,SIGMAR1
+Codeine,Opioid analgesics,Sumatriptan,Antimigraine agent,0.0831,No,0,
+Memantine,Anti-dementia agents,Buprenorphine,Opioid analgesics,0.0830,No,1,SIGMAR1
+Naloxone,Opioid antagonists,Disulfiram,Dependence pharmacotherapy,0.0826,No,2,OPRM1; OPRK1
+Rivastigmine,Anti-dementia agents,Amphetamine,CNS stimulants,0.0825,No,0,
+Naltrexone,Opioid antagonists,Disulfiram,Dependence pharmacotherapy,0.0823,No,2,OPRM1; OPRK1
+Levodopa,Antiparkinson agents,Pramipexole,Antiparkinson agents,0.0813,Yes,0,
+Codeine,Opioid analgesics,Amitriptyline,Antidepressants,0.0794,No,2,ADRA2A; SIGMAR1
+Modafinil,CNS stimulants,Amitriptyline,Antidepressants,0.0773,No,3,SLC6A3; DRD2; SLC6A4
+Ropinirole,Antiparkinson agents,Modafinil,CNS stimulants,0.0772,No,1,DRD2
+Modafinil,CNS stimulants,Methadone,Opioid analgesics,0.0772,No,2,SLC6A3; SLC6A4
+Pramipexole,Antiparkinson agents,Memantine,Anti-dementia agents,0.0769,No,0,
+Disulfiram,Dependence pharmacotherapy,Varenicline,Dependence pharmacotherapy,0.0761,Yes,3,OPRM1; OPRK1; SLC6A3
+Carbidopa,Antiparkinson agents,Selegiline,Antiparkinson agents,0.0753,Yes,0,
+Trihexyphenidyl,Antiparkinson agents,Tizanidine,Muscle relaxants,0.0753,No,0,
+Memantine,Anti-dementia agents,Naloxone,Opioid antagonists,0.0752,No,1,SIGMAR1
+Amphetamine,CNS stimulants,Modafinil,CNS stimulants,0.0751,Yes,3,SLC6A3; DRD2; SLC6A4
+Memantine,Anti-dementia agents,Naltrexone,Opioid antagonists,0.0751,No,1,SIGMAR1
+Carbidopa,Antiparkinson agents,Ropinirole,Antiparkinson agents,0.0739,Yes,0,
+Rivastigmine,Anti-dementia agents,Fentanyl,Opioid analgesics,0.0739,No,0,
+Pramipexole,Antiparkinson agents,Baclofen,Muscle relaxants,0.0735,No,0,
+Levodopa,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.0732,Yes,0,
+Memantine,Anti-dementia agents,Baclofen,Muscle relaxants,0.0727,No,0,
+Levodopa,Antiparkinson agents,Methylphenidate,CNS stimulants,0.0724,No,0,
+Pramipexole,Antiparkinson agents,Modafinil,CNS stimulants,0.0719,No,1,DRD2
+Duloxetine,Antidepressants,Tizanidine,Muscle relaxants,0.0716,No,0,
+Sumatriptan,Antimigraine agent,Baclofen,Muscle relaxants,0.0714,No,0,
+Levodopa,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.0707,No,0,
+Carbidopa,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0684,Yes,0,
+Memantine,Anti-dementia agents,Tizanidine,Muscle relaxants,0.0678,No,1,NISCH
+Fentanyl,Opioid analgesics,Baclofen,Muscle relaxants,0.0678,No,0,
+Donepezil,Anti-dementia agents,Baclofen,Muscle relaxants,0.0672,No,0,
+Modafinil,CNS stimulants,Disulfiram,Dependence pharmacotherapy,0.0671,No,2,SLC6A3; DRD2
+Amitriptyline,Antidepressants,Tizanidine,Muscle relaxants,0.0659,No,0,
+Donepezil,Anti-dementia agents,Disulfiram,Dependence pharmacotherapy,0.0654,No,1,DRD2
+Donepezil,Anti-dementia agents,Tizanidine,Muscle relaxants,0.0650,No,0,
+Naloxone,Opioid antagonists,Tizanidine,Muscle relaxants,0.0633,No,0,
+Carbidopa,Antiparkinson agents,Naltrexone,Opioid antagonists,0.0631,No,0,
+Carbidopa,Antiparkinson agents,Naloxone,Opioid antagonists,0.0630,No,0,
+Naltrexone,Opioid antagonists,Tizanidine,Muscle relaxants,0.0630,No,0,
+Selegiline,Antiparkinson agents,Modafinil,CNS stimulants,0.0629,No,2,SLC6A3; SLC6A4
+Trihexyphenidyl,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.0628,No,0,
+Trihexyphenidyl,Antiparkinson agents,Baclofen,Muscle relaxants,0.0622,No,0,
+Methylphenidate,CNS stimulants,Disulfiram,Dependence pharmacotherapy,0.0621,No,2,SLC6A3; DRD2
+Fentanyl,Opioid analgesics,Tizanidine,Muscle relaxants,0.0617,No,0,
+Sumatriptan,Antimigraine agent,Disulfiram,Dependence pharmacotherapy,0.0617,No,0,
+Duloxetine,Antidepressants,Disulfiram,Dependence pharmacotherapy,0.0616,No,1,SLC6A3
+Levodopa,Antiparkinson agents,Naloxone,Opioid antagonists,0.0609,No,0,
+Modafinil,CNS stimulants,Varenicline,Dependence pharmacotherapy,0.0608,No,2,SLC6A3; SLC6A4
+Carbidopa,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.0607,No,0,
+Levodopa,Antiparkinson agents,Naltrexone,Opioid antagonists,0.0605,No,0,
+Carbidopa,Antiparkinson agents,Methadone,Opioid analgesics,0.0594,No,0,
+Levodopa,Antiparkinson agents,Amitriptyline,Antidepressants,0.0593,No,0,
+Donepezil,Anti-dementia agents,Modafinil,CNS stimulants,0.0584,No,1,DRD2
+Carbidopa,Antiparkinson agents,Tramadol,Opioid analgesics,0.0581,No,0,
+Modafinil,CNS stimulants,Tramadol,Opioid analgesics,0.0581,No,3,SLC6A3; DRD2; SLC6A4
+Levodopa,Antiparkinson agents,Tizanidine,Muscle relaxants,0.0573,No,0,
+Levodopa,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.0568,No,0,
+Carbidopa,Antiparkinson agents,Rasagiline,Antiparkinson agents,0.0568,Yes,0,
+Levodopa,Antiparkinson agents,Duloxetine,Antidepressants,0.0566,No,0,
+Carbidopa,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.0565,No,0,
+Carbidopa,Antiparkinson agents,Pramipexole,Antiparkinson agents,0.0564,Yes,0,
+Levodopa,Antiparkinson agents,Morphine,Opioid analgesics,0.0562,No,0,
+Carbidopa,Antiparkinson agents,Morphine,Opioid analgesics,0.0560,No,0,
+Carbidopa,Antiparkinson agents,Amphetamine,CNS stimulants,0.0560,No,0,
+Morphine,Opioid analgesics,Tizanidine,Muscle relaxants,0.0559,No,0,
+Modafinil,CNS stimulants,Baclofen,Muscle relaxants,0.0557,No,0,
+Amphetamine,CNS stimulants,Gabapentin,Antiseizure / neuropathic-pain agents,0.0546,No,1,ANPEP
+Carbidopa,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.0546,No,0,
+Carbidopa,Antiparkinson agents,Memantine,Anti-dementia agents,0.0542,No,0,
+Amphetamine,CNS stimulants,Topiramate,Antiseizure / neuropathic-pain agents,0.0540,No,0,
+Codeine,Opioid analgesics,Tizanidine,Muscle relaxants,0.0537,No,0,
+Carbidopa,Antiparkinson agents,Duloxetine,Antidepressants,0.0536,No,0,
+Carbidopa,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.0532,No,0,
+Carbidopa,Antiparkinson agents,Codeine,Opioid analgesics,0.0522,No,0,
+Levodopa,Antiparkinson agents,Codeine,Opioid analgesics,0.0522,No,0,
+Modafinil,CNS stimulants,Sumatriptan,Antimigraine agent,0.0521,No,0,
+Rivastigmine,Anti-dementia agents,Baclofen,Muscle relaxants,0.0520,No,0,
+Pramipexole,Antiparkinson agents,Tizanidine,Muscle relaxants,0.0513,No,0,
+Rivastigmine,Anti-dementia agents,Disulfiram,Dependence pharmacotherapy,0.0508,No,1,MGLL
+Rasagiline,Antiparkinson agents,Modafinil,CNS stimulants,0.0506,No,1,SLC6A4
+Amitriptyline,Antidepressants,Baclofen,Muscle relaxants,0.0504,No,0,
+Amphetamine,CNS stimulants,Pregabalin,Antiseizure / neuropathic-pain agents,0.0495,No,1,ANPEP
+Naloxone,Opioid antagonists,Baclofen,Muscle relaxants,0.0485,No,0,
+Naltrexone,Opioid antagonists,Baclofen,Muscle relaxants,0.0484,No,0,
+Carbidopa,Antiparkinson agents,Donepezil,Anti-dementia agents,0.0482,No,0,
+Trihexyphenidyl,Antiparkinson agents,Modafinil,CNS stimulants,0.0482,No,3,SLC6A3; DRD2; SLC6A4
+Carbidopa,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.0472,Yes,0,
+Levodopa,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0463,Yes,0,
+Buprenorphine,Opioid analgesics,Baclofen,Muscle relaxants,0.0461,No,0,
+Baclofen,Muscle relaxants,Tizanidine,Muscle relaxants,0.0445,Yes,0,
+Levodopa,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.0444,No,0,
+Rivastigmine,Anti-dementia agents,Amitriptyline,Antidepressants,0.0443,No,0,
+Carbidopa,Antiparkinson agents,Methylphenidate,CNS stimulants,0.0442,No,0,
+Rivastigmine,Anti-dementia agents,Modafinil,CNS stimulants,0.0438,No,0,
+Carbidopa,Antiparkinson agents,Fentanyl,Opioid analgesics,0.0433,No,0,
+Levodopa,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0417,No,0,
+Memantine,Anti-dementia agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0409,No,0,
+Methylphenidate,CNS stimulants,Gabapentin,Antiseizure / neuropathic-pain agents,0.0409,No,0,
+Morphine,Opioid analgesics,Baclofen,Muscle relaxants,0.0399,No,0,
+Modafinil,CNS stimulants,Buprenorphine,Opioid analgesics,0.0399,No,0,
+Entacapone,Antiparkinson agents,Baclofen,Muscle relaxants,0.0398,No,0,
+Carbidopa,Antiparkinson agents,Tizanidine,Muscle relaxants,0.0396,No,0,
+Entacapone,Antiparkinson agents,Rivastigmine,Anti-dementia agents,0.0394,No,0,
+Memantine,Anti-dementia agents,Modafinil,CNS stimulants,0.0378,No,0,
+Selegiline,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0375,No,0,
+Modafinil,CNS stimulants,Fentanyl,Opioid analgesics,0.0365,No,1,DRD2
+Codeine,Opioid analgesics,Baclofen,Muscle relaxants,0.0350,No,0,
+Carbidopa,Antiparkinson agents,Amitriptyline,Antidepressants,0.0348,No,0,
+Levodopa,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0340,No,0,
+Methylphenidate,CNS stimulants,Pregabalin,Antiseizure / neuropathic-pain agents,0.0334,No,0,
+Levodopa,Antiparkinson agents,Modafinil,CNS stimulants,0.0333,No,0,
+Memantine,Anti-dementia agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0332,No,0,
+Entacapone,Antiparkinson agents,Morphine,Opioid analgesics,0.0330,No,0,
+Rivastigmine,Anti-dementia agents,Tizanidine,Muscle relaxants,0.0323,No,0,
+Ropinirole,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0321,Yes,0,
+Entacapone,Antiparkinson agents,Memantine,Anti-dementia agents,0.0319,No,0,
+Carbidopa,Antiparkinson agents,Modafinil,CNS stimulants,0.0319,No,0,
+Levodopa,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0311,No,0,
+Memantine,Anti-dementia agents,Disulfiram,Dependence pharmacotherapy,0.0305,No,0,
+Entacapone,Antiparkinson agents,Naltrexone,Opioid antagonists,0.0304,No,0,
+Entacapone,Antiparkinson agents,Naloxone,Opioid antagonists,0.0303,No,0,
+Tramadol,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0298,No,0,
+Methadone,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0298,No,0,
+Selegiline,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0296,No,0,
+Entacapone,Antiparkinson agents,Duloxetine,Antidepressants,0.0290,No,0,
+Rasagiline,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0289,No,0,
+Entacapone,Antiparkinson agents,Codeine,Opioid analgesics,0.0284,No,0,
+Tramadol,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0283,No,0,
+Baclofen,Muscle relaxants,Disulfiram,Dependence pharmacotherapy,0.0283,No,0,
+Tizanidine,Muscle relaxants,Disulfiram,Dependence pharmacotherapy,0.0283,No,0,
+Rasagiline,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0282,No,0,
+Gabapentin,Antiseizure / neuropathic-pain agents,Duloxetine,Antidepressants,0.0277,No,1,CACNA2D1
+Modafinil,CNS stimulants,Naloxone,Opioid antagonists,0.0276,No,0,
+Rasagiline,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0275,Yes,0,
+Gabapentin,Antiseizure / neuropathic-pain agents,Varenicline,Dependence pharmacotherapy,0.0275,No,0,
+Pregabalin,Antiseizure / neuropathic-pain agents,Duloxetine,Antidepressants,0.0274,No,1,CACNA2D1
+Modafinil,CNS stimulants,Naltrexone,Opioid antagonists,0.0274,No,0,
+Entacapone,Antiparkinson agents,Modafinil,CNS stimulants,0.0274,No,0,
+Carbidopa,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.0270,No,0,
+Selegiline,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0270,No,0,
+Entacapone,Antiparkinson agents,Buprenorphine,Opioid analgesics,0.0264,No,0,
+Fentanyl,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0248,No,0,
+Methadone,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0237,No,0,
+Selegiline,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0235,Yes,0,
+Rasagiline,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0229,No,0,
+Trihexyphenidyl,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0228,No,0,
+Pregabalin,Antiseizure / neuropathic-pain agents,Varenicline,Dependence pharmacotherapy,0.0228,No,0,
+Pramipexole,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0224,No,0,
+Ropinirole,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0220,No,0,
+Modafinil,CNS stimulants,Morphine,Opioid analgesics,0.0218,No,0,
+Modafinil,CNS stimulants,Codeine,Opioid analgesics,0.0214,No,0,
+Carbidopa,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0214,No,0,
+Carbidopa,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0213,No,0,
+Pramipexole,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0213,No,0,
+Entacapone,Antiparkinson agents,Tizanidine,Muscle relaxants,0.0213,No,0,
+Entacapone,Antiparkinson agents,Tramadol,Opioid analgesics,0.0210,No,0,
+Entacapone,Antiparkinson agents,Sumatriptan,Antimigraine agent,0.0208,No,0,
+Donepezil,Anti-dementia agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0199,No,0,
+Carbidopa,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0194,No,0,
+Trihexyphenidyl,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0189,No,0,
+Ropinirole,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0188,No,0,
+Entacapone,Antiparkinson agents,Methadone,Opioid analgesics,0.0188,No,0,
+Fentanyl,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0186,No,0,
+Pramipexole,Antiparkinson agents,Entacapone,Antiparkinson agents,0.0186,Yes,0,
+Modafinil,CNS stimulants,Tizanidine,Muscle relaxants,0.0182,No,0,
+Entacapone,Antiparkinson agents,Donepezil,Anti-dementia agents,0.0180,No,0,
+Entacapone,Antiparkinson agents,Fentanyl,Opioid analgesics,0.0164,No,0,
+Tramadol,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.0152,No,0,
+Donepezil,Anti-dementia agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0148,No,0,
+Entacapone,Antiparkinson agents,Amphetamine,CNS stimulants,0.0148,No,0,
+Entacapone,Antiparkinson agents,Methylphenidate,CNS stimulants,0.0144,No,0,
+Entacapone,Antiparkinson agents,Varenicline,Dependence pharmacotherapy,0.0143,No,0,
+Entacapone,Antiparkinson agents,Disulfiram,Dependence pharmacotherapy,0.0137,No,0,
+Sumatriptan,Antimigraine agent,Gabapentin,Antiseizure / neuropathic-pain agents,0.0135,No,0,
+Entacapone,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0129,No,0,
+Entacapone,Antiparkinson agents,Trihexyphenidyl,Antiparkinson agents,0.0124,Yes,0,
+Naloxone,Opioid antagonists,Gabapentin,Antiseizure / neuropathic-pain agents,0.0123,No,0,
+Naltrexone,Opioid antagonists,Gabapentin,Antiseizure / neuropathic-pain agents,0.0120,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0118,Yes,0,
+Entacapone,Antiparkinson agents,Amitriptyline,Antidepressants,0.0115,No,0,
+Sumatriptan,Antimigraine agent,Pregabalin,Antiseizure / neuropathic-pain agents,0.0111,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Baclofen,Muscle relaxants,0.0109,No,0,
+Buprenorphine,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0103,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0101,Yes,0,
+Pregabalin,Antiseizure / neuropathic-pain agents,Disulfiram,Dependence pharmacotherapy,0.0097,No,0,
+Rivastigmine,Anti-dementia agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0095,No,0,
+Morphine,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0091,No,0,
+Pregabalin,Antiseizure / neuropathic-pain agents,Amitriptyline,Antidepressants,0.0090,No,0,
+Naloxone,Opioid antagonists,Pregabalin,Antiseizure / neuropathic-pain agents,0.0087,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Disulfiram,Dependence pharmacotherapy,0.0086,No,0,
+Naltrexone,Opioid antagonists,Pregabalin,Antiseizure / neuropathic-pain agents,0.0085,No,0,
+Codeine,Opioid analgesics,Gabapentin,Antiseizure / neuropathic-pain agents,0.0084,No,0,
+Gabapentin,Antiseizure / neuropathic-pain agents,Amitriptyline,Antidepressants,0.0081,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Tizanidine,Muscle relaxants,0.0071,No,0,
+Gabapentin,Antiseizure / neuropathic-pain agents,Disulfiram,Dependence pharmacotherapy,0.0070,No,0,
+Buprenorphine,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0062,No,0,
+Donepezil,Anti-dementia agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0057,No,0,
+Modafinil,CNS stimulants,Topiramate,Antiseizure / neuropathic-pain agents,0.0054,No,0,
+Rivastigmine,Anti-dementia agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0049,No,0,
+Morphine,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0047,No,0,
+Entacapone,Antiparkinson agents,Gabapentin,Antiseizure / neuropathic-pain agents,0.0041,No,0,
+Entacapone,Antiparkinson agents,Pregabalin,Antiseizure / neuropathic-pain agents,0.0038,No,0,
+Codeine,Opioid analgesics,Pregabalin,Antiseizure / neuropathic-pain agents,0.0037,No,0,
+Gabapentin,Antiseizure / neuropathic-pain agents,Tizanidine,Muscle relaxants,0.0029,No,0,
+Pregabalin,Antiseizure / neuropathic-pain agents,Tizanidine,Muscle relaxants,0.0029,No,0,
+Modafinil,CNS stimulants,Gabapentin,Antiseizure / neuropathic-pain agents,0.0028,No,0,
+Modafinil,CNS stimulants,Pregabalin,Antiseizure / neuropathic-pain agents,0.0024,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Duloxetine,Antidepressants,0.0014,No,0,
+Naltrexone,Opioid antagonists,Topiramate,Antiseizure / neuropathic-pain agents,0.0013,No,0,
+Rivastigmine,Anti-dementia agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0013,No,0,
+Naloxone,Opioid antagonists,Topiramate,Antiseizure / neuropathic-pain agents,0.0013,No,0,
+Codeine,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.0012,No,0,
+Morphine,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.0011,No,0,
+Buprenorphine,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.0010,No,0,
+Ropinirole,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0009,No,0,
+Methadone,Opioid analgesics,Topiramate,Antiseizure / neuropathic-pain agents,0.0008,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Varenicline,Dependence pharmacotherapy,0.0006,No,0,
+Sumatriptan,Antimigraine agent,Topiramate,Antiseizure / neuropathic-pain agents,0.0006,No,0,
+Topiramate,Antiseizure / neuropathic-pain agents,Amitriptyline,Antidepressants,0.0005,No,0,
+Pramipexole,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0005,No,0,
+Methylphenidate,CNS stimulants,Topiramate,Antiseizure / neuropathic-pain agents,0.0004,No,0,
+Trihexyphenidyl,Antiparkinson agents,Topiramate,Antiseizure / neuropathic-pain agents,0.0003,No,0,
